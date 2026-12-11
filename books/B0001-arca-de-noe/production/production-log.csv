@@ -1,4 +1,6 @@
 id,page,item,tool,file,version,review_status,issues,updated_at
-T-01,1-24,Livro completo (interior + capa + listing),Color Koala (Publishing Mode),assets/from-tool/,,pendente,,2026-12-11
+T-01,1-24,26 imagens (24 paginas + capa frente/verso),Picsart CLI gpt-image-2,assets/from-tool/v1/,v1,recebido,p03 Lia fora do cajado; p18 mulher de veu a mais,2026-12-11
+P-01,1-24,PDF do interior en,tools/build_interior.py,production/final/B0001_interior_en.pdf,v1,aguardando operador,,2026-12-11
+C-01,,Capa completa en,tools/build_cover.py,production/final/B0001_cover_en.pdf,v1,aguardando operador,arte ampliada por Lanczos (suave),2026-12-11
 T-00,,Busca manual de titulos iguais,Amazon (manual),,,pendente,,2026-12-11
 T-09,,Nome do autor ou selo,Operador,,,pendente,,2026-12-11

@@ -1,0 +1,321 @@
+{
+ "_doc": "Layout do interior en. Gere com: python tools/build_interior.py books/B0001-arca-de-noe/production/layout.json",
+ "title": "Noah's Ark and Lia the Little Dove",
+ "author": "",
+ "trim_in": [
+  8.5,
+  11
+ ],
+ "bleed": false,
+ "safety_margin_in": 0.5,
+ "min_dpi": 300,
+ "output": "final/B0001_interior_en.pdf",
+ "images": {
+  "P01": {
+   "file": "assets/print/p01.png"
+  },
+  "P02": {
+   "file": "assets/print/p02.png"
+  },
+  "P03": {
+   "file": "assets/print/p03.png"
+  },
+  "P04": {
+   "file": "assets/print/p04.png"
+  },
+  "P05": {
+   "file": "assets/print/p05.png"
+  },
+  "P06": {
+   "file": "assets/print/p06.png"
+  },
+  "P07": {
+   "file": "assets/print/p07.png"
+  },
+  "P08": {
+   "file": "assets/print/p08.png"
+  },
+  "P09": {
+   "file": "assets/print/p09.png"
+  },
+  "P10": {
+   "file": "assets/print/p10.png"
+  },
+  "P11": {
+   "file": "assets/print/p11.png"
+  },
+  "P12": {
+   "file": "assets/print/p12.png"
+  },
+  "P13": {
+   "file": "assets/print/p13.png"
+  },
+  "P14": {
+   "file": "assets/print/p14.png"
+  },
+  "P15": {
+   "file": "assets/print/p15.png"
+  },
+  "P16": {
+   "file": "assets/print/p16.png"
+  },
+  "P17": {
+   "file": "assets/print/p17.png"
+  },
+  "P18": {
+   "file": "assets/print/p18.png"
+  },
+  "P19": {
+   "file": "assets/print/p19.png"
+  },
+  "P20": {
+   "file": "assets/print/p20.png"
+  },
+  "P21": {
+   "file": "assets/print/p21.png"
+  },
+  "P22": {
+   "file": "assets/print/p22.png"
+  },
+  "P23": {
+   "file": "assets/print/p23.png"
+  },
+  "P24": {
+   "file": "assets/print/p24.png"
+  },
+  "CAST-TOP": {
+   "file": "assets/print/p03.png",
+   "crop": [
+    0,
+    0,
+    1,
+    0.49
+   ]
+  },
+  "CAST-BOTTOM": {
+   "file": "assets/print/p03.png",
+   "crop": [
+    0,
+    0.505,
+    1,
+    1
+   ]
+  },
+  "LIA-NUVEM": {
+   "file": "assets/print/p22.png",
+   "crop": [
+    0.6,
+    0,
+    1,
+    0.38
+   ]
+  },
+  "RAMO": {
+   "file": "assets/print/p23.png",
+   "crop": [
+    0.3,
+    0.84,
+    0.7,
+    0.98
+   ]
+  }
+ },
+ "pages": [
+  {
+   "type": "title",
+   "image": "P01",
+   "title": "Noah's Ark and Lia the Little Dove",
+   "subtitle": "A Bible Story Coloring and Activity Book"
+  },
+  {
+   "type": "owner",
+   "heading": "This book belongs to:",
+   "intro": "Hi! I'm Lia, a little dove. My name is made up, but my story comes from the Bible, in Genesis 6 to 9. Come with me!",
+   "image": "P02",
+   "credits": "Text and illustrations created with the help of AI tools and reviewed by the publisher. © 2026. All rights reserved."
+  },
+  {
+   "type": "cast",
+   "heading": "Meet the characters!",
+   "rows": [
+    {
+     "image": "CAST-TOP",
+     "labels": [
+      [
+       0.12,
+       "Lia"
+      ],
+      [
+       0.43,
+       "Noah"
+      ],
+      [
+       0.8,
+       "Noah's wife"
+      ]
+     ]
+    },
+    {
+     "image": "CAST-BOTTOM",
+     "labels": [
+      [
+       0.17,
+       "Shem"
+      ],
+      [
+       0.52,
+       "Ham"
+      ],
+      [
+       0.84,
+       "Japheth"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "text": "Long ago, people turned away from God and did many wrong things. But Noah was different. He loved God and talked with Him every day.",
+   "image": "P04"
+  },
+  {
+   "type": "story",
+   "text": "One day God told Noah: a great flood is coming. Build a very big boat, an ark, for your family and for the animals.",
+   "image": "P05"
+  },
+  {
+   "type": "story",
+   "text": "Noah obeyed. He and his sons, Shem, Ham and Japheth, measured, cut and hammered. Tap, tap, tap! A curious little dove named Lia watched it all.",
+   "image": "P06"
+  },
+  {
+   "type": "story",
+   "text": "When the ark was ready, the animals came two by two: elephants, giraffes, lions, zebras... and two little doves. One of them was Lia!",
+   "image": "P07"
+  },
+  {
+   "type": "story",
+   "text": "Noah, his wife, their three sons and their wives went inside. Then God shut the door. Drip, drop... the rain began.",
+   "image": "P08"
+  },
+  {
+   "type": "story",
+   "text": "It rained for forty days and forty nights. Inside the ark, the family took care of every animal with food, water and lots of love.",
+   "image": "P09"
+  },
+  {
+   "type": "story",
+   "text": "Water covered the whole earth, but the ark floated safely. God was watching over everyone inside.",
+   "image": "P10"
+  },
+  {
+   "type": "story",
+   "text": "God remembered Noah and sent a wind. Little by little the water went down, and the ark came to rest on the mountains.",
+   "image": "P11"
+  },
+  {
+   "type": "story",
+   "text": "Noah sent Lia out of the window. In the evening she came back with a fresh olive leaf in her beak. The land was drying!",
+   "image": "P12"
+  },
+  {
+   "type": "story",
+   "text": "Everyone came out of the ark and thanked God. A rainbow filled the sky. God promised: never again will a flood cover the whole earth.",
+   "image": "P13"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": "Match the pairs!",
+   "subtext": "Draw a line from each animal pair to the same pair on the other side.",
+   "image": "P14"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": "Help Lia fly back to the ark!",
+   "subtext": "Trace the dotted line.",
+   "image": "P15"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": "What happened first?",
+   "subtext": "Write 1, 2, 3 and 4 in the boxes.",
+   "image": "P16"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": "Draw your favorite animal looking out of the ark's window!",
+   "image": "P17"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": "Find and circle:",
+   "subtext": "Lia, a mallet, a basket, a lamp and two turtles.",
+   "image": "P18"
+  },
+  {
+   "type": "questions",
+   "heading": "Let's talk!",
+   "questions": [
+    "Who asked Noah to build the ark?",
+    "How did the animals go into the ark?",
+    "What did Lia bring in her beak?",
+    "What does the rainbow remind us of?",
+    "Noah obeyed before he saw any rain. When is it hard for you to obey?",
+    "How can you take care of an animal or of nature this week?"
+   ],
+   "image": "LIA-NUVEM"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": "My rainbow of thanks",
+   "subtext": "In each band, write or draw something you thank God for. Then color it!",
+   "image": "P20"
+  },
+  {
+   "type": "certificate_art",
+   "heading": "Ark Friend Certificate",
+   "text": "heard the story of Noah, colored every page and learned that God keeps His promises.",
+   "image": "P21"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 24,
+   "text": "Draw yourself with Lia!",
+   "image": "P22"
+  },
+  {
+   "type": "text",
+   "heading": "For parents and teachers",
+   "size": 15,
+   "paragraphs": [
+    "This book tells Genesis 6 to 9 in simple words for children ages 6 to 8. Some details, like the dove's name, Lia, and the scenes of caring for the animals, were imagined to help children follow the story without changing its message.",
+    "Read one page at a time and use the questions on page 19 to talk together.",
+    "Read it in the Bible: Genesis 6:9-22; 7:1-16; 8:1-22; 9:8-17.",
+    "Tip: crayons and colored pencils work best; markers may bleed through the paper.",
+    "Created with the help of AI tools."
+   ],
+   "image": "RAMO"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 30,
+   "text": "God takes care of you too.\nThe End!",
+   "image": "P24"
+  }
+ ]
+}

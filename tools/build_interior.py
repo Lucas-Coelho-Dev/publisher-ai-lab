@@ -87,6 +87,7 @@ class Book:
         if dpi < self.cfg.get("min_dpi", 300) - 1:
             self.low_res.append(f"{ref}: {dpi:.0f} DPI efetivo")
         c.drawImage(ImageReader(img.convert("L")), x + (w - dw) / 2, y + (h - dh) / 2, dw, dh)
+        return x + (w - dw) / 2, y + (h - dh) / 2, dw, dh
 
     # ---------- tipos de pagina ----------
     def page(self, c, p):
@@ -104,6 +105,35 @@ class Book:
             # Ilustracao de pagina inteira (retrato) com faixa branca no topo; o texto entra sobre essa faixa.
             self.image(c, p["image"], left, bottom, inner_w, top - bottom)
             self.text_block(c, p["text"], top - 6, p.get("size", 20))
+
+        elif t == "story":
+            # Texto no topo e ilustracao ajustada no espaco abaixo (funciona com qualquer imagem, com ou sem faixa vazia).
+            y = self.text_block(c, p["text"], top, p.get("size", 19), p.get("font", "Andika"))
+            if p.get("subtext"):
+                y = self.text_block(c, p["subtext"], y - 4, p.get("subsize", 16))
+            self.image(c, p["image"], left, bottom, inner_w, y - 16 - bottom)
+
+        elif t == "cast":
+            # Apresentacao de personagens: faixas de imagem com os nomes logo abaixo de cada figura.
+            y = self.text_block(c, p["heading"], top, 26, "Andika-Bold") - 10
+            rows = p["rows"]
+            row_h = (y - bottom - 34 * len(rows)) / len(rows)
+            for r in rows:
+                box = self.image(c, r["image"], left, y - row_h, inner_w, row_h)
+                if box:
+                    bx, by, bw, bh = box
+                    c.setFont("Andika-Bold", 16)
+                    for fx, name in r["labels"]:
+                        c.drawCentredString(bx + fx * bw, by - 20, name)
+                y -= row_h + 34
+
+        elif t == "certificate_art":
+            # Moldura desenhada na propria ilustracao; o texto entra no miolo da moldura.
+            bx, by, bw, bh = self.image(c, p["image"], left, bottom, inner_w, top - bottom)
+            y = self.text_block(c, p["heading"], by + bh * 0.74, 30, "Andika-Bold", width=bw * 0.62)
+            c.setLineWidth(1.5)
+            c.line(self.w / 2 - bw * 0.27, y - 40, self.w / 2 + bw * 0.27, y - 40)
+            self.text_block(c, p["text"], y - 56, 17, width=bw * 0.58)
 
         elif t == "full_image":
             self.image(c, p["image"], left, bottom, inner_w, top - bottom)
@@ -123,11 +153,14 @@ class Book:
             self.image(c, p["image"], left, bottom, inner_w, y - 14 - bottom)
 
         elif t == "owner":
-            y = self.text_block(c, "Este livro pertence a:", top - 60, 30, "Andika-Bold")
+            y = self.text_block(c, p.get("heading", "Este livro pertence a:"), top - 40, 30, "Andika-Bold")
             c.setLineWidth(2)
             c.line(left + 40, y - 50, self.w - self.m - 40, y - 50)
-            self.image(c, p["image"], self.w / 2 - 110, y - 330, 220, 230)
-            self.text_block(c, p["credits"], bottom + 70, 10)
+            y2 = y - 80
+            if p.get("intro"):
+                y2 = self.text_block(c, p["intro"], y2, 18) - 20
+            self.image(c, p["image"], left, bottom + 60, inner_w, y2 - bottom - 60)
+            self.text_block(c, p["credits"], bottom + 40, 10)
 
         elif t == "sequence":
             y = self.text_block(c, p["heading"], top, 22, "Andika-Bold")
@@ -144,7 +177,7 @@ class Book:
             y -= 16
             for i, q in enumerate(p["questions"], 1):
                 y = self.text_block(c, f"{i}. {q}", y, 17, align="left") - 18
-            self.image(c, p["image"], self.w - self.m - 150, bottom, 150, 150)
+            self.image(c, p["image"], self.w - self.m - 170, bottom, 170, 170)
 
         elif t == "certificate":
             c.setLineWidth(5)
@@ -155,7 +188,7 @@ class Book:
             y = self.text_block(c, "______________________________", y - 40, 20)
             y = self.text_block(c, p["text"], y - 20, 20, width=inner_w - 100)
             self.image(c, p["image"], self.w / 2 - 120, bottom + 90, 240, y - bottom - 130)
-            self.text_block(c, "Data: ____ / ____ / ________", bottom + 70, 16)
+            self.text_block(c, p.get("date_label", "Data: ____ / ____ / ________"), bottom + 70, 16)
 
         elif t == "answers":
             y = self.text_block(c, p["heading"], top, 24, "Andika-Bold")
@@ -174,7 +207,9 @@ class Book:
         elif t == "text":
             y = self.text_block(c, p["heading"], top - 20, 24, "Andika-Bold")
             for para in p["paragraphs"]:
-                y = self.text_block(c, para, y - 14, 14, align="left") - 6
+                y = self.text_block(c, para, y - 14, p.get("size", 14), align="left") - 6
+            if p.get("image"):
+                self.image(c, p["image"], self.w / 2 - 130, bottom, 260, min(y - 30 - bottom, 160))
 
         elif t == "end":
             y = self.text_block(c, p["text"], top - 120, 32, "Andika-Bold")

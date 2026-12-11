@@ -3,3 +3,4 @@ date,stage,edition,content_type,classification,tool,model_or_feature,file,descri
 2026-12-11,plan,pt,text,gerado por IA,Claude,Claude Opus 5.5,production/layout.json,Textos de abertura e encerramento,nenhuma ainda,coordinator
 2026-12-11,activities,all,image,gerado por script (sem IA),tools/make_activities.py,Pillow,assets/activities/,Labirinto caça-palavras e ligue os pontos gerados por algoritmo,nao,coordinator
 2026-12-11,P2-editorial,en,text,gerado por IA,Claude,Claude Opus 5.5,prompts/color-koala.md,Historia em ingles das 24 paginas e textos de capa e listing,nenhuma ainda,coordinator
+2026-12-11,P4-tool-production,en,image,gerado por IA,Picsart CLI,gpt-image-2,assets/from-tool/v1/,24 ilustracoes do interior e 2 artes de capa,ampliacao e binarizacao por script; texto aplicado por script,coordinator

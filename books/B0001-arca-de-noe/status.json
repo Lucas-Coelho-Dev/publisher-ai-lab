@@ -74,16 +74,16 @@
       "notes": "prompts/color-koala.md"
     },
     "P4-tool-production": {
-      "status": "waiting_operator",
+      "status": "in_review",
       "approved_by": null,
       "approved_at": null,
-      "notes": "Operador roda o prompt no Color Koala e envia PDF do interior, PDF da capa e listing"
+      "notes": "26 imagens recebidas (Picsart CLI v1); PDF de interior e capa montados por script para avaliacao do operador"
     },
     "P5-quality": {
-      "status": "not_started",
+      "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
-      "notes": ""
+      "notes": "quality/technical-review.md"
     },
     "P6-publication": {
       "status": "not_started",
@@ -110,9 +110,9 @@
       "created_at": "2026-12-11",
       "stage": "P4-tool-production",
       "tool": "Picsart CLI (gen-ai)",
-      "description": "Rodar picsart/gerar-paginas.ps1 no PC e enviar a pasta saida",
-      "prompt_file": "picsart/manifest.json",
-      "expected_import": "assets/from-tool/"
+      "description": "Avaliar B0001_interior_en.pdf e B0001_cover_en.pdf; opcional: ampliar as 2 artes da capa com topaz-upscale-image",
+      "prompt_file": null,
+      "expected_import": null
     },
     {
       "id": "T-00",
@@ -154,6 +154,11 @@
     {
       "date": "2026-12-11",
       "event": "Operador testou o prompt no Picsart Flow (saiu prancha unica). Preparado lote de 26 imagens pela CLI do Picsart com as miniaturas como referencia",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Lote v1 do Picsart baixado (26 imagens); interior en de 24 p e capa completa montados por script",
       "by": "coordinator"
     }
   ]
