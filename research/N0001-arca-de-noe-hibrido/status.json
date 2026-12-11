@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "type": "research",
+  "id": "N0001-arca-de-noe-hibrido",
+  "title": "Arca de Noé: livro híbrido história, colorir e atividades (6-8 anos)",
+  "created_at": "2026-12-11",
+  "updated_at": "2026-12-11",
+  "questions": [
+    "Ha demanda observavel por livros infantis sobre a Arca de Noe (historia, colorir, atividades) para 6-8 anos?",
+    "O formato hibrido (historia + colorir + atividades) e raro ou comum entre os titulos que vendem?",
+    "Quais reclamacoes aparecem nas avaliacoes dos concorrentes (repeticao, linhas finas, fidelidade biblica, papel)?",
+    "Em quais marketplaces e idiomas a concorrencia parece mais fraca em relacao a demanda?",
+    "Qual faixa de preco e numero de paginas sao praticados?"
+  ],
+  "marketplaces": [
+    "amazon.com",
+    "amazon.co.uk",
+    "amazon.de",
+    "amazon.fr",
+    "amazon.es",
+    "amazon.it"
+  ],
+  "current_stage": "R1-market",
+  "stages": {
+    "R1-market": {
+      "status": "waiting_operator",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "R2-competitors": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "R3-scoring": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "R4-decision": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    }
+  },
+  "decision": null,
+  "pending_operator_actions": [
+    {
+      "id": "P001",
+      "created_at": "2026-12-11",
+      "stage": "R1-market",
+      "tool": "Amazon (pesquisa manual, sem login)",
+      "description": "Coletar os 20 primeiros resultados por palavra-chave em 6 marketplaces",
+      "prompt_file": "prompts/outbox/2026-12-11_amazon_busca-arca-de-noe.md",
+      "expected_import": "imports/2026-12-11_amazon_busca-arca-de-noe.csv"
+    },
+    {
+      "id": "P002",
+      "created_at": "2026-12-11",
+      "stage": "R1-market",
+      "tool": "Book Bolt",
+      "description": "Informar recursos disponiveis e, se houver, exportar dados de palavras-chave e produtos",
+      "prompt_file": "prompts/outbox/2026-12-11_bookbolt_arca-de-noe.md",
+      "expected_import": "imports/2026-12-11_bookbolt_arca-de-noe.csv"
+    }
+  ],
+  "blockers": [],
+  "history": [
+    {
+      "date": "2026-12-11",
+      "event": "Pesquisa criada",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Operador escolheu pesquisa antes de abrir o livro. Rascunhos de conceito e personagens guardados em drafts/ (nao aprovados). Prompts P001 e P002 criados.",
+      "by": "coordinator"
+    }
+  ]
+}
