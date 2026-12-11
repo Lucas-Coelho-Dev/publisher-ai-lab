@@ -1,132 +1,189 @@
 {
   "schema_version": 1,
-  "description": "Fonte unica das etapas. Caminhos sao relativos a pasta do item (research/<id>/ ou books/<id>/). gate: none = segue apos entregavel completo; human = exige aprovacao do operador; reviewer+human = exige veredito APROVADO do revisor e aprovacao do operador.",
-  "status_values": ["not_started", "in_progress", "waiting_operator", "in_review", "changes_requested", "blocked", "approved", "skipped"],
+  "description": "Fonte unica das etapas. Caminhos relativos a pasta do item (research/<id>/ ou books/<id>/). gate: none = segue apos checklist; human = o operador avalia o resultado; reviewer+human = veredito do revisor e avaliacao do operador.",
+  "status_values": [
+    "not_started",
+    "in_progress",
+    "waiting_operator",
+    "in_review",
+    "changes_requested",
+    "blocked",
+    "approved",
+    "skipped"
+  ],
   "pipelines": {
     "research": [
       {
         "id": "R1-market",
         "name": "Pesquisa de mercado",
         "agent": "market-intelligence",
-        "inputs": ["status.json"],
-        "outputs": ["market-research.md", "keywords.csv", "evidence.csv"],
+        "inputs": [
+          "status.json"
+        ],
+        "outputs": [
+          "market-research.md",
+          "keywords.csv",
+          "evidence.csv"
+        ],
         "gate": "none"
       },
       {
         "id": "R2-competitors",
         "name": "Analise de concorrentes",
         "agent": "competitor-intelligence",
-        "inputs": ["market-research.md", "keywords.csv"],
-        "outputs": ["competitors.md", "competitors.csv", "reviews.csv"],
+        "inputs": [
+          "market-research.md",
+          "keywords.csv"
+        ],
+        "outputs": [
+          "competitors.md",
+          "competitors.csv",
+          "reviews.csv"
+        ],
         "gate": "none"
       },
       {
         "id": "R3-scoring",
         "name": "Pontuacao e estimativa de margem",
         "agent": "market-intelligence",
-        "inputs": ["market-research.md", "competitors.md", "evidence.csv"],
-        "outputs": ["scorecard.md", "royalty-estimate.csv"],
+        "inputs": [
+          "market-research.md",
+          "competitors.md",
+          "evidence.csv"
+        ],
+        "outputs": [
+          "scorecard.md",
+          "royalty-estimate.csv"
+        ],
         "gate": "none"
       },
       {
         "id": "R4-decision",
         "name": "Decisao humana sobre o nicho",
         "agent": "coordinator",
-        "inputs": ["scorecard.md"],
-        "outputs": ["decisions.md"],
+        "inputs": [
+          "scorecard.md"
+        ],
+        "outputs": [
+          "decisions.md"
+        ],
         "gate": "human"
       }
     ],
     "book": [
       {
-        "id": "B0-intake",
-        "name": "Abertura do livro",
+        "id": "P1-plan",
+        "name": "Brief, estrutura de paginas e biblia visual",
         "agent": "coordinator",
-        "inputs": ["status.json"],
-        "outputs": ["decisions.md", "ai-content-log.csv"],
-        "gate": "human"
-      },
-      {
-        "id": "B1-concept",
-        "name": "Conceito, personagens e plano de paginas",
-        "agent": "story-architect",
-        "inputs": ["status.json"],
-        "outputs": ["01-concept/concept-brief.md"],
-        "gate": "human"
-      },
-      {
-        "id": "B2-manuscript",
-        "name": "Manuscrito e atividades",
-        "agent": "story-architect",
-        "inputs": ["01-concept/concept-brief.md"],
-        "outputs": ["02-manuscript/manuscript.md"],
+        "inputs": [
+          "status.json"
+        ],
+        "outputs": [
+          "brief.md",
+          "pages.md",
+          "visual-bible.md"
+        ],
         "gate": "none"
       },
       {
-        "id": "B3-editorial-review",
-        "name": "Revisao editorial e biblica",
+        "id": "P2-prompts",
+        "name": "Pacote de prompts, atividades por script e PDF-rascunho",
+        "agent": "visual-production-director",
+        "inputs": [
+          "pages.md",
+          "visual-bible.md"
+        ],
+        "outputs": [
+          "prompts/README.md",
+          "prompts/prompt-specs.json",
+          "prompts/cover.md",
+          "prompts/layout.md",
+          "prompts/review-fix.md",
+          "production/layout.json"
+        ],
+        "gate": "none"
+      },
+      {
+        "id": "P3-character-reference",
+        "name": "Folhas-modelo dos personagens (operador gera, Claude confere)",
+        "agent": "visual-production-director",
+        "inputs": [
+          "prompts/README.md"
+        ],
+        "outputs": [
+          "production/production-log.csv"
+        ],
+        "gate": "human"
+      },
+      {
+        "id": "P4-illustrations",
+        "name": "Ilustracoes e capa (operador gera, Claude confere e pede correcoes)",
+        "agent": "visual-production-director",
+        "inputs": [
+          "production/production-log.csv"
+        ],
+        "outputs": [
+          "production/production-log.csv"
+        ],
+        "gate": "none"
+      },
+      {
+        "id": "P5-layout",
+        "name": "Diagramacao e PDF do interior",
+        "agent": "coordinator",
+        "inputs": [
+          "production/layout.json"
+        ],
+        "outputs": [
+          "production/layout.json"
+        ],
+        "gate": "none"
+      },
+      {
+        "id": "P6-quality",
+        "name": "Revisao tecnica, editorial e de conformidade",
         "agent": "editorial-biblical-reviewer",
-        "inputs": ["01-concept/concept-brief.md", "02-manuscript/manuscript.md"],
-        "outputs": ["03-review/review-report.md"],
-        "gate": "reviewer+human"
+        "inputs": [
+          "production/layout.json"
+        ],
+        "outputs": [
+          "quality/technical-review.md"
+        ],
+        "gate": "none"
       },
       {
-        "id": "B4-visual-production",
-        "name": "Direcao de arte, prompts e controle de imagens",
-        "agent": "visual-production-director",
-        "inputs": ["02-manuscript/manuscript.md", "03-review/review-report.md"],
-        "outputs": ["04-visual/visual-bible.md", "04-visual/image-plan.csv", "04-visual/image-qa.csv"],
-        "gate": "human"
-      },
-      {
-        "id": "B5-cover",
-        "name": "Capa comercial",
-        "agent": "visual-production-director",
-        "inputs": ["04-visual/visual-bible.md"],
-        "outputs": ["05-cover/cover-brief.md", "05-cover/cover-qa.md"],
-        "gate": "human"
-      },
-      {
-        "id": "B6-localization",
-        "name": "Localizacao por edicao",
-        "agent": "localization-kdp-specialist",
-        "inputs": ["02-manuscript/manuscript.md", "03-review/review-report.md"],
-        "outputs": ["06-localization/localization-plan.md"],
-        "gate": "reviewer+human",
-        "per_edition": true
-      },
-      {
-        "id": "B7-metadata",
-        "name": "Metadados por marketplace",
-        "agent": "localization-kdp-specialist",
-        "inputs": ["06-localization/localization-plan.md"],
-        "outputs": ["07-metadata/metadata.md"],
-        "gate": "human",
-        "per_edition": true
-      },
-      {
-        "id": "B8-print-package",
-        "name": "Pacote final para impressao",
-        "agent": "localization-kdp-specialist",
-        "inputs": ["04-visual/image-qa.csv", "05-cover/cover-qa.md", "07-metadata/metadata.md"],
-        "outputs": ["08-print-package/print-specs.md", "08-print-package/preflight.md"],
-        "gate": "human",
-        "per_edition": true
-      },
-      {
-        "id": "B9-publication",
+        "id": "P7-publication",
         "name": "Publicacao manual pelo operador",
         "agent": "operator",
-        "inputs": ["08-print-package/preflight.md"],
-        "outputs": ["09-publication/publication-record.md"],
+        "inputs": [
+          "quality/technical-review.md"
+        ],
+        "outputs": [
+          "production/publication-record.md"
+        ],
         "gate": "human",
         "per_edition": true
       },
       {
-        "id": "B10-monitoring",
-        "name": "Acompanhamento de desempenho",
+        "id": "P8-localization",
+        "name": "Localizacao (uma lingua por vez, apos validar a edicao-mestre)",
+        "agent": "localization-kdp-specialist",
+        "inputs": [
+          "production/publication-record.md"
+        ],
+        "outputs": [
+          "localization-plan.md"
+        ],
+        "gate": "none",
+        "per_edition": true
+      },
+      {
+        "id": "P9-monitoring",
+        "name": "Acompanhamento de vendas e melhorias",
         "agent": "market-intelligence",
-        "inputs": ["09-publication/publication-record.md"],
+        "inputs": [
+          "production/publication-record.md"
+        ],
         "outputs": [],
         "gate": "none"
       }

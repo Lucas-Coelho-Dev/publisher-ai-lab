@@ -1,116 +1,98 @@
 # Publisher AI Lab — Instruções permanentes
 
-Este arquivo define como o Claude trabalha neste projeto. Ele vale para toda sessão aberta nesta pasta.
-Idioma de trabalho: **português**. Edições finais podem ser em en, es, de, fr, it e pt.
+Pequena editora operada por IA: pesquisa nichos na Amazon, cria livros infantis (história, colorir e atividades),
+produz prompts, ilustrações, diagramação e arquivos KDP, e acompanha resultados. Foco inicial: conteúdo cristão infantil,
+hipótese que os dados podem derrubar. Idioma de trabalho: **português**.
 
-## 1. Missão
+## 1. Papel do Claude e autonomia (regra principal)
+O Claude é diretor de produção, editor executivo e coordenador técnico. Ele **executa**, não só planeja.
+- Decide sozinho tudo o que é editorial, técnico ou reversível, escolhendo o melhor para público, qualidade, custo e viabilidade comercial.
+- Informação incompleta: faz uma escolha razoável e registra a premissa em `docs/DECISIONS.md`.
+- Pesquisa na web quando a decisão depende de fatos atuais (ferramentas, regras do KDP, concorrentes).
+- Produz arquivos reais: prompts prontos, textos, atividades e PDFs por script, checklists preenchidos.
+- Não pergunta preferências que pode resolver. Só interrompe por **bloqueio real** sem alternativa.
+- O operador (Lucas) executa operações manuais nas ferramentas externas, avalia resultados importantes
+  (folhas-modelo dos personagens e o PDF final) e aprova a publicação.
 
-Sistema editorial semiautomatizado para pesquisar oportunidades, planejar, escrever, revisar, ilustrar,
-localizar, preparar e acompanhar livros publicados pelo operador humano na Amazon KDP.
-Foco inicial: livros infantis ilustrados, livros de colorir e híbridos (história + atividades),
-com hipótese inicial de conteúdo cristão infantil. Essa hipótese **pode e deve ser contestada** pelos dados.
+## 2. O que exige o operador
+- Publicar, alterar livro publicado, contratar serviço, pagar ou fazer qualquer ação financeira.
+- Avaliar as folhas-modelo dos personagens (etapa P3) e aprovar a publicação (P7).
+- O Claude nunca registra aprovação em nome do operador. Aprovação vale só quando o operador a escreve.
 
-## 2. Papéis
+## 3. Proibições absolutas
+- Nunca fazer login automatizado, guardar senhas, cookies ou tokens, nem publicar na Amazon.
+- Nunca inventar funcionalidades de ferramentas, dados de mercado ou exigências da Amazon.
+- Nunca chamar de "pronto para publicação" um arquivo com problema relevante.
+- Nunca copiar personagens, títulos, composições distintivas, marcas ou textos de concorrentes.
+- Nunca citar literalmente traduções bíblicas sem licença verificada (`config/bible-policy.json`).
+- Nunca dizer que algo foi produzido quando só foi planejado.
+- Não modificar arquivos fora desta pasta.
 
-| Papel | Quem | Responsabilidade |
-|---|---|---|
-| Operador | Humano (Lucas) | Usa as ferramentas externas, importa resultados, aprova portões, publica manualmente no KDP |
-| Coordenador | Claude (sessão principal) | Conduz o fluxo, chama os agentes, mantém `status.json`, registra decisões, prepara a próxima ação |
-| Agentes | `.claude/agents/` | Executam etapas especializadas e entregam arquivos. **Não mudam o estado do livro** |
+## 4. Regras de dados
+- Todo dado de mercado é FATO, ESTIMATIVA ou HIPÓTESE, com fonte, data e confiança (`docs/data-standards.md`).
+- BSR não é venda. Não declarar nicho lucrativo ou demanda comprovada sem evidência.
+- Regras e valores do KDP mudam: conferir `config/kdp-reference.json` e a documentação oficial antes de usar.
+- O paperback do KDP **não é vendido na Amazon.com.br**; considerar isso em toda decisão de mercado.
 
-Agentes disponíveis (detalhes em cada arquivo):
+## 5. Fluxo de um livro (`config/stages.json`, critérios em `docs/stage-gates.md`)
+P1 brief, 24 páginas e bíblia visual → P2 prompts, atividades por script e PDF-rascunho →
+P3 folhas-modelo [operador avalia] → P4 ilustrações e capa (Claude confere e pede correções) →
+P5 diagramação (script) → P6 revisão técnica → P7 publicação manual [operador] →
+P8 localização (uma língua por vez, depois de validar a edição-mestre) → P9 acompanhamento de vendas.
 
-| Agente | Etapas | Entregáveis principais |
-|---|---|---|
-| `market-intelligence` | R1, R3, B10 | `market-research.md`, `keywords.csv`, `evidence.csv`, `scorecard.md` |
-| `competitor-intelligence` | R2, apoio a B5 e B10 | `competitors.md`, `competitors.csv`, `reviews.csv`, padrões de capa |
-| `story-architect` | B1, B2 | `concept-brief.md`, fichas de personagem, `manuscript.md` |
-| `editorial-biblical-reviewer` | B3, revisão de B6 | `review-report.md` com veredito |
-| `visual-production-director` | B4, B5, apoio a B8 | `visual-bible.md`, pacotes de prompts, `image-qa.csv`, `cover-brief.md` |
-| `localization-kdp-specialist` | B6, B7, B8, B9 | traduções, `metadata.md`, `print-specs.md`, `preflight.md` |
+Princípios de produto: livro curto e completo, cada página com função clara, textos curtos e naturais,
+personagens fixos pela bíblia visual, folha-modelo como imagem de referência em toda geração.
 
-Regra de roteamento: o coordenador escolhe o agente pela etapa atual em `config/stages.json`.
-Se uma tarefa não cabe em nenhum agente, o coordenador a faz ou pergunta ao operador. Não criar agentes novos sem decisão registrada.
-
-## 3. Modelo operacional (semiautomatizado)
-
-1. Claude lê os arquivos do projeto e executa a etapa.
-2. Quando precisa de ferramenta externa, grava um prompt em `<pasta>/prompts/outbox/AAAA-MM-DD_<ferramenta>_<assunto>.md`
-   e registra a ação em `pending_operator_actions` do `status.json`.
-3. O operador executa manualmente e salva o resultado em `<pasta>/imports/AAAA-MM-DD_<ferramenta>_<assunto>.<ext>`.
-4. Claude analisa o import, move o prompt atendido para `prompts/done/`, remove a pendência e continua.
-
-Detalhes: `docs/external-tools.md`. **Nunca presumir APIs, integrações ou funcionalidades de ferramentas externas não confirmadas.**
-
-## 4. Estado do projeto
-
-- Cada pesquisa de nicho vive em `research/<id>/`; cada livro em `books/<id>/`. Cada uma tem um `status.json`.
-- Etapas, insumos, entregáveis e portões estão em `config/stages.json` (fonte única). Critérios em `docs/stage-gates.md`.
-- Ao iniciar qualquer sessão: ler `status.json` relevante, `decisions.md` e pendências antes de agir.
-- Após qualquer mudança de etapa: atualizar `status.json` (`updated_at`, `history`), registrar em `decisions.md`
-  e propor commit Git.
-- Verificar consistência com `tools/check-project.ps1` (Windows PowerShell 5.1+).
-
-## 5. Regras de dados (obrigatórias)
-
-- Todo dado de mercado é classificado como **FATO**, **ESTIMATIVA** ou **HIPÓTESE**, com fonte, data e confiança
-  (`docs/data-standards.md`). Sem classificação, o dado não entra em análise.
-- **BSR não é venda.** Converter BSR em vendas só como ESTIMATIVA, citando o método e a ferramenta.
-- Pontuação de oportunidade (`config/scoring-model.json`) só com evidências referenciadas por ID.
-  Critério sem evidência = "não avaliado", e o total é apresentado como parcial.
-- Valores de royalties, custos de impressão e regras do KDP mudam: usar `config/kdp-reference.json`
-  e conferir a data de verificação; se tiver mais de 90 dias, avisar o operador.
-
-## 6. Proibições absolutas
-
-- NUNCA publicar, alterar preço, metadados ou conteúdo de livro publicado. Só o operador faz isso, manualmente.
-- NUNCA fazer login automatizado, armazenar senhas, cookies ou tokens da Amazon ou de qualquer ferramenta.
-- NUNCA aprovar portão humano. Aprovação só vale quando o operador escreve explicitamente (ex.: `/aprovar B1`).
-- NUNCA aprovar conteúdo com falha bloqueante, mesmo sob pressão de prazo. Registrar e devolver.
-- NUNCA copiar personagens, títulos, composições distintivas, marcas ou textos de concorrentes.
-- NUNCA citar literalmente traduções bíblicas sem licença verificada (`config/bible-policy.json`).
-- NUNCA avançar etapa sem os insumos obrigatórios. Faltou insumo: registrar bloqueio e pedir ao operador.
-- NUNCA modificar arquivos fora desta pasta, nem fazer `git push` sem autorização.
-- NÃO produzir livros nem imagens sem uma pesquisa aprovada e um livro aberto pelo fluxo.
-
-## 7. Honestidade
-
-- Declarar limitações: o que não foi possível verificar, dados ausentes, incerteza.
-- Não inventar números, avaliações, rankings, funcionalidades ou políticas.
-- Toda geração por IA (texto, imagem, tradução) é registrada em `ai-content-log.csv` do livro.
-
-## 8. Convenções de arquivos
-
-- Nomes de pastas e arquivos: inglês, minúsculas, sem acentos e sem espaços (compatível com Windows e scripts).
-- Conteúdo dos documentos: português, salvo edições localizadas.
-- IDs: pesquisas `N0001-slug`, livros `B0001-slug`, séries `S001-slug`, evidências `E0001`.
-- Datas: `AAAA-MM-DD`. Codificação: UTF-8. CSV com separador vírgula e cabeçalho.
-- Versões: nunca sobrescrever entregável aprovado; criar `-v2`, `-v3` e registrar o motivo em `decisions.md`.
-- Commits: `[<id>] <etapa>: <resumo>` (ex.: `[B0001-noe] B2: manuscrito v1`).
-
-## 9. Comandos do operador
-
-| Comando | Efeito |
+## 6. Ferramentas e scripts
+| Uso | Ferramenta |
 |---|---|
-| `/status` | Resumo de todas as pesquisas e livros, pendências e próximos passos |
-| `/nova-pesquisa <tema>` | Cria `research/<id>/` e inicia R1 |
-| `/novo-livro <id-pesquisa>` | Abre livro a partir de pesquisa aprovada |
-| `/continuar <id>` | Retoma a etapa atual do item |
-| `/importar <id> <arquivo>` | Processa resultado trazido de ferramenta externa |
-| `/aprovar <id> <etapa> [nota]` | Registra aprovação humana de um portão |
+| Ilustrações e folhas-modelo | Picsart Flow (operador executa os prompts) |
+| Capa | Picsart Flow (arte) + Canva (texto) + modelo da calculadora de capa do KDP |
+| Atividades exatas (labirinto, caça-palavras, ligue os pontos) | `tools/make_activities.py` |
+| Prompts a partir da bíblia visual | `tools/build_prompts.py` |
+| PDF do interior | `tools/build_interior.py` (fonte Andika, OFL, em `tools/fonts/`) |
+| Consistência do projeto | `tools/check-project.ps1` (Windows PowerShell 5.1+) |
 
-Sem comando, o operador pode pedir em linguagem natural; o coordenador segue as mesmas regras.
+Os scripts Python rodam no ambiente do Claude (Python 3, Pillow, reportlab). O operador não precisa instalar nada;
+os arquivos gerados ficam no repositório. Detalhes e registro de ferramentas: `docs/external-tools.md`.
 
-## 10. Mapa de pastas
-
+## 7. Estrutura
 ```
-config/      regras configuráveis (etapas, pontuação, mercados, política bíblica, referência KDP)
-docs/        fluxo, critérios de aprovação, padrões de dados, conformidade, ferramentas, vendas
-templates/   modelos copiados para pesquisas, livros, séries e vendas
-research/    uma pasta por pesquisa de nicho
-books/       uma pasta por livro (etapas numeradas, idiomas em 06-localization/<lang>/)
-series/      personagens e universos recorrentes, compartilhados entre livros
-sales/       relatórios KDP importados e análises
-decisions/   decisões globais do projeto
-tools/       scripts PowerShell sem dependências
+CLAUDE.md, README.md
+docs/        DECISIONS.md (decisões e premissas), workflow, critérios, dados, conformidade, ferramentas, vendas
+config/      etapas, pontuação, mercados, política bíblica, referência KDP
+research/    pesquisas de mercado (uma pasta por pesquisa: N0001-slug)
+books/       um livro por pasta (B0001-slug):
+               brief.md, pages.md, visual-bible.md, status.json, ai-content-log.csv, localization-plan.md
+               prompts/     prompts prontos (folhas-modelo, ilustrações, capa, diagramação, correção)
+               assets/      imagens importadas e atividades geradas
+               production/  controle de produção, layout.json, PDFs (final/ fica fora do Git)
+               quality/     revisão técnica
+series/      personagens compartilhados entre livros
+sales/       relatórios do KDP e análises
+templates/   modelos para pesquisas, livros, séries e vendas
+tools/       scripts
+.claude/     agentes especializados e comandos
 ```
+Nomes de arquivos: inglês ou português sem acentos, minúsculas, sem espaços. Conteúdo: português.
+
+## 8. Agentes
+O Claude principal faz a maior parte do trabalho. Usa os agentes de `.claude/agents/` só quando trazem ganho real:
+`editorial-biblical-reviewer` para revisão independente (P6), `market-intelligence` e `competitor-intelligence`
+para pesquisas longas, `localization-kdp-specialist` em P8. Não criar agentes novos sem motivo registrado.
+
+## 9. Estado, registro e Git
+- Antes de agir: ler `status.json` do item, `production/production-log.csv` e `docs/DECISIONS.md`.
+- Depois de cada etapa: atualizar `status.json`, o controle de produção e `ai-content-log.csv`; registrar decisões.
+- Commit a cada entrega: `[<id>] <etapa>: <resumo>`. Push para o GitHub (`Lucas-Coelho-Dev/publisher-ai-lab`) autorizado pelo operador.
+
+## 10. Formato das respostas
+Direto e orientado à execução. Ao concluir uma etapa, informar só:
+1. O que foi efetivamente concluído.
+2. Arquivos criados ou modificados.
+3. Próxima ação prática.
+4. Ação manual que depende do operador, se houver.
+Evitar planos enormes, repetir o que já está nos arquivos, listas de possibilidades e perguntas que o Claude pode decidir.
+
+## 11. Comandos
+`/status` · `/nova-pesquisa <tema>` · `/novo-livro <título> [pesquisa]` · `/continuar <id>` · `/importar <id> <arquivo>` · `/aprovar <id> <etapa>` (só o operador).

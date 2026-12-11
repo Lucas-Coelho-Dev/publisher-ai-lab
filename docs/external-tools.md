@@ -17,12 +17,15 @@ prompts/outbox/            (manual)                           imports/          
 ## Registro de ferramentas
 Preencher **somente com o que o operador confirmou** usando a ferramenta. Nada aqui e presumido.
 
-| Ferramenta | Uso previsto | Recursos confirmados pelo operador | Exporta? | Custo/plano | Confirmado em | Licenca de uso comercial das imagens |
-|---|---|---|---|---|---|---|
-| Book Bolt | Pesquisa de nicho e concorrentes | (a confirmar) | (a confirmar) | (a confirmar) | | n/a |
-| Color Koala | Paginas de colorir | (a confirmar) | (a confirmar) | (a confirmar) | | (a confirmar nos termos) |
-| Picsart Flow | Ilustracoes e capas | (a confirmar) | (a confirmar) | (a confirmar) | | (a confirmar nos termos) |
-| Amazon (pesquisa manual) | Paginas publicas de produtos e buscas | Navegacao manual, sem login | Nao | Gratis | | n/a |
+| Ferramenta | Uso | Recursos confirmados | Fonte | Situação |
+|---|---|---|---|---|
+| Picsart Flow | Folhas-modelo, ilustrações, arte de capa | Fluxos com nós de imagem e folhas de personagem como referência; vários modelos (ex.: FLUX.2, Ideogram Character) | Tutoriais e blog da Picsart (2026) | Plano do operador a confirmar no teste T-01 |
+| Canva | Texto e montagem da capa; alternativa manual de diagramação | Exporta PDF; gerador de página para colorir a partir de foto | canva.com (2026) | Sangria e marcas de corte a conferir na exportação |
+| Book Bolt | Pesquisa de nichos e concorrentes (opcional) | Segundo análises de terceiros: pesquisa de produtos/palavras-chave e editor de interiores | Reviews (não oficial) | Opcional; não usado no B0001 |
+| Color Koala | — | Nenhum | Não encontrada | Fora do fluxo até o operador indicar o link |
+| Calculadora de capa do KDP | Medidas e modelo da capa | Oficial e gratuita | kdp.amazon.com | Usar em toda capa |
+| Scripts do projeto | Atividades, prompts, PDF | `tools/make_activities.py`, `tools/build_prompts.py`, `tools/build_interior.py` | Este repositório | Em uso |
+| Amazon (busca manual) | Concorrentes, títulos, preços | Navegação sem login | — | A leitura automática é bloqueada pela Amazon |
 
 Para incluir uma nova ferramenta, registrar em `decisions/project-decisions.md`: motivo, qualidade esperada,
 custo, disponibilidade e termos de uso comercial.

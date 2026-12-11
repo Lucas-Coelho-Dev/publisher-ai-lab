@@ -1,15 +1,16 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "type": "book",
   "id": "__ID__",
   "working_title": "__TITLE__",
   "research_id": "__RESEARCH_ID__",
-  "series_id": null,
-  "format": "PREENCHER: picture-book | coloring-book | story-activity",
-  "age_range": "PREENCHER: ex. 4-8",
-  "page_count_target": null,
-  "trim_size": null,
-  "interior": "PREENCHER: black | standard-color | premium-color",
+  "opened_by": "PREENCHER",
+  "format": "PREENCHER",
+  "age_range": "PREENCHER",
+  "page_count": 24,
+  "trim_size": "8.5x11in",
+  "bleed": false,
+  "interior": "black",
   "working_language": "pt",
   "biblical": {
     "applies": true,
@@ -18,36 +19,78 @@
     "translation_for_quotes": null
   },
   "tools": {
-    "research": [],
-    "image": [],
-    "coloring": [],
-    "layout": []
+    "images": [],
+    "activities": [],
+    "layout": [],
+    "cover": []
   },
   "target_editions": [],
   "created_at": "__DATE__",
   "updated_at": "__DATE__",
-  "current_stage": "B0-intake",
+  "current_stage": "P1-plan",
   "stages": {
-    "B0-intake": {"status": "in_progress", "approved_by": null, "approved_at": null, "notes": ""},
-    "B1-concept": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "B2-manuscript": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "B3-editorial-review": {"status": "not_started", "reviewer_verdict": null, "approved_by": null, "approved_at": null, "notes": ""},
-    "B4-visual-production": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "B5-cover": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "B6-localization": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": "Status por edicao em target_editions"},
-    "B7-metadata": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": "Status por edicao em target_editions"},
-    "B8-print-package": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": "Status por edicao em target_editions"},
-    "B9-publication": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": "Status por edicao em target_editions"},
-    "B10-monitoring": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""}
+    "P1-plan": {
+      "status": "in_progress",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P2-prompts": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P3-character-reference": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P4-illustrations": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P5-layout": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P6-quality": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P7-publication": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P8-localization": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P9-monitoring": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    }
   },
   "pending_operator_actions": [],
   "blockers": [],
   "history": [
-    {"date": "__DATE__", "event": "Livro aberto a partir de __RESEARCH_ID__", "by": "coordinator"}
-  ],
-  "_examples": {
-    "target_edition": {"language": "en", "variant": "en-US", "marketplaces": ["amazon.com"], "format": "paperback", "justification": "[E0004, E0009] scorecard N0001", "stages": {"B6-localization": "not_started", "B7-metadata": "not_started", "B8-print-package": "not_started", "B9-publication": "not_started"}, "asin": null, "published_at": null},
-    "pending_operator_action": {"id": "P001", "created_at": "AAAA-MM-DD", "stage": "B4-visual-production", "tool": "Picsart Flow", "description": "Gerar ilustracoes das paginas 1-6", "prompt_file": "prompts/outbox/AAAA-MM-DD_picsart_paginas-01-06.md", "expected_import": "imports/AAAA-MM-DD_picsart_paginas-01-06/"},
-    "blocker": {"id": "X001", "created_at": "AAAA-MM-DD", "stage": "B2-manuscript", "description": "Falta decidir se Jesus aparece com rosto", "needs": "decisao do operador"}
-  }
+    {
+      "date": "__DATE__",
+      "event": "Livro aberto",
+      "by": "coordinator"
+    }
+  ]
 }

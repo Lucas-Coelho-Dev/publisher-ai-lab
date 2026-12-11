@@ -1,0 +1,4 @@
+date,stage,edition,content_type,classification,tool,model_or_feature,file,description,human_edits,logged_by
+2026-12-11,plan,pt,text,gerado por IA,Claude,Claude Opus 5.5,pages.md,Textos das cenas e atividades,nenhuma ainda,coordinator
+2026-12-11,plan,pt,text,gerado por IA,Claude,Claude Opus 5.5,production/layout.json,Textos de abertura e encerramento,nenhuma ainda,coordinator
+2026-12-11,activities,all,image,gerado por script (sem IA),tools/make_activities.py,Pillow,assets/activities/,Labirinto caça-palavras e ligue os pontos gerados por algoritmo,nao,coordinator

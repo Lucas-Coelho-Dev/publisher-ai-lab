@@ -1,34 +1,17 @@
-# Pesquisa de mercado — N0001-arca-de-noe-hibrido — Arca de Noé: livro híbrido história, colorir e atividades (6-8 anos)
+# Pesquisa de mercado — N0001 — Arca de Noé: livro híbrido (6 a 8 anos)
 
-> Etapa R1 · Agente: market-intelligence · Status: rascunho
-> Regras: `docs/data-standards.md`. Toda afirmacao quantitativa cita `[Exxxx]`.
+> Etapa R1 · Situação: **parcial** (pesquisa de mesa, 2026-12-11). Falta a coleta na Amazon (P001), que a Amazon não permite fazer de forma automática.
 
-## 1. Pergunta da pesquisa
-PREENCHER: o que o operador quer saber, publico, formatos considerados.
+## Resumo
+- **FATO:** o paperback do KDP **não é vendido na Amazon.com.br** [E0001]. Uma edição em português só alcança leitores em amazon.com, Europa e outros marketplaces [E0002].
+- **FATO:** os concorrentes encontrados se dividem em três tipos: livros de colorir só com animais [E0004], livros de atividades soltas [E0003, E0005] e PDFs imprimíveis em português [E0006]. Nenhum dos que encontrei combina história curta, colorir e atividades com personagens fixos.
+- **HIPÓTESE:** o formato híbrido com personagens fixos é um diferencial [E0008]. Para confirmar, é preciso ver os 20 primeiros resultados na Amazon.
+- **Não há evidência de demanda nem de lucratividade.** Nenhum BSR, volume de busca ou venda foi coletado ainda.
 
-## 2. Resumo executivo
-PREENCHER: 3 a 5 frases. Separar FATOS, ESTIMATIVAS e HIPOTESES.
+## Implicações para o B0001
+1. Português é a edição-mestre e de validação. A primeira edição comercial com mais alcance tende a ser **inglês (amazon.com)**. Isso é HIPÓTESE até a coleta P001.
+2. Preço: os concorrentes vão de US$ 4,99 (20 páginas, editora) a US$ 13,50 (78 páginas, KDP) [E0004, E0005]. Para 24 páginas, a faixa provável fica entre US$ 6,99 e US$ 8,99. Abaixo de US$ 9,99 o royalty é de 50% (`config/kdp-reference.json`). A estimativa só fecha com o custo de impressão da calculadora do KDP.
+3. Capa: o padrão é a arca grande, animais em pares e céu claro. Diferenciar com Lia e Noé em destaque e a faixa "História + colorir + atividades".
 
-## 3. Mapa do nicho
-| Subnicho | Publico (idade, comprador) | Formatos | Sinais de demanda [IDs] | Sazonalidade | Observacoes |
-|---|---|---|---|---|---|
-| PREENCHER | | | | | |
-
-## 4. Alternativas (minimo 2 fora do tema pedido ou adjacentes)
-| Alternativa | Por que considerar [IDs] | Risco |
-|---|---|---|
-| PREENCHER | | |
-
-## 5. Palavras-chave
-Resumo do `keywords.csv`: termos principais por marketplace e o que indicam.
-
-## 6. Mercados e idiomas candidatos
-| Idioma | Marketplace | Sinais [IDs] | Recomendacao (priorizar / testar / nao agora) | Justificativa |
-|---|---|---|---|---|
-| PREENCHER | | | | |
-
-## 7. Limitacoes
-PREENCHER: dados ausentes, ferramentas nao usadas, datas antigas, vieses.
-
-## 8. Proximos passos
-PREENCHER: o que o `competitor-intelligence` deve examinar em R2.
+## Limitações
+Sem dados da Amazon (BSR, avaliações, número de resultados). As lojas consultadas mostram preço e conteúdo, mas não vendas. O R2 (avaliações dos concorrentes) depende da coleta manual.

@@ -6,7 +6,6 @@ Tema: $ARGUMENTS
 
 1. Descubra o proximo ID livre `N000X` em `research/` e crie um slug curto, sem acentos.
 2. Copie `templates/research/` para `research/N000X-slug/` e substitua `__ID__`, `__TITLE__` e `__DATE__` (data de hoje).
-3. Pergunte ao operador, se ainda nao estiver claro: publico, formatos, marketplaces de interesse e ferramentas disponiveis.
-   Registre as respostas em `status.json` (`questions`, `marketplaces`).
+3. Defina publico, formatos, marketplaces e perguntas por conta propria; registre em `status.json` e as premissas em `docs/DECISIONS.md`.
 4. Chame o agente `market-intelligence` para a etapa R1, seguindo `docs/stage-gates.md`.
-5. Atualize `status.json`, `decisions.md` e proponha commit `[N000X-slug] R1: pesquisa aberta`.
+5. Atualize `status.json`, `decisions.md` e faca commit `[N000X-slug] R1: pesquisa aberta`.

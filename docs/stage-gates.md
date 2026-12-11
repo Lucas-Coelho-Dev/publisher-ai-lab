@@ -1,8 +1,8 @@
 # Criterios de aprovacao por etapa
 
-Cada etapa so termina quando **todos** os itens obrigatorios estao cumpridos. Etapas com portao humano exigem,
-alem disso, que o operador escreva a aprovacao (ex.: `/aprovar B0001-noe B1`). O coordenador registra
-`approved_by`, `approved_at` e a nota em `status.json` e em `decisions.md`.
+Cada etapa so termina quando **todos** os itens obrigatorios estao cumpridos. O Claude avanca sozinho nas etapas
+**auto**. Nas etapas **humano** (P3 folhas-modelo e P7 publicacao) o operador avalia e escreve a aprovacao;
+o Claude registra `approved_by`, `approved_at` e a nota em `status.json` e em `docs/DECISIONS.md`.
 
 Legenda do portao: **auto** = segue apos checklist completo; **humano** = operador aprova;
 **revisor + humano** = veredito APROVADO (ou COM RESSALVAS) do revisor e aprovacao do operador.
@@ -50,73 +50,50 @@ Regras gerais (valem para todas as etapas):
 
 ## Livro
 
-### B0 Abertura (humano)
-- [ ] `research_id` aponta para pesquisa com R4 aprovado.
-- [ ] Formato, faixa etaria, nivel de fidelidade biblica (se aplicavel) e serie definidos em `status.json`.
-- [ ] `target_editions` iniciais com justificativa da pesquisa.
-- [ ] Ferramentas externas previstas listadas em `status.json -> tools`.
+### P1 Plano (auto)
+- [ ] `brief.md` em no maximo uma pagina: publico, proposta, diferencial, estrutura, decisoes.
+- [ ] `pages.md`: cada pagina com funcao clara, texto final curto, ilustracao e ferramenta.
+- [ ] Numero par de paginas e minimo de 24 (paperback).
+- [ ] `visual-bible.md` com blocos fixos de estilo, restricoes, personagens, animais e objetos recorrentes.
+- [ ] Decisoes biblicas definidas (representacao de Deus, temas delicados, acrescimos ficcionais).
 
-### B1 Conceito (humano)
-- [ ] Promessa do livro em uma frase e diferencial ligado a lacunas de R2.
-- [ ] Plano de paginas completo (numero, tipo, resumo), coerente com o formato.
-- [ ] Fichas de personagem completas para todos os personagens recorrentes.
-- [ ] Referencias biblicas por episodio (se aplicavel).
-- [ ] Riscos de originalidade checados (nomes e titulo pesquisados).
+### P2 Prompts e rascunho (auto)
+- [ ] Prompts gerados por `tools/build_prompts.py`, sem lacunas para o operador preencher.
+- [ ] Folhas-modelo antes das cenas; cada cena lista as referencias a anexar.
+- [ ] Prompt de capa com medidas calculadas e texto definido.
+- [ ] Atividades exatas geradas por script, com solucoes.
+- [ ] PDF-rascunho gerado por `tools/build_interior.py` com o numero certo de paginas.
+- [ ] `production/production-log.csv` com uma linha por item a produzir.
 
-### B2 Manuscrito (auto, segue para B3)
-- [ ] Todas as paginas do plano preenchidas (texto, cena, atividade).
-- [ ] Atividades com instrucoes e gabarito.
-- [ ] Notas de localizacao para trechos dificeis.
-- [ ] Nenhuma citacao biblica literal sem licenca registrada.
+### P3 Folhas-modelo (humano)
+- [ ] Todas as folhas importadas e conferidas pelo Claude (marcas fixas de cada personagem visiveis).
+- [ ] Operador avaliou e aprovou as folhas que servirao de referencia.
 
-### B3 Revisao editorial e biblica (revisor + humano)
-- [ ] `review-report.md` com checklist completo.
-- [ ] Zero achados BLOQUEANTES e zero IMPORTANTES em aberto.
-- [ ] Veredito APROVADO ou APROVADO COM RESSALVAS.
-- [ ] Se REPROVADO: etapa volta para B2 com `changes_requested`; nova revisao gera `review-report-v2.md`.
+### P4 Ilustracoes e capa (auto, com correcoes)
+- [ ] Cada ilustracao conferida: consistencia, anatomia, linhas fechadas, sem cinza nem texto, margem, resolucao.
+- [ ] Nenhuma composicao repetida.
+- [ ] Capa: legivel em miniatura, sem elementos de concorrentes, medidas pela calculadora do KDP.
+- [ ] Versao aprovada registrada no controle de producao.
 
-### B4 Producao visual (humano)
-- [ ] `visual-bible.md` com fichas visuais e imagem de referencia aprovada por personagem.
-- [ ] `image-plan.csv` cobre todas as paginas do manuscrito.
-- [ ] Todas as imagens importadas avaliadas em `image-qa.csv` com resultado APROVADA.
-- [ ] Paginas de colorir: linhas fechadas, sem cinza, sem repeticao de composicao.
-- [ ] Resolucao suficiente para o tamanho de impressao (meta 300 DPI).
-- [ ] Ferramenta e data de cada imagem no `ai-content-log.csv`.
+### P5 Diagramacao (auto)
+- [ ] PDF gerado sem imagens pendentes e sem alerta de resolucao.
+- [ ] Margens e tamanho conforme `prompts/layout.md`; fontes incorporadas.
 
-### B5 Capa (humano)
-- [ ] `cover-brief.md` lista padroes de mercado usados e elementos de concorrentes evitados.
-- [ ] Titulo e subtitulo legiveis em miniatura.
-- [ ] Personagens consistentes com a biblia visual.
-- [ ] Nenhum logotipo, selo ou alegacao enganosa (ex.: "best-seller" sem base).
-- [ ] Dimensoes da capa completa (frente, lombada, verso, sangria) calculadas para a contagem final de paginas.
-- [ ] `cover-qa.md` preenchido sem falhas.
+### P6 Revisao tecnica (auto, bloqueante)
+- [ ] `quality/technical-review.md` sem itens bloqueantes.
+- [ ] Revisao editorial e biblica independente com veredito APROVADO ou APROVADO COM RESSALVAS.
+- [ ] Busca de titulos iguais feita; autor/selo definido; declaracao de IA preparada.
 
-### B6 Localizacao (revisor + humano, por edicao)
-- [ ] Edicao justificada por pesquisa em `localization-plan.md`.
-- [ ] Variante linguistica definida.
-- [ ] Texto localizado completo e revisado (`06-localization/<lang>/review-report.md` APROVADO).
-- [ ] Traducao biblica usada e situacao de licenca registradas.
-- [ ] Texto cabe nas areas previstas da diagramacao.
+### P7 Publicacao (humano, por edicao)
+- [ ] Operador conferiu a previa do KDP e publicou manualmente.
+- [ ] `production/publication-record.md` preenchido (data, ASIN, preco, respostas de IA). Nenhuma credencial em arquivo.
 
-### B7 Metadados (humano, por edicao)
-- [ ] Titulo, subtitulo, descricao, palavras-chave, categorias e faixa etaria preenchidos.
-- [ ] Limites de caracteres conferidos na documentacao vigente (data registrada).
-- [ ] Sem marcas de terceiros, nomes de autores concorrentes ou promessas enganosas.
-- [ ] Preco proposto com royalty por unidade calculado e fonte do custo de impressao.
+### P8 Localizacao (auto + revisao, uma lingua por vez)
+- [ ] Edicao-mestre validada antes de comecar.
+- [ ] Idioma justificado por pesquisa em `localization-plan.md`.
+- [ ] Texto adaptado (nao literal), atividades refeitas no idioma, titulo e metadados nativos.
+- [ ] Revisao independente aprovada.
 
-### B8 Pacote final (humano, por edicao)
-- [ ] `print-specs.md` conferido com `config/kdp-reference.json` atualizado (verified_at recente).
-- [ ] `preflight.md` sem falhas: dimensoes, sangria, margens, fontes, resolucao, paginas, PDF integro.
-- [ ] Interior e capa revisados visualmente pelo operador (prova digital do KDP quando disponivel).
-- [ ] Respostas da declaracao de IA preparadas a partir do `ai-content-log.csv`.
-- [ ] Recomendado: pedir copia de prova impressa antes da primeira edicao de cada formato.
-
-### B9 Publicacao (humano)
-- [ ] Operador publicou manualmente e preencheu `publication-record.md` (data, ASIN, preco, respostas de IA).
-- [ ] Nenhuma credencial registrada em arquivo.
-
-### B10 Acompanhamento (continuo)
+### P9 Acompanhamento (continuo)
 - [ ] Relatorios importados com periodo e fonte.
-- [ ] Recomendacoes separadas por tipo (produto, capa, descricao, palavras-chave, preco, estrategia).
-- [ ] Cada recomendacao com evidencia e nivel de confianca.
-- [ ] Nenhuma alteracao feita: toda mudanca vira nova decisao do operador.
+- [ ] Recomendacoes com evidencia e confianca; nenhuma alteracao feita sem o operador.

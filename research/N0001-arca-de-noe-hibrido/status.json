@@ -26,7 +26,7 @@
       "status": "waiting_operator",
       "approved_by": null,
       "approved_at": null,
-      "notes": ""
+      "notes": "Pesquisa de mesa feita em 2026-12-11 (parcial). Coleta P001 na Amazon pendente; nao bloqueia a producao do B0001 por decisao do operador."
     },
     "R2-competitors": {
       "status": "not_started",
@@ -78,6 +78,11 @@
     {
       "date": "2026-12-11",
       "event": "Operador escolheu pesquisa antes de abrir o livro. Rascunhos de conceito e personagens guardados em drafts/ (nao aprovados). Prompts P001 e P002 criados.",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Operador pediu producao do B0001 em paralelo (prompt mestre). Pesquisa de mesa registrada; rascunhos de 40 paginas substituidos pelo plano de 24 paginas em books/B0001-arca-de-noe.",
       "by": "coordinator"
     }
   ]

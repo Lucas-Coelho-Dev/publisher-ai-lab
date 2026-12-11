@@ -4,18 +4,18 @@ Este documento resume os controles. Os criterios formais ficam em `docs/stage-ga
 
 | Controle | Onde e verificado | Responsavel |
 |---|---|---|
-| Originalidade de texto, titulo e personagens | B1, B3 | story-architect, editorial-biblical-reviewer |
-| Direitos autorais e marcas (capas, metadados) | R2, B5, B7 | competitor-intelligence, visual-production-director, localization-kdp-specialist |
-| Licenca de traducoes biblicas | B2, B3, B6 | editorial-biblical-reviewer (`config/bible-policy.json`) |
-| Adequacao a idade | B1, B3, B4 | editorial-biblical-reviewer, visual-production-director |
-| Fidelidade biblica configuravel | B3, B6 | editorial-biblical-reviewer |
-| Coerencia narrativa | B3 | editorial-biblical-reviewer |
-| Repeticao de paginas | B3 (texto/cenas), B4 (imagens) | editorial-biblical-reviewer, visual-production-director |
-| Qualidade de imagens | B4, B5 (`image-qa.csv`, `cover-qa.md`) | visual-production-director |
-| Dimensoes, sangria e margens | B8 (`print-specs.md`) | localization-kdp-specialist |
-| Integridade de PDFs | B8 (`preflight.md`) | localization-kdp-specialist + operador |
-| Requisitos de publicacao KDP | B7, B8 | localization-kdp-specialist |
-| Declaracao de conteudo de IA | Todas as etapas (`ai-content-log.csv`), B8, B9 | todos os agentes; coordenador consolida |
+| Originalidade de texto, titulo e personagens | P1, P6 | story-architect, editorial-biblical-reviewer |
+| Direitos autorais e marcas (capas, metadados) | R2, P4, P7 | competitor-intelligence, visual-production-director, localization-kdp-specialist |
+| Licenca de traducoes biblicas | P1, P6, P8 | editorial-biblical-reviewer (`config/bible-policy.json`) |
+| Adequacao a idade | P1, P6, P3/P4 | editorial-biblical-reviewer, visual-production-director |
+| Fidelidade biblica configuravel | P6, P8 | editorial-biblical-reviewer |
+| Coerencia narrativa | P6 | editorial-biblical-reviewer |
+| Repeticao de paginas | P6 (texto/cenas), P3/P4 (imagens) | editorial-biblical-reviewer, visual-production-director |
+| Qualidade de imagens | P3/P4, P4 (`image-qa.csv`, `cover-qa.md`) | visual-production-director |
+| Dimensoes, sangria e margens | P5/P6 (`print-specs.md`) | localization-kdp-specialist |
+| Integridade de PDFs | P5/P6 (`preflight.md`) | localization-kdp-specialist + operador |
+| Requisitos de publicacao KDP | P7, P5/P6 | localization-kdp-specialist |
+| Declaracao de conteudo de IA | Todas as etapas (`ai-content-log.csv`), P5/P6, P7 | todos os agentes; coordenador consolida |
 
 ## Conteudo gerado por IA
 Fonte: https://kdp.amazon.com/en_US/help/topic/G200672390 (conferida em 2026-12-11).

@@ -45,11 +45,14 @@ $templateDir = Join-Path $Root (Join-Path 'templates' $Type)
 if (-not (Test-Path -LiteralPath $templateDir)) { throw "Template nao encontrado: $templateDir" }
 
 if ($Type -eq 'book') {
-    if (-not $ResearchId) { throw 'Informe -ResearchId: livros so podem ser abertos a partir de pesquisa aprovada em R4.' }
-    $rStatus = Join-Path $Root (Join-Path 'research' (Join-Path $ResearchId 'status.json'))
-    if (-not (Test-Path -LiteralPath $rStatus)) { throw "Pesquisa $ResearchId nao encontrada." }
-    $r = [System.IO.File]::ReadAllText($rStatus, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
-    if ($r.stages.'R4-decision'.status -ne 'approved') { throw "Pesquisa $ResearchId ainda nao tem R4 aprovado pelo operador." }
+    if ($ResearchId) {
+        $rStatus = Join-Path $Root (Join-Path 'research' (Join-Path $ResearchId 'status.json'))
+        if (-not (Test-Path -LiteralPath $rStatus)) { throw "Pesquisa $ResearchId nao encontrada." }
+        $r = [System.IO.File]::ReadAllText($rStatus, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+        if ($r.stages.'R4-decision'.status -ne 'approved') { Write-Warning "Pesquisa $ResearchId ainda sem decisao R4: o livro segue em paralelo, registre a premissa em docs/DECISIONS.md." }
+    } else {
+        Write-Warning 'Livro sem pesquisa vinculada: registre o motivo em docs/DECISIONS.md.'
+    }
 }
 
 # Proximo numero livre

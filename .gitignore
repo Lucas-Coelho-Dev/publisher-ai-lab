@@ -7,14 +7,9 @@
 *.key
 *.pem
 
-# Arquivos pesados de producao (guardar em pasta sincronizada; ver docs/workflow.md secao 10)
-books/*/04-visual/images/*
-!books/*/04-visual/images/.gitkeep
-!books/*/04-visual/images/ref_*
-books/*/05-cover/files/*
-!books/*/05-cover/files/.gitkeep
-books/*/08-print-package/final/*
-!books/*/08-print-package/final/.gitkeep
+# PDFs finais (entregues na conversa; regeneraveis pelos scripts)
+books/*/production/final/*
+!books/*/production/final/.gitkeep
 
 # Sistema
 Thumbs.db

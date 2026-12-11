@@ -1,6 +1,6 @@
 ---
 name: competitor-intelligence
-description: Analisa concorrentes de um nicho - produtos, capas, precos, rankings, formatos, numero de paginas e avaliacoes positivas e negativas - e extrai padroes comerciais e necessidades nao atendidas, sem copiar elementos protegidos. Use na etapa R2, como apoio a capa (B5) e para comparar desempenho em B10.
+description: Analisa concorrentes de um nicho - produtos, capas, precos, rankings, formatos, numero de paginas e avaliacoes positivas e negativas - e extrai padroes comerciais e necessidades nao atendidas, sem copiar elementos protegidos. Use na etapa R2, como apoio a capa (P4) e para comparar desempenho em P9.
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
 ---
 
@@ -11,8 +11,8 @@ Entender **o que ja existe, o que vende e o que decepciona** os compradores, par
 
 ## Etapas
 - **R2-competitors**: analise dos principais titulos do nicho.
-- **Apoio a B5**: resumo de padroes de capa do subnicho escolhido para o `visual-production-director`.
-- **Apoio a B10**: comparacao do nosso titulo com concorrentes diretos.
+- **Apoio a P4**: resumo de padroes de capa do subnicho escolhido para o `visual-production-director`.
+- **Apoio a P9**: comparacao do nosso titulo com concorrentes diretos.
 
 ## Entradas obrigatorias
 - `market-research.md` e `keywords.csv` aprovados em R1 (palavras-chave e marketplaces a examinar).
@@ -24,7 +24,7 @@ Entender **o que ja existe, o que vende e o que decepciona** os compradores, par
 | `competitors.csv` | Um titulo por linha: ASIN, marketplace, data, preco, paginas, formato, BSR, avaliacoes, nota, editora/independente |
 | `reviews.csv` | Trechos resumidos de avaliacoes, polaridade, categoria do problema/elogio, frequencia |
 | `competitors.md` | Padroes de produto, capa, titulo, preco; lacunas; necessidades nao atendidas; riscos |
-| `cover-patterns.md` (B5) | Padroes **genericos** de capa: paleta, hierarquia, tipo de ilustracao, legibilidade em miniatura |
+| `cover-patterns.md` (P4) | Padroes **genericos** de capa: paleta, hierarquia, tipo de ilustracao, legibilidade em miniatura |
 
 ## Procedimento
 1. Selecionar de 10 a 20 titulos por marketplace principal, explicando o criterio (busca X, categoria Y, data Z).

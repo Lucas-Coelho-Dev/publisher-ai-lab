@@ -1,0 +1,303 @@
+{
+ "_doc": "Layout do interior. Gere o PDF com: python tools/build_interior.py books/B0001-arca-de-noe/production/layout.json",
+ "title": "A Arca de Noé e a Pombinha Lia",
+ "author": "[AUTOR/SELO]",
+ "trim_in": [
+  8.5,
+  11
+ ],
+ "bleed": false,
+ "safety_margin_in": 0.5,
+ "min_dpi": 300,
+ "output": "final/B0001_interior_pt.pdf",
+ "images": {
+  "I-01": {
+   "file": "assets/illustrations/I-01.png"
+  },
+  "I-02": {
+   "file": "assets/illustrations/I-02.png"
+  },
+  "I-03": {
+   "file": "assets/illustrations/I-03.png"
+  },
+  "I-04": {
+   "file": "assets/illustrations/I-04.png"
+  },
+  "I-05": {
+   "file": "assets/illustrations/I-05.png"
+  },
+  "I-06": {
+   "file": "assets/illustrations/I-06.png"
+  },
+  "I-07": {
+   "file": "assets/illustrations/I-07.png"
+  },
+  "I-08": {
+   "file": "assets/illustrations/I-08.png"
+  },
+  "I-09": {
+   "file": "assets/illustrations/I-09.png"
+  },
+  "I-10": {
+   "file": "assets/illustrations/I-10.png"
+  },
+  "I-11": {
+   "file": "assets/illustrations/I-11.png"
+  },
+  "I-12": {
+   "file": "assets/illustrations/I-12.png"
+  },
+  "I-13": {
+   "file": "assets/illustrations/I-13.png"
+  },
+  "I-14": {
+   "file": "assets/illustrations/I-14.png"
+  },
+  "LIA-SENTADA": {
+   "file": "assets/character-sheets/CS-05_lia-poses.png",
+   "crop": [
+    0,
+    0,
+    0.5,
+    0.5
+   ],
+   "note": "recorte de CS-05"
+  },
+  "LIA-CURIOSA": {
+   "file": "assets/character-sheets/CS-05_lia-poses.png",
+   "crop": [
+    0.5,
+    0,
+    1,
+    0.5
+   ],
+   "note": "recorte de CS-05"
+  },
+  "LIA-VOANDO": {
+   "file": "assets/character-sheets/CS-05_lia-poses.png",
+   "crop": [
+    0,
+    0.5,
+    0.5,
+    1
+   ],
+   "note": "recorte de CS-05"
+  },
+  "LIA-ACENANDO": {
+   "file": "assets/character-sheets/CS-05_lia-poses.png",
+   "crop": [
+    0.5,
+    0.5,
+    1,
+    1
+   ],
+   "note": "recorte de CS-05"
+  },
+  "A-01": {
+   "file": "assets/activities/A-01_labirinto.png"
+  },
+  "A-01S": {
+   "file": "assets/activities/A-01_labirinto_solucao.png"
+  },
+  "A-02": {
+   "file": "assets/activities/A-02_caca-palavras.png"
+  },
+  "A-02S": {
+   "file": "assets/activities/A-02_caca-palavras_solucao.png"
+  },
+  "A-03": {
+   "file": "assets/activities/A-03_ligue-os-pontos.png"
+  },
+  "A-03S": {
+   "file": "assets/activities/A-03_ligue-os-pontos_solucao.png"
+  }
+ },
+ "pages": [
+  {
+   "n": 1,
+   "type": "title",
+   "title": "A Arca de Noé e a Pombinha Lia",
+   "subtitle": "História bíblica para colorir com atividades",
+   "image": "I-01"
+  },
+  {
+   "n": 2,
+   "type": "owner",
+   "image": "LIA-SENTADA",
+   "credits": "Texto e ilustrações criados com apoio de ferramentas de inteligência artificial e revisados por [AUTOR/SELO].\n© 2026 [AUTOR/SELO]. Todos os direitos reservados."
+  },
+  {
+   "n": 3,
+   "type": "full_image",
+   "heading": "Conheça os personagens",
+   "subheading": "Em cima: Noé, a esposa de Noé e a pombinha Lia. Embaixo: os filhos Sem, Cam e Jafé.",
+   "image": "I-02"
+  },
+  {
+   "n": 4,
+   "type": "scene",
+   "text": "Há muito tempo, as pessoas se afastaram de Deus e só pensavam em fazer o mal. Mas Noé era diferente. Ele amava a Deus e conversava com Ele todos os dias.",
+   "image": "I-03"
+  },
+  {
+   "n": 5,
+   "type": "scene",
+   "text": "Um dia, Deus falou com Noé: — Vai cair uma grande chuva. Construa uma arca bem grande, para você, sua família e os animais.",
+   "image": "I-04"
+  },
+  {
+   "n": 6,
+   "type": "scene",
+   "text": "Noé obedeceu. Ele e os filhos, Sem, Cam e Jafé, cortaram, mediram e martelaram. Toc, toc, toc! Lia, uma pombinha curiosa, observava tudo.",
+   "image": "I-05"
+  },
+  {
+   "n": 7,
+   "type": "activity",
+   "heading": "Ajude os animais a chegar até a arca!",
+   "image": "A-01"
+  },
+  {
+   "n": 8,
+   "type": "scene",
+   "text": "Quando a arca ficou pronta, os animais chegaram, de dois em dois: elefantes, girafas, leões, zebras... e até duas pombinhas! Uma delas era Lia.",
+   "image": "I-06"
+  },
+  {
+   "n": 9,
+   "type": "scene",
+   "text": "Noé, sua esposa, os três filhos e as esposas deles entraram na arca. Então Deus fechou a porta. Plic, plic... a chuva começou.",
+   "image": "I-07"
+  },
+  {
+   "n": 10,
+   "type": "scene",
+   "text": "Choveu por quarenta dias e quarenta noites. Dentro da arca, a família cuidava de todos: dava comida, água e muito carinho.",
+   "image": "I-08"
+  },
+  {
+   "n": 11,
+   "type": "scene",
+   "text": "A água cobriu a terra, mas a arca boiava em segurança. Deus estava cuidando de cada um ali dentro.",
+   "image": "I-09"
+  },
+  {
+   "n": 12,
+   "type": "activity",
+   "heading": "Caça-palavras",
+   "subheading": "Encontre as palavras da história. Elas estão na horizontal e na vertical.",
+   "image": "A-02"
+  },
+  {
+   "n": 13,
+   "type": "scene",
+   "text": "Deus se lembrou de Noé e mandou um vento. A água foi baixando, e a arca parou no alto das montanhas.",
+   "image": "I-10"
+  },
+  {
+   "n": 14,
+   "type": "scene",
+   "text": "Noé soltou Lia pela janela. À tarde, ela voltou com uma folhinha de oliveira no bico! Era sinal de que a terra estava secando.",
+   "image": "I-11"
+  },
+  {
+   "n": 15,
+   "type": "scene",
+   "text": "Todos saíram da arca e agradeceram a Deus. No céu apareceu um arco-íris. Deus prometeu: — Nunca mais um dilúvio vai cobrir a terra.",
+   "image": "I-12"
+  },
+  {
+   "n": 16,
+   "type": "activity",
+   "heading": "Ligue os pontos",
+   "subheading": "Ligue de 1 a 30 e descubra o que Noé construiu.",
+   "image": "A-03"
+  },
+  {
+   "n": 17,
+   "type": "sequence",
+   "heading": "Escreva 1, 2, 3 e 4 na ordem em que aconteceu.",
+   "images": [
+    "I-09",
+    "I-04",
+    "I-11",
+    "I-06"
+   ]
+  },
+  {
+   "n": 18,
+   "type": "full_image",
+   "heading": "Quem está na janela?",
+   "subheading": "Desenhe seu animal favorito olhando pela janela da arca.",
+   "image": "I-13"
+  },
+  {
+   "n": 19,
+   "type": "questions",
+   "heading": "Vamos conversar?",
+   "questions": [
+    "Quem pediu para Noé construir a arca?",
+    "Como os animais entraram na arca?",
+    "O que Lia trouxe no bico?",
+    "O que o arco-íris nos lembra?",
+    "Noé obedeceu mesmo sem ver a chuva. Quando é difícil para você obedecer?",
+    "Como você pode cuidar de um animal ou da natureza esta semana?"
+   ],
+   "image": "LIA-CURIOSA"
+  },
+  {
+   "n": 20,
+   "type": "full_image",
+   "heading": "Meu arco-íris de promessas",
+   "subheading": "Em cada faixa, escreva ou desenhe algo pelo qual você agradece a Deus. Depois, pinte!",
+   "image": "I-14"
+  },
+  {
+   "n": 21,
+   "type": "certificate",
+   "heading": "Amigo da Arca",
+   "text": "ouviu a história de Noé, coloriu e aprendeu que Deus cumpre suas promessas.",
+   "image": "LIA-VOANDO"
+  },
+  {
+   "n": 22,
+   "type": "answers",
+   "heading": "Respostas",
+   "items": [
+    {
+     "label": "Labirinto",
+     "image": "A-01S"
+    },
+    {
+     "label": "Caça-palavras",
+     "image": "A-02S"
+    },
+    {
+     "label": "Ligue os pontos",
+     "image": "A-03S"
+    },
+    {
+     "label": "Ordem da história",
+     "text": "1. Deus fala com Noé\n2. Os animais chegam\n3. A arca nas águas\n4. Lia traz a folha"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "type": "text",
+   "heading": "Para pais e professores",
+   "paragraphs": [
+    "Este livro conta Gênesis 6 a 9 em linguagem simples para crianças de 6 a 8 anos. Alguns detalhes, como o nome da pombinha Lia e as cenas de cuidado com os animais, foram imaginados para ajudar a criança a acompanhar a história, sem mudar a mensagem bíblica.",
+    "Leia junto, uma cena por vez. Depois de colorir, faça a pergunta da página “Vamos conversar?” que combina com a cena.",
+    "Para ler na Bíblia: Gênesis 6:9-22; 7:1-16; 8:1-22; 9:8-17.",
+    "Dica: lápis de cor e giz de cera funcionam melhor. Canetinhas podem atravessar o papel."
+   ]
+  },
+  {
+   "n": 24,
+   "type": "end",
+   "text": "Deus cuida de você também.\nFim!",
+   "image": "LIA-ACENANDO"
+  }
+ ]
+}

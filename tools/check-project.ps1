@@ -165,8 +165,12 @@ foreach ($pair in @(@('research', 'research'), @('books', 'book'))) {
 }
 
 foreach ($b in ($summary | Where-Object { $_.Tipo -eq 'book' })) {
-    if (-not $b._research -or -not $approvedResearch.ContainsKey($b._research)) {
-        Add-Err "books/$($b.Id): research_id '$($b._research)' nao existe ou nao tem R4 aprovado"
+    if (-not $b._research) {
+        Add-Warn "books/$($b.Id): sem pesquisa vinculada (research_id vazio)"
+    } elseif (-not (Test-Path -LiteralPath (Join-Path $Root (Join-Path 'research' $b._research)))) {
+        Add-Err "books/$($b.Id): research_id '$($b._research)' nao existe"
+    } elseif (-not $approvedResearch.ContainsKey($b._research)) {
+        Add-Warn "books/$($b.Id): pesquisa $($b._research) ainda sem decisao R4 (livro em paralelo)"
     }
 }
 

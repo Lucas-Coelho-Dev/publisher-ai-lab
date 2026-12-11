@@ -10,7 +10,7 @@
 4. As colunas do relatorio do KDP podem mudar. Na primeira importacao de cada tipo de relatorio, o coordenador
    descreve o mapeamento de colunas em `sales/import-log.csv` e pede confirmacao ao operador.
 
-## Analisar (B10, agente `market-intelligence`)
+## Analisar (P9, agente `market-intelligence`)
 Relatorio mensal em `sales/reports/AAAA-MM_analise.md` (template `templates/sales/sales-analysis.md`) com:
 - Unidades e royalties por livro, edicao, marketplace, formato e idioma.
 - Evolucao temporal (mes a mes; nao concluir tendencia com menos de 3 periodos).
@@ -23,4 +23,4 @@ Relatorio mensal em `sales/reports/AAAA-MM_analise.md` (template `templates/sale
 - Royalties do relatorio sao FATO para o periodo; projecoes sao ESTIMATIVA.
 - Poucas vendas nao permitem conclusoes estatisticas: declarar isso explicitamente.
 - O sistema nunca altera produtos publicados. Cada recomendacao aceita vira decisao do operador e,
-  se mudar o livro, nova versao no fluxo (B5, B7 ou B8 conforme o caso).
+  se mudar o livro, nova versao no fluxo (P4, P7 ou P5/P6 conforme o caso).
