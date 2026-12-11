@@ -12,32 +12,142 @@
   "bleed": false,
   "interior": "black",
   "working_language": "pt",
-  "biblical": {"applies": true, "fidelity_level": "adapted", "doctrinal_sensitivity": "ecumenical", "translation_for_quotes": null},
-  "tools": {"images": ["Picsart Flow"], "activities": ["tools/make_activities.py"], "layout": ["tools/build_interior.py"], "cover": ["Picsart Flow", "Canva", "KDP cover template"]},
+  "biblical": {
+    "applies": true,
+    "fidelity_level": "adapted",
+    "doctrinal_sensitivity": "ecumenical",
+    "translation_for_quotes": null
+  },
+  "tools": {
+    "images": [
+      "ChatGPT Images (prompt mestre)",
+      "Picsart Flow (alternativa)"
+    ],
+    "activities": [
+      "tools/make_activities.py"
+    ],
+    "layout": [
+      "tools/build_interior.py"
+    ],
+    "cover": [
+      "Picsart Flow",
+      "Canva",
+      "KDP cover template"
+    ]
+  },
   "target_editions": [
-    {"language": "pt", "variant": "pt-BR", "marketplaces": ["amazon.com", "amazon.es"], "format": "paperback", "justification": "Edicao-mestre para validar o livro. Paperback KDP nao e vendido em amazon.com.br.", "status": "in_production"},
-    {"language": "en", "variant": "en-US", "marketplaces": ["amazon.com"], "format": "paperback", "justification": "Recomendada como primeira edicao comercial apos validar a pt (hipotese; pesquisa N0001 em andamento)", "status": "planned"}
+    {
+      "language": "pt",
+      "variant": "pt-BR",
+      "marketplaces": [
+        "amazon.com",
+        "amazon.es"
+      ],
+      "format": "paperback",
+      "justification": "Edicao-mestre para validar o livro. Paperback KDP nao e vendido em amazon.com.br.",
+      "status": "in_production"
+    },
+    {
+      "language": "en",
+      "variant": "en-US",
+      "marketplaces": [
+        "amazon.com"
+      ],
+      "format": "paperback",
+      "justification": "Recomendada como primeira edicao comercial apos validar a pt (hipotese; pesquisa N0001 em andamento)",
+      "status": "planned"
+    }
   ],
   "created_at": "2026-12-11",
   "updated_at": "2026-12-11",
   "current_stage": "P3-character-reference",
   "stages": {
-    "P1-plan": {"status": "approved", "approved_by": "auto-checklist", "approved_at": "2026-12-11", "notes": "Brief, 24 paginas e biblia visual"},
-    "P2-prompts": {"status": "approved", "approved_by": "auto-checklist", "approved_at": "2026-12-11", "notes": "Pacote de prompts, atividades e PDF-rascunho"},
-    "P3-character-reference": {"status": "waiting_operator", "approved_by": null, "approved_at": null, "notes": "Gerar CS-00 a CS-05 no Picsart Flow"},
-    "P4-illustrations": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "P5-layout": {"status": "in_progress", "approved_by": null, "approved_at": null, "notes": "Rascunho de 24 paginas gerado; faltam imagens"},
-    "P6-quality": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "P7-publication": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
-    "P8-localization": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": "So apos validar a edicao pt"},
-    "P9-monitoring": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""}
+    "P1-plan": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-11",
+      "notes": "Brief, 24 paginas e biblia visual"
+    },
+    "P2-prompts": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-11",
+      "notes": "Pacote de prompts, atividades e PDF-rascunho"
+    },
+    "P3-character-reference": {
+      "status": "waiting_operator",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "Gerar CS-00 a CS-05 no Picsart Flow"
+    },
+    "P4-illustrations": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P5-layout": {
+      "status": "in_progress",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "Rascunho de 24 paginas gerado; faltam imagens"
+    },
+    "P6-quality": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P7-publication": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P8-localization": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "So apos validar a edicao pt"
+    },
+    "P9-monitoring": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    }
   },
   "pending_operator_actions": [
-    {"id": "T-01", "created_at": "2026-12-11", "stage": "P3-character-reference", "tool": "Picsart Flow", "description": "Teste de recursos e geracao das folhas CS-00 a CS-05", "prompt_file": "prompts/README.md", "expected_import": "assets/character-sheets/"},
-    {"id": "T-00", "created_at": "2026-12-11", "stage": "P6-quality", "tool": "Amazon (manual)", "description": "Buscar titulos iguais ou muito parecidos", "prompt_file": null, "expected_import": "research/N0001-arca-de-noe-hibrido/imports/"}
+    {
+      "id": "T-01",
+      "created_at": "2026-12-11",
+      "stage": "P3-character-reference",
+      "tool": "ChatGPT Images",
+      "description": "Rodar o prompt mestre e gerar CS-01 a CS-05, I-01 a I-14 e a capa",
+      "prompt_file": "prompts/master-prompt-chatgpt.md",
+      "expected_import": "assets/character-sheets/"
+    },
+    {
+      "id": "T-00",
+      "created_at": "2026-12-11",
+      "stage": "P6-quality",
+      "tool": "Amazon (manual)",
+      "description": "Buscar titulos iguais ou muito parecidos",
+      "prompt_file": null,
+      "expected_import": "research/N0001-arca-de-noe-hibrido/imports/"
+    }
   ],
   "blockers": [],
   "history": [
-    {"date": "2026-12-11", "event": "Livro aberto por instrucao do operador; escopo reduzido para 24 paginas; pacote de producao criado", "by": "coordinator"}
+    {
+      "date": "2026-12-11",
+      "event": "Livro aberto por instrucao do operador; escopo reduzido para 24 paginas; pacote de producao criado",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Prompt mestre para ChatGPT Images criado; ferramenta principal de imagens trocada",
+      "by": "coordinator"
+    }
   ]
 }

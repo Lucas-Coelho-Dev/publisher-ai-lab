@@ -46,8 +46,8 @@ personagens fixos pela bíblia visual, folha-modelo como imagem de referência e
 ## 6. Ferramentas e scripts
 | Uso | Ferramenta |
 |---|---|
-| Ilustrações e folhas-modelo | Picsart Flow (operador executa os prompts) |
-| Capa | Picsart Flow (arte) + Canva (texto) + modelo da calculadora de capa do KDP |
+| Ilustrações e folhas-modelo | ChatGPT Images, numa conversa só, com o prompt mestre do livro (`prompts/master-prompt-chatgpt.md`); Picsart Flow como alternativa |
+| Capa | ChatGPT Images (arte) + Canva (texto) + modelo da calculadora de capa do KDP |
 | Atividades exatas (labirinto, caça-palavras, ligue os pontos) | `tools/make_activities.py` |
 | Prompts a partir da bíblia visual | `tools/build_prompts.py` |
 | PDF do interior | `tools/build_interior.py` (fonte Andika, OFL, em `tools/fonts/`) |

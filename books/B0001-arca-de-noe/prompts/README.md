@@ -1,5 +1,7 @@
 # Onde e em que ordem executar cada prompt — B0001
 
+> **Caminho principal (desde 2026-12-11): `master-prompt-chatgpt.md`**, uma conversa no ChatGPT que gera as folhas-modelo, as 14 ilustrações e a arte da capa em sequência. Os arquivos abaixo (Picsart Flow) ficam como alternativa e para correções pontuais.
+
 ## Ferramenta escolhida para cada tarefa
 | Tarefa | Ferramenta | Por quê | Situação |
 |---|---|---|---|
