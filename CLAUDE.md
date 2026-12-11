@@ -70,6 +70,7 @@ P1 a P3 acontecem na mesma resposta à ideia. Pesquisas longas de nicho (R1–R4
 |---|---|
 | Livro completo: ilustrações, páginas, capa, PDFs de interior e capa, listing | Color Koala, Publishing Mode (`books/<id>/prompts/color-koala.md`) |
 | Correções de páginas | Na mesma conversa do Color Koala (`prompts/review-fix.md`) |
+| Páginas em lote no Picsart (assinatura do operador) | CLI oficial `gen-ai` com manifesto (`books/<id>/picsart/`), GPT Image 2, uma imagem por página, sem texto; o operador roda no PC dele com login próprio. Texto e PDF pelo `tools/build_interior.py` |
 | Atividades exatas, se o Color Koala falhar nelas (labirinto, caça-palavras, ligue os pontos) | `tools/make_activities.py` (reserva) |
 | Montar PDF próprio, só se for preciso substituir páginas | `tools/build_interior.py` (reserva; fonte Andika OFL em `tools/fonts/`) |
 | Consistência do projeto | `tools/check-project.ps1` (Windows PowerShell 5.1+) |

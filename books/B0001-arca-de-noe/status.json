@@ -20,7 +20,8 @@
   },
   "tools": {
     "book_production": [
-      "Color Koala (Publishing Mode)"
+      "Picsart CLI gen-ai (GPT Image 2, lote)",
+      "tools/build_interior.py (texto e PDF)"
     ],
     "fallback": [
       "tools/make_activities.py",
@@ -108,9 +109,9 @@
       "id": "T-01",
       "created_at": "2026-12-11",
       "stage": "P4-tool-production",
-      "tool": "Color Koala (Publishing Mode)",
-      "description": "Colar o prompt unico, confirmar as configuracoes, revisar paginas e capa e baixar interior, capa e listing",
-      "prompt_file": "prompts/color-koala.md",
+      "tool": "Picsart CLI (gen-ai)",
+      "description": "Rodar picsart/gerar-paginas.ps1 no PC e enviar a pasta saida",
+      "prompt_file": "picsart/manifest.json",
       "expected_import": "assets/from-tool/"
     },
     {
@@ -148,6 +149,11 @@
     {
       "date": "2026-12-11",
       "event": "Fluxo novo (prompt mestre definitivo do operador): ideia -> pesquisa -> prompt unico -> Color Koala. Folhas-modelo, prompts por ilustracao e diagramacao por script removidos; livro refeito em ingles com 24 paginas no prompt",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Operador testou o prompt no Picsart Flow (saiu prancha unica). Preparado lote de 26 imagens pela CLI do Picsart com as miniaturas como referencia",
       "by": "coordinator"
     }
   ]
