@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "type": "research",
+  "id": "__ID__",
+  "title": "__TITLE__",
+  "created_at": "__DATE__",
+  "updated_at": "__DATE__",
+  "questions": [],
+  "marketplaces": [],
+  "current_stage": "R1-market",
+  "stages": {
+    "R1-market": {"status": "in_progress", "approved_by": null, "approved_at": null, "notes": ""},
+    "R2-competitors": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
+    "R3-scoring": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""},
+    "R4-decision": {"status": "not_started", "approved_by": null, "approved_at": null, "notes": ""}
+  },
+  "decision": null,
+  "pending_operator_actions": [],
+  "blockers": [],
+  "history": [
+    {"date": "__DATE__", "event": "Pesquisa criada", "by": "coordinator"}
+  ]
+}

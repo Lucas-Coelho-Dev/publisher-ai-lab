@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "description": "Idiomas e marketplaces candidatos. Nenhum idioma e publicado por padrao: cada edicao depende de pesquisa (target_editions no status.json do livro). Campos com verify=true ainda nao foram conferidos na documentacao do KDP.",
+  "working_language": "pt",
+  "languages": [
+    {
+      "code": "en",
+      "name": "Ingles",
+      "marketplaces": [
+        {"domain": "amazon.com", "currency": "USD", "paperback": true, "verify": false},
+        {"domain": "amazon.co.uk", "currency": "GBP", "paperback": true, "verify": false},
+        {"domain": "amazon.ca", "currency": "CAD", "paperback": true, "verify": true},
+        {"domain": "amazon.com.au", "currency": "AUD", "paperback": true, "verify": true}
+      ],
+      "notes": "Variacao US/UK de ortografia e vocabulario deve ser decidida por edicao."
+    },
+    {
+      "code": "es",
+      "name": "Espanhol",
+      "marketplaces": [
+        {"domain": "amazon.es", "currency": "EUR", "paperback": true, "verify": false},
+        {"domain": "amazon.com.mx", "currency": "MXN", "paperback": null, "verify": true},
+        {"domain": "amazon.com", "currency": "USD", "paperback": true, "verify": false, "notes": "Publico hispanico nos EUA"}
+      ],
+      "notes": "Espanha e America Latina diferem em vocabulario e tratamento (vosotros/ustedes). Decidir variante por edicao."
+    },
+    {
+      "code": "de",
+      "name": "Alemao",
+      "marketplaces": [{"domain": "amazon.de", "currency": "EUR", "paperback": true, "verify": false}],
+      "notes": "Mercado de livros cristaos com forte presenca de editoras estabelecidas; verificar concorrencia."
+    },
+    {
+      "code": "fr",
+      "name": "Frances",
+      "marketplaces": [
+        {"domain": "amazon.fr", "currency": "EUR", "paperback": true, "verify": false},
+        {"domain": "amazon.ca", "currency": "CAD", "paperback": true, "verify": true, "notes": "Quebec"}
+      ],
+      "notes": "Contexto laico forte na Franca; posicionamento de conteudo religioso deve ser pesquisado."
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "marketplaces": [{"domain": "amazon.it", "currency": "EUR", "paperback": true, "verify": false}],
+      "notes": "Publico majoritariamente catolico; atencao a sensibilidade denominacional."
+    },
+    {
+      "code": "pt",
+      "name": "Portugues",
+      "marketplaces": [
+        {"domain": "amazon.com.br", "currency": "BRL", "paperback": null, "verify": true},
+        {"domain": "amazon.com", "currency": "USD", "paperback": true, "verify": false, "notes": "Publico lusofono nos EUA"}
+      ],
+      "notes": "Idioma de trabalho. Edicao adicional so com pesquisa. Variante pt-BR por padrao."
+    }
+  ]
+}

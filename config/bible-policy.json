@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "description": "Politica de fidelidade biblica e uso de traducoes. O nivel de fidelidade e escolhido por livro (status.json -> biblical.fidelity_level).",
+  "default_fidelity_level": "adapted",
+  "fidelity_levels": {
+    "strict": {
+      "name": "Estrita",
+      "rules": [
+        "Eventos, personagens e ordem seguem o texto biblico.",
+        "Nenhum fato novo atribuido a personagens biblicos.",
+        "Dialogos so quando parafraseiam falas do texto; dialogos inventados proibidos.",
+        "Referencia biblica (livro, capitulo, versiculos) obrigatoria por cena."
+      ]
+    },
+    "adapted": {
+      "name": "Adaptada para criancas",
+      "rules": [
+        "Simplificacao e omissao de detalhes improprios para a idade sao permitidas.",
+        "Dialogos e detalhes de ambientacao inventados sao permitidos se nao contradizem o texto nem acrescentam doutrina.",
+        "Mensagem central do episodio preservada.",
+        "Referencia biblica obrigatoria por episodio; acrescimos ficcionais listados no review-report."
+      ]
+    },
+    "inspired": {
+      "name": "Inspirada em valores cristaos",
+      "rules": [
+        "Historia original com personagens ficticios.",
+        "Nao apresentar ficcao como relato biblico.",
+        "Citacoes e alusoes biblicas seguem a regra de traducoes abaixo."
+      ]
+    }
+  },
+  "doctrinal_sensitivity": {
+    "default": "ecumenical",
+    "rules": [
+      "Evitar temas que dividem denominacoes (ex.: batismo, santos, Maria, sacramentos, escatologia) salvo decisao registrada.",
+      "Representacao de Deus e de Jesus segue decisao registrada por serie (ex.: Jesus representado sim/nao; Deus Pai apenas como luz ou voz).",
+      "Diversidade etnica historicamente plausivel para personagens biblicos."
+    ]
+  },
+  "translations": {
+    "project_rule": "Padrao: parafrase propria em linguagem infantil, sem citacao literal. Citacao literal so de traducao com status confirmado para o mercado de venda, registrada em decisions.md com fonte da verificacao.",
+    "candidates_public_domain_to_verify": [
+      {"language": "en", "name": "World English Bible (WEB)", "notes": "Declarada em dominio publico pelos editores. Conferir antes do uso."},
+      {"language": "en", "name": "King James Version (KJV)", "notes": "Dominio publico na maioria dos paises, mas no Reino Unido ha direitos da Coroa (letters patent). Nao usar literalmente em edicao vendida em amazon.co.uk sem verificacao."},
+      {"language": "es", "name": "Reina-Valera 1909", "notes": "Considerada dominio publico. A RVR1960 NAO e de dominio publico."},
+      {"language": "de", "name": "Lutherbibel 1912", "notes": "Considerada dominio publico. A Lutherbibel 2017 NAO e."},
+      {"language": "fr", "name": "Louis Segond 1910", "notes": "Considerada dominio publico. Revisoes posteriores (ex.: Segond 21) NAO sao."},
+      {"language": "it", "name": "Diodati / Riveduta 1927 (Luzzi)", "notes": "Verificar status por pais antes do uso."},
+      {"language": "pt", "name": "Almeida (edicoes antigas)", "notes": "Edicoes modernas (ARA, ARC atuais, NVI, NAA) tem direitos. Verificar edicao exata."}
+    ],
+    "licensed_examples_do_not_quote": ["NIV", "ESV", "NLT", "NVI", "ARA", "NAA", "RVR1960", "NVI (es)", "Lutherbibel 2017", "Segond 21", "CEI 2008"]
+  }
+}

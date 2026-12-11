@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "description": "Referencias do KDP usadas em calculos e checklists. Regras do KDP mudam: conferir a fonte antes de cada uso. Se verified_at tiver mais de 90 dias, avisar o operador e reconferir.",
+  "paperback_royalty": {
+    "verified_at": "2026-12-11",
+    "source": "https://kdp.amazon.com/en_US/help/topic/G201834330",
+    "formula": "(taxa_de_royalty x preco_de_lista) - custo_de_impressao",
+    "rates": [
+      {"currency": "USD", "rate_50_up_to": 9.98, "rate_60_from": 9.99, "max_list_price": 250},
+      {"currency": "EUR", "rate_50_up_to": 9.98, "rate_60_from": 9.99, "max_list_price": 250, "marketplaces": ["amazon.de", "amazon.fr", "amazon.it", "amazon.es", "amazon.nl", "amazon.ie", "amazon.com.be"]},
+      {"currency": "GBP", "rate_50_up_to": 7.98, "rate_60_from": 7.99, "max_list_price": 250}
+    ],
+    "expanded_distribution_rate": 0.40,
+    "printing_cost_notes": "Custo depende do marketplace, numero de paginas e tipo de tinta (preto, cor padrao, cor premium). Tamanho, sangria e acabamento nao alteram o custo, segundo a pagina citada. Usar a calculadora oficial do KDP e registrar o valor como FATO com data no royalty-estimate.csv.",
+    "printing_costs": null
+  },
+  "ai_content_disclosure": {
+    "verified_at": "2026-12-11",
+    "source": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+    "summary": "Conteudo gerado por IA (texto, imagens ou traducoes criados por ferramenta de IA) deve ser informado ao publicar, mesmo que editado depois. Conteudo assistido por IA (criado pelo autor e refinado, revisado ou corrigido com IA, ou IA usada so para ideias) nao precisa ser informado.",
+    "project_rule": "Na duvida, classificar como gerado por IA. O ai-content-log.csv do livro e a base para responder ao formulario."
+  },
+  "public_domain": {
+    "verified_at": "2026-12-11",
+    "source": "https://kdp.amazon.com/en_US/help/topic/G200672390",
+    "summary": "Conteudo em dominio publico e aceito, mas versoes nao diferenciadas sao recusadas quando ha versao gratuita na loja. A Amazon pode pedir prova de dominio publico."
+  },
+  "print_specs_to_verify": {
+    "verified_at": null,
+    "source": "KDP Help: Paperback and Hardcover Manuscript Templates / Set Trim Size, Bleed, and Margins",
+    "notes": "Valores usuais conhecidos, a CONFERIR antes do primeiro pacote final: sangria de 0,125 pol (3,2 mm) no topo, base e borda externa; margem externa minima maior quando ha sangria; margem interna minima cresce com o numero de paginas; minimo de paginas para paperback; livros de colorir normalmente em 8,5 x 11 pol. O agente localization-kdp-specialist preenche esta secao com valores e data ao conferir."
+  }
+}

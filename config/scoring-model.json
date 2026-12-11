@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "version": "1.0",
+  "updated_at": "2026-12-11",
+  "description": "Modelo de pontuacao de oportunidades. Revisavel: toda mudanca de pesos ou faixas exige registro em decisions/project-decisions.md e novo numero de versao. Pesos somam 100.",
+  "rules": [
+    "Cada criterio recebe nota somente com pelo menos um evidence_id do evidence.csv da pesquisa.",
+    "Criterio sem evidencia fica como 'nao avaliado' (null) e o total e apresentado como PARCIAL, com o maximo possivel informado.",
+    "Se a melhor evidencia de um criterio for HIPOTESE, a nota maxima daquele criterio e 50% do peso.",
+    "Confianca do total = menor confianca entre os criterios avaliados.",
+    "A pontuacao e um apoio a decisao, nunca uma previsao de vendas."
+  ],
+  "criteria": [
+    {
+      "id": "demand",
+      "name": "Demanda observada",
+      "weight": 20,
+      "question": "Ha sinais de que compradores procuram e compram este tipo de livro?",
+      "evidence_examples": ["BSR de varios titulos do subnicho em datas diferentes", "volume de busca estimado por ferramenta", "numero de avaliacoes recentes"],
+      "bands": [
+        {"min_pct": 0, "max_pct": 25, "label": "Sinais fracos ou isolados"},
+        {"min_pct": 26, "max_pct": 60, "label": "Varios titulos com vendas aparentes, sinais moderados"},
+        {"min_pct": 61, "max_pct": 100, "label": "Muitos titulos com BSR forte e avaliacoes recentes"}
+      ]
+    },
+    {
+      "id": "stability",
+      "name": "Estabilidade",
+      "weight": 15,
+      "question": "A demanda se mantem ao longo do ano ou depende de sazonalidade, moda ou evento?",
+      "evidence_examples": ["BSR observado em pelo menos 2 datas", "datas de publicacao dos titulos que vendem", "tendencia de busca"],
+      "bands": [
+        {"min_pct": 0, "max_pct": 25, "label": "Moda ou pico unico"},
+        {"min_pct": 26, "max_pct": 60, "label": "Sazonal previsivel (ex.: Pascoa, Natal)"},
+        {"min_pct": 61, "max_pct": 100, "label": "Perene, com titulos antigos ainda vendendo"}
+      ]
+    },
+    {
+      "id": "competition",
+      "name": "Concorrencia (quanto maior a nota, mais favoravel)",
+      "weight": 20,
+      "question": "E realista um titulo novo ganhar espaco?",
+      "evidence_examples": ["numero de resultados", "avaliacoes medias dos 10 primeiros", "presenca de grandes editoras ou marcas licenciadas"],
+      "bands": [
+        {"min_pct": 0, "max_pct": 25, "label": "Dominado por marcas fortes ou titulos com milhares de avaliacoes"},
+        {"min_pct": 26, "max_pct": 60, "label": "Concorrencia media, com titulos independentes vendendo"},
+        {"min_pct": 61, "max_pct": 100, "label": "Poucos titulos bons; independentes com poucas avaliacoes vendendo"}
+      ]
+    },
+    {
+      "id": "review_gaps",
+      "name": "Problemas identificados em avaliacoes",
+      "weight": 20,
+      "question": "Ha reclamacoes recorrentes que um produto nosso pode resolver?",
+      "evidence_examples": ["reviews.csv com reclamacoes categorizadas", "frequencia de cada problema"],
+      "bands": [
+        {"min_pct": 0, "max_pct": 25, "label": "Sem padrao de reclamacao relevante"},
+        {"min_pct": 26, "max_pct": 60, "label": "Problemas recorrentes mas faceis de copiar pelos concorrentes"},
+        {"min_pct": 61, "max_pct": 100, "label": "Problemas recorrentes, relevantes e que exigem competencia que temos"}
+      ]
+    },
+    {
+      "id": "margin",
+      "name": "Margem potencial",
+      "weight": 15,
+      "question": "Ao preco praticado no nicho, o royalty por unidade compensa?",
+      "evidence_examples": ["royalty-estimate.csv com custo de impressao conferido", "faixa de precos dos concorrentes"],
+      "bands": [
+        {"min_pct": 0, "max_pct": 25, "label": "Royalty estimado baixo ou negativo no preco de mercado"},
+        {"min_pct": 26, "max_pct": 60, "label": "Royalty moderado"},
+        {"min_pct": 61, "max_pct": 100, "label": "Royalty confortavel mesmo com preco competitivo"}
+      ]
+    },
+    {
+      "id": "differentiation",
+      "name": "Diferenciacao editorial",
+      "weight": 10,
+      "question": "Conseguimos fazer algo claramente melhor ou diferente, de forma sustentavel?",
+      "evidence_examples": ["lacunas de conteudo observadas", "capacidade de serie e personagens recorrentes", "idiomas mal atendidos"],
+      "bands": [
+        {"min_pct": 0, "max_pct": 25, "label": "Sem diferencial claro"},
+        {"min_pct": 26, "max_pct": 60, "label": "Diferencial existe mas e pequeno"},
+        {"min_pct": 61, "max_pct": 100, "label": "Diferencial forte e dificil de copiar"}
+      ]
+    }
+  ],
+  "decision_guidance": [
+    {"min_total": 70, "label": "Candidato forte: abrir livro piloto se a confianca for media ou alta"},
+    {"min_total": 50, "label": "Candidato: aprofundar pesquisa dos criterios mais fracos"},
+    {"min_total": 0, "label": "Fraco: arquivar ou procurar subnicho alternativo"}
+  ]
+}
