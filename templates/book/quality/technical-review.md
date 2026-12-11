@@ -13,8 +13,10 @@
 | 7 | Repetição de composição | | |
 | 8 | Margens e dimensões | | |
 | 9 | Resolução | | |
-| 10 | Integridade do PDF | | |
-| 11 | Capa: medidas e texto | | |
+| 10 | Integridade dos PDFs (interior e capa) e número de páginas | | |
+| 11 | Capa: medidas, lombada e texto | | |
+| 15 | Texto impresso nas páginas (ortografia, igual a `pages.md`) | | |
+| 16 | Listing do Color Koala (título, descrição, 7 palavras-chave) conferido | | |
 | 12 | Declaração de IA | | |
 | 13 | Autor/selo | | |
 | 14 | Marketplaces | | |

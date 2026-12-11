@@ -1,7 +1,7 @@
 # Criterios de aprovacao por etapa
 
 Cada etapa so termina quando **todos** os itens obrigatorios estao cumpridos. O Claude avanca sozinho nas etapas
-**auto**. Nas etapas **humano** (P3 folhas-modelo e P7 publicacao) o operador avalia e escreve a aprovacao;
+**auto**. Nas etapas **humano** (P4 producao no Color Koala e P6 publicacao) o operador avalia e escreve a aprovacao;
 o Claude registra `approved_by`, `approved_at` e a nota em `status.json` e em `docs/DECISIONS.md`.
 
 Legenda do portao: **auto** = segue apos checklist completo; **humano** = operador aprova;
@@ -50,50 +50,44 @@ Regras gerais (valem para todas as etapas):
 
 ## Livro
 
-### P1 Plano (auto)
-- [ ] `brief.md` em no maximo uma pagina: publico, proposta, diferencial, estrutura, decisoes.
-- [ ] `pages.md`: cada pagina com funcao clara, texto final curto, ilustracao e ferramenta.
-- [ ] Numero par de paginas e minimo de 24 (paperback).
-- [ ] `visual-bible.md` com blocos fixos de estilo, restricoes, personagens, animais e objetos recorrentes.
-- [ ] Decisoes biblicas definidas (representacao de Deus, temas delicados, acrescimos ficcionais).
+### P1 Pesquisa curta (auto)
+- [ ] Concorrentes reais com fonte e data (titulo, editora, preco, paginas, idade); elogios e criticas quando houver.
+- [ ] Oportunidade e diferencial escritos em poucas linhas no `brief.md`; nada de venda ou demanda inventada.
+- [ ] Mercado e idioma escolhidos considerando que o paperback KDP nao e vendido na Amazon.com.br.
 
-### P2 Prompts e rascunho (auto)
-- [ ] Prompts gerados por `tools/build_prompts.py`, sem lacunas para o operador preencher.
-- [ ] Folhas-modelo antes das cenas; cada cena lista as referencias a anexar.
-- [ ] Prompt de capa com medidas calculadas e texto definido.
-- [ ] Atividades exatas geradas por script, com solucoes.
-- [ ] PDF-rascunho gerado por `tools/build_interior.py` com o numero certo de paginas.
-- [ ] `production/production-log.csv` com uma linha por item a produzir.
+### P2 Historia, paginas e biblia visual (auto)
+- [ ] Historia completa (comeco, meio e fim), texto final curto por pagina, em `pages.md`.
+- [ ] 24 paginas (minimo do paperback), 10 a 14 ilustracoes principais; cada pagina com funcao clara.
+- [ ] Atividades que a ferramenta consegue desenhar com seguranca (sem labirinto ou caca-palavras que exijam exatidao).
+- [ ] `visual-bible.md` com estilo, marcas fixas dos personagens, objetos recorrentes e regras biblicas.
+- [ ] Personagem-guia original declarado como criacao, sem contradizer a Biblia; sem citacao literal de traducao.
 
-### P3 Folhas-modelo (humano)
-- [ ] Todas as folhas importadas e conferidas pelo Claude (marcas fixas de cada personagem visiveis).
-- [ ] Operador avaliou e aprovou as folhas que servirao de referencia.
+### P3 Prompt unico (auto)
+- [ ] Um bloco so, escrito para o Color Koala, com proposta, historia, paginas, personagens, estilo, atividades,
+      consistencia, impressao, capa e listing. Sem tarefas para o operador dentro do bloco.
+- [ ] Configuracoes da secao 1 de `prompts/color-koala.md` usam so campos documentados pela ferramenta.
+- [ ] Nenhuma imagem gerada antes; nenhum prompt por ilustracao; nenhuma folha-modelo.
 
-### P4 Ilustracoes e capa (auto, com correcoes)
-- [ ] Cada ilustracao conferida: consistencia, anatomia, linhas fechadas, sem cinza nem texto, margem, resolucao.
-- [ ] Nenhuma composicao repetida.
-- [ ] Capa: legivel em miniatura, sem elementos de concorrentes, medidas pela calculadora do KDP.
-- [ ] Versao aprovada registrada no controle de producao.
+### P4 Producao no Color Koala (operador)
+- [ ] Operador rodou o prompt e enviou PDF do interior, PDF da capa e listing.
+- [ ] Arquivos registrados em `production/production-log.csv`.
 
-### P5 Diagramacao (auto)
-- [ ] PDF gerado sem imagens pendentes e sem alerta de resolucao.
-- [ ] Margens e tamanho conforme `prompts/layout.md`; fontes incorporadas.
-
-### P6 Revisao tecnica (auto, bloqueante)
-- [ ] `quality/technical-review.md` sem itens bloqueantes.
-- [ ] Revisao editorial e biblica independente com veredito APROVADO ou APROVADO COM RESSALVAS.
+### P5 Conferencia (auto, bloqueante)
+- [ ] `quality/technical-review.md` sem bloqueantes: personagens consistentes, anatomia, linhas, sem cinza nem areas pretas
+      grandes, texto igual a `pages.md` e sem erros, numero de paginas, margens, capa e lombada, regras biblicas.
+- [ ] Pedidos de correcao prontos em ingles para colar no Color Koala.
 - [ ] Busca de titulos iguais feita; autor/selo definido; declaracao de IA preparada.
 
-### P7 Publicacao (humano, por edicao)
+### P6 Publicacao (humano, por edicao)
 - [ ] Operador conferiu a previa do KDP e publicou manualmente.
 - [ ] `production/publication-record.md` preenchido (data, ASIN, preco, respostas de IA). Nenhuma credencial em arquivo.
 
-### P8 Localizacao (auto + revisao, uma lingua por vez)
+### P7 Localizacao (auto + revisao, uma lingua por vez)
 - [ ] Edicao-mestre validada antes de comecar.
 - [ ] Idioma justificado por pesquisa em `localization-plan.md`.
-- [ ] Texto adaptado (nao literal), atividades refeitas no idioma, titulo e metadados nativos.
+- [ ] Novo prompt do Color Koala com texto adaptado (nao literal), titulo e metadados nativos.
 - [ ] Revisao independente aprovada.
 
-### P9 Acompanhamento (continuo)
+### P8 Acompanhamento (continuo)
 - [ ] Relatorios importados com periodo e fonte.
 - [ ] Recomendacoes com evidencia e confianca; nenhuma alteracao feita sem o operador.

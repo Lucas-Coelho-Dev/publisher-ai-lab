@@ -3,7 +3,7 @@
   "type": "book",
   "id": "__ID__",
   "working_title": "__TITLE__",
-  "research_id": "__RESEARCH_ID__",
+  "research_id": null,
   "opened_by": "PREENCHER",
   "format": "PREENCHER",
   "age_range": "PREENCHER",
@@ -19,65 +19,59 @@
     "translation_for_quotes": null
   },
   "tools": {
-    "images": [],
-    "activities": [],
-    "layout": [],
-    "cover": []
+    "book_production": [
+      "Color Koala (Publishing Mode)"
+    ],
+    "fallback": []
   },
   "target_editions": [],
   "created_at": "__DATE__",
   "updated_at": "__DATE__",
-  "current_stage": "P1-plan",
+  "current_stage": "P1-research",
   "stages": {
-    "P1-plan": {
+    "P1-research": {
       "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P2-prompts": {
+    "P2-editorial": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P3-character-reference": {
+    "P3-tool-prompt": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P4-illustrations": {
+    "P4-tool-production": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P5-layout": {
+    "P5-quality": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P6-quality": {
+    "P6-publication": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P7-publication": {
+    "P7-localization": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P8-localization": {
-      "status": "not_started",
-      "approved_by": null,
-      "approved_at": null,
-      "notes": ""
-    },
-    "P9-monitoring": {
+    "P8-monitoring": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,

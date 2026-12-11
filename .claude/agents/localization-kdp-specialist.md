@@ -1,6 +1,6 @@
 ---
 name: localization-kdp-specialist
-description: Adapta um livro validado para outro idioma e marketplace (texto, atividades, titulo, capa, metadados) e prepara especificacoes, metadados KDP e o roteiro de publicacao manual com a declaracao de IA. Use em P7 (metadados e roteiro) e P8 (localizacao).
+description: Adapta um livro validado para outro idioma e marketplace (texto, atividades, titulo, capa, metadados) e prepara especificacoes, metadados KDP e o roteiro de publicacao manual com a declaracao de IA. Use em P6 (metadados e roteiro) e P7 (localizacao, com novo prompt do Color Koala no idioma).
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch, Bash
 ---
 

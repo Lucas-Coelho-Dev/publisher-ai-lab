@@ -19,15 +19,15 @@ Preencher **somente com o que o operador confirmou** usando a ferramenta. Nada a
 
 | Ferramenta | Uso | Recursos confirmados | Fonte | Situação |
 |---|---|---|---|---|
-| Picsart Flow | Folhas-modelo, ilustrações, arte de capa | Fluxos com nós de imagem e folhas de personagem como referência; vários modelos (ex.: FLUX.2, Ideogram Character) | Tutoriais e blog da Picsart (2026) | Plano do operador a confirmar no teste T-01 |
-| Canva | Texto e montagem da capa; alternativa manual de diagramação | Exporta PDF; gerador de página para colorir a partir de foto | canva.com (2026) | Sangria e marcas de corte a conferir na exportação |
+| Picsart Flow | Alternativa (fora do fluxo) | Fluxos com nós de imagem e folhas de personagem como referência | Tutoriais e blog da Picsart (2026) | Não usado: o fluxo atual não gera imagens antes do prompt |
+| Canva | Reserva para ajustar texto da capa | Exporta PDF; gerador de página para colorir a partir de foto | canva.com (2026) | Sangria e marcas de corte a conferir na exportação |
 | Book Bolt | Pesquisa de nichos e concorrentes (opcional) | Segundo análises de terceiros: pesquisa de produtos/palavras-chave e editor de interiores | Reviews (não oficial) | Opcional; não usado no B0001 |
-| Color Koala | colorkoala.ai | Manual pelo operador | Verificada em 2026-12-11 (site e FAQ): modos Standard/Publishing/Storybook, upload de imagem de referência, uso comercial, verificador de capa KDP. Limite de páginas e nomes exatos das opções não documentados | Principal para as 14 ilustrações do B0001 |
+| Color Koala | **Ferramenta principal: produz o livro inteiro** | Agente em conversa (Capafy). Modos Standard, Publishing (3–7 mensagens) e Storybook (6+). Publishing: descrever tema, público, estilo e plataforma (KDP padrão); definir trim size, número de páginas, tipo de papel, verso em branco e tinta; revisar interior e capa; baixar PDF do interior, PDF da capa (wrap, 300 DPI CMYK) e listing (título, subtítulo, autor, descrição, 7 palavras-chave); confere páginas, dimensões, resolução e regra de texto na lombada. Storybook põe legendas curtas, mas os tamanhos não são garantidos para KDP. Aceita imagens de referência; consistência de personagem depende de descrição detalhada. Limite de páginas, lista de tamanhos e texto em páginas no Publishing não documentados | colorkoala.ai, /faq, /modes/publishing, /modes/storybook (lidos em 2026-12-11) | Em uso (B0001) |
 | Calculadora de capa do KDP | Medidas e modelo da capa | Oficial e gratuita | kdp.amazon.com | Usar em toda capa |
-| Scripts do projeto | Atividades, prompts, PDF | `tools/make_activities.py`, `tools/build_prompts.py`, `tools/build_interior.py` | Este repositório | Em uso |
+| Scripts do projeto | Reserva: atividades exatas e PDF próprio | `tools/make_activities.py`, `tools/build_interior.py` | Este repositório | Só se o Color Koala falhar |
 | Amazon (busca manual) | Concorrentes, títulos, preços | Navegação sem login | — | A leitura automática é bloqueada pela Amazon |
 
-Para incluir uma nova ferramenta, registrar em `decisions/project-decisions.md`: motivo, qualidade esperada,
+Para incluir uma nova ferramenta, registrar em `docs/DECISIONS.md`: motivo, qualidade esperada,
 custo, disponibilidade e termos de uso comercial.
 
 ## O que sempre perguntar ao operador antes do primeiro uso de uma ferramenta

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "description": "Fonte unica das etapas. Caminhos relativos a pasta do item (research/<id>/ ou books/<id>/). gate: none = segue apos checklist; human = o operador avalia o resultado; reviewer+human = veredito do revisor e avaliacao do operador.",
+  "description": "Fonte unica das etapas. Caminhos relativos a pasta do item (research/<id>/ ou books/<id>/). gate: none = segue apos checklist; human = o operador avalia o resultado; reviewer+human = veredito do revisor e avaliacao do operador. Fluxo do livro (2026-12-11): ideia do operador -> pesquisa curta -> criacao editorial -> prompt unico -> a ferramenta externa produz o livro inteiro. Nenhuma imagem e gerada antes do prompt.",
   "status_values": [
     "not_started",
     "in_progress",
@@ -72,43 +72,49 @@
     ],
     "book": [
       {
-        "id": "P1-plan",
-        "name": "Brief, estrutura de paginas e biblia visual",
+        "id": "P1-research",
+        "name": "Pesquisa curta de mercado e decisao editorial a partir da ideia do operador",
         "agent": "coordinator",
         "inputs": [
           "status.json"
         ],
         "outputs": [
-          "brief.md",
+          "brief.md"
+        ],
+        "gate": "none"
+      },
+      {
+        "id": "P2-editorial",
+        "name": "Historia completa, paginas, personagens, atividades e biblia visual",
+        "agent": "coordinator",
+        "inputs": [
+          "brief.md"
+        ],
+        "outputs": [
           "pages.md",
           "visual-bible.md"
         ],
         "gate": "none"
       },
       {
-        "id": "P2-prompts",
-        "name": "Pacote de prompts, atividades por script e PDF-rascunho",
-        "agent": "visual-production-director",
+        "id": "P3-tool-prompt",
+        "name": "Prompt unico para a ferramenta escolhida (Color Koala) e configuracoes dos campos",
+        "agent": "coordinator",
         "inputs": [
           "pages.md",
           "visual-bible.md"
         ],
         "outputs": [
-          "prompts/README.md",
-          "prompts/prompt-specs.json",
-          "prompts/cover.md",
-          "prompts/layout.md",
-          "prompts/review-fix.md",
-          "production/layout.json"
+          "prompts/color-koala.md"
         ],
         "gate": "none"
       },
       {
-        "id": "P3-character-reference",
-        "name": "Folhas-modelo dos personagens (operador gera, Claude confere)",
-        "agent": "visual-production-director",
+        "id": "P4-tool-production",
+        "name": "Operador gera o livro completo na ferramenta (interior, capa, listing) e envia os arquivos",
+        "agent": "operator",
         "inputs": [
-          "prompts/README.md"
+          "prompts/color-koala.md"
         ],
         "outputs": [
           "production/production-log.csv"
@@ -116,43 +122,20 @@
         "gate": "human"
       },
       {
-        "id": "P4-illustrations",
-        "name": "Ilustracoes e capa (operador gera, Claude confere e pede correcoes)",
-        "agent": "visual-production-director",
-        "inputs": [
-          "production/production-log.csv"
-        ],
-        "outputs": [
-          "production/production-log.csv"
-        ],
-        "gate": "none"
-      },
-      {
-        "id": "P5-layout",
-        "name": "Diagramacao e PDF do interior",
-        "agent": "coordinator",
-        "inputs": [
-          "production/layout.json"
-        ],
-        "outputs": [
-          "production/layout.json"
-        ],
-        "gate": "none"
-      },
-      {
-        "id": "P6-quality",
-        "name": "Revisao tecnica, editorial e de conformidade",
+        "id": "P5-quality",
+        "name": "Conferencia tecnica, editorial e biblica dos arquivos da ferramenta; pedidos de correcao",
         "agent": "editorial-biblical-reviewer",
         "inputs": [
-          "production/layout.json"
+          "production/production-log.csv"
         ],
         "outputs": [
-          "quality/technical-review.md"
+          "quality/technical-review.md",
+          "prompts/review-fix.md"
         ],
         "gate": "none"
       },
       {
-        "id": "P7-publication",
+        "id": "P6-publication",
         "name": "Publicacao manual pelo operador",
         "agent": "operator",
         "inputs": [
@@ -165,8 +148,8 @@
         "per_edition": true
       },
       {
-        "id": "P8-localization",
-        "name": "Localizacao (uma lingua por vez, apos validar a edicao-mestre)",
+        "id": "P7-localization",
+        "name": "Localizacao (uma lingua por vez, apos validar a edicao-mestre; novo prompt da ferramenta no idioma)",
         "agent": "localization-kdp-specialist",
         "inputs": [
           "production/publication-record.md"
@@ -178,7 +161,7 @@
         "per_edition": true
       },
       {
-        "id": "P9-monitoring",
+        "id": "P8-monitoring",
         "name": "Acompanhamento de vendas e melhorias",
         "agent": "market-intelligence",
         "inputs": [

@@ -1,31 +1,4 @@
-id,page,item,prompt_file,tool,output_file,version,review_status,issues,approved_version,updated_at
-T-00,,Busca manual de títulos iguais na Amazon,research/N0001-arca-de-noe-hibrido/prompts/outbox/2026-12-11_amazon_busca-arca-de-noe.md,Amazon (manual),,,pendente,,,2026-12-11
-T-01,,Folhas-modelo no ChatGPT e 14 páginas no Color Koala,prompts/chatgpt-references.md; prompts/color-koala.md,ChatGPT Images + Color Koala,,,pendente,,,2026-12-11
-CS-00,,Âncora de estilo,prompts/chatgpt-references.md,ChatGPT Images,assets/character-sheets/CS-00.png,,pendente,,,2026-12-11
-CS-01,,Folha-modelo Lia,prompts/chatgpt-references.md,ChatGPT Images,assets/character-sheets/CS-01.png,,pendente,,,2026-12-11
-CS-02,,Folha-modelo Noé e esposa,prompts/chatgpt-references.md,ChatGPT Images,assets/character-sheets/CS-02.png,,pendente,,,2026-12-11
-CS-03,,Folha-modelo filhos,prompts/chatgpt-references.md,ChatGPT Images,assets/character-sheets/CS-03.png,,pendente,,,2026-12-11
-CS-04,,Folha-modelo noras,prompts/chatgpt-references.md,ChatGPT Images,assets/character-sheets/CS-04.png,,pendente,,,2026-12-11
-CS-05,,"Poses de Lia (recortes p. 2, 19, 21, 24)",prompts/chatgpt-references.md,ChatGPT Images,assets/character-sheets/CS-05_lia-poses.png,,pendente,,,2026-12-11
-I-01,1,Ilustração I-01,prompts/color-koala.md,Color Koala,assets/illustrations/I-01.png,,pendente,,,2026-12-11
-I-02,3,Ilustração I-02,prompts/color-koala.md,Color Koala,assets/illustrations/I-02.png,,pendente,,,2026-12-11
-I-03,4,Ilustração I-03,prompts/color-koala.md,Color Koala,assets/illustrations/I-03.png,,pendente,,,2026-12-11
-I-04,5,Ilustração I-04,prompts/color-koala.md,Color Koala,assets/illustrations/I-04.png,,pendente,,,2026-12-11
-I-05,6,Ilustração I-05,prompts/color-koala.md,Color Koala,assets/illustrations/I-05.png,,pendente,,,2026-12-11
-I-06,8,Ilustração I-06,prompts/color-koala.md,Color Koala,assets/illustrations/I-06.png,,pendente,,,2026-12-11
-I-07,9,Ilustração I-07,prompts/color-koala.md,Color Koala,assets/illustrations/I-07.png,,pendente,,,2026-12-11
-I-08,10,Ilustração I-08,prompts/color-koala.md,Color Koala,assets/illustrations/I-08.png,,pendente,,,2026-12-11
-I-09,11,Ilustração I-09,prompts/color-koala.md,Color Koala,assets/illustrations/I-09.png,,pendente,,,2026-12-11
-I-10,13,Ilustração I-10,prompts/color-koala.md,Color Koala,assets/illustrations/I-10.png,,pendente,,,2026-12-11
-I-11,14,Ilustração I-11,prompts/color-koala.md,Color Koala,assets/illustrations/I-11.png,,pendente,,,2026-12-11
-I-12,15,Ilustração I-12,prompts/color-koala.md,Color Koala,assets/illustrations/I-12.png,,pendente,,,2026-12-11
-I-13,18,Ilustração I-13,prompts/color-koala.md,Color Koala,assets/illustrations/I-13.png,,pendente,,,2026-12-11
-I-14,20,Ilustração I-14,prompts/color-koala.md,Color Koala,assets/illustrations/I-14.png,,pendente,,,2026-12-11
-A-01,7,Labirinto,production/activities.json,script make_activities.py,assets/activities/A-01_labirinto.png,v1,aprovado (Claude),,v1,2026-12-11
-A-02,12,Caça-palavras,production/activities.json,script make_activities.py,assets/activities/A-02_caca-palavras.png,v1,aprovado (Claude),,v1,2026-12-11
-A-03,16,Ligue os pontos,production/activities.json,script make_activities.py,assets/activities/A-03_ligue-os-pontos.png,v1,aprovado (Claude),,v1,2026-12-11
-C-01,capa,Arte da frente,prompts/cover.md,ChatGPT Images + Canva,assets/cover/C-01_frente.png,,pendente,,,2026-12-11
-C-02,capa,Arte do verso,prompts/cover.md,ChatGPT Images + Canva,assets/cover/C-02_verso.png,,pendente,,,2026-12-11
-C-03,capa,Montagem da capa,prompts/cover.md,ChatGPT Images + Canva,assets/cover/B0001_capa_pt.pdf,,pendente,,,2026-12-11
-P-01,1-24,PDF do interior,production/layout.json,script build_interior.py,production/final/B0001_interior_pt.pdf,rascunho-1,rascunho,22 imagens pendentes,,2026-12-11
-T-09,2,Nome do autor/selo para créditos e capa,,decisão do operador,,,pendente,Necessário antes da publicação,,2026-12-11
+id,page,item,tool,file,version,review_status,issues,updated_at
+T-01,1-24,Livro completo (interior + capa + listing),Color Koala (Publishing Mode),assets/from-tool/,,pendente,,2026-12-11
+T-00,,Busca manual de titulos iguais,Amazon (manual),,,pendente,,2026-12-11
+T-09,,Nome do autor ou selo,Operador,,,pendente,,2026-12-11

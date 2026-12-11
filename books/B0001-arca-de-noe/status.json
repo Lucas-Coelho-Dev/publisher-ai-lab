@@ -2,7 +2,7 @@
   "schema_version": 2,
   "type": "book",
   "id": "B0001-arca-de-noe",
-  "working_title": "A Arca de Noé e a Pombinha Lia",
+  "working_title": "Noah's Ark and Lia the Little Dove",
   "research_id": "N0001-arca-de-noe-hibrido",
   "opened_by": "Instrução direta do operador (prompt mestre de 2026-12-11): produzir B0001 como livro-piloto",
   "format": "story-activity",
@@ -11,7 +11,7 @@
   "trim_size": "8.5x11in",
   "bleed": false,
   "interior": "black",
-  "working_language": "pt",
+  "working_language": "en",
   "biblical": {
     "applies": true,
     "fidelity_level": "adapted",
@@ -19,24 +19,25 @@
     "translation_for_quotes": null
   },
   "tools": {
-    "images": [
-      "ChatGPT Images (folhas-modelo e correções)",
-      "Color Koala (14 ilustrações)"
+    "book_production": [
+      "Color Koala (Publishing Mode)"
     ],
-    "activities": [
-      "tools/make_activities.py"
-    ],
-    "layout": [
+    "fallback": [
+      "tools/make_activities.py",
       "tools/build_interior.py"
-    ],
-    "cover": [
-      "ChatGPT Images (arte)",
-      "Canva",
-      "KDP cover template",
-      "Color Koala KDP Cover Checker"
     ]
   },
   "target_editions": [
+    {
+      "language": "en",
+      "variant": "en-US",
+      "marketplaces": [
+        "amazon.com"
+      ],
+      "format": "paperback",
+      "justification": "Edicao-mestre e comercial: maior mercado de livros biblicos infantis em ingles; paperback KDP nao e vendido na Amazon.com.br",
+      "status": "in_production"
+    },
     {
       "language": "pt",
       "variant": "pt-BR",
@@ -45,73 +46,57 @@
         "amazon.es"
       ],
       "format": "paperback",
-      "justification": "Edicao-mestre para validar o livro. Paperback KDP nao e vendido em amazon.com.br.",
-      "status": "in_production"
-    },
-    {
-      "language": "en",
-      "variant": "en-US",
-      "marketplaces": [
-        "amazon.com"
-      ],
-      "format": "paperback",
-      "justification": "Recomendada como primeira edicao comercial apos validar a pt (hipotese; pesquisa N0001 em andamento)",
+      "justification": "Depois de validar a edicao en (P7), com novo prompt em portugues",
       "status": "planned"
     }
   ],
   "created_at": "2026-12-11",
   "updated_at": "2026-12-11",
-  "current_stage": "P3-character-reference",
+  "current_stage": "P4-tool-production",
   "stages": {
-    "P1-plan": {
+    "P1-research": {
       "status": "approved",
       "approved_by": "auto-checklist",
       "approved_at": "2026-12-11",
-      "notes": "Brief, 24 paginas e biblia visual"
+      "notes": "Pesquisa curta em brief.md"
     },
-    "P2-prompts": {
+    "P2-editorial": {
       "status": "approved",
       "approved_by": "auto-checklist",
       "approved_at": "2026-12-11",
-      "notes": "Pacote de prompts, atividades e PDF-rascunho"
+      "notes": "Historia e 24 paginas no prompt; pages.md resume"
     },
-    "P3-character-reference": {
+    "P3-tool-prompt": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-11",
+      "notes": "prompts/color-koala.md"
+    },
+    "P4-tool-production": {
       "status": "waiting_operator",
       "approved_by": null,
       "approved_at": null,
-      "notes": "Gerar CS-00 a CS-05 no Picsart Flow"
+      "notes": "Operador roda o prompt no Color Koala e envia PDF do interior, PDF da capa e listing"
     },
-    "P4-illustrations": {
+    "P5-quality": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P5-layout": {
-      "status": "in_progress",
+    "P6-publication": {
+      "status": "not_started",
       "approved_by": null,
       "approved_at": null,
-      "notes": "Rascunho de 24 paginas gerado; faltam imagens"
+      "notes": "T-09 autor/selo e T-00 busca de titulos antes de publicar"
     },
-    "P6-quality": {
+    "P7-localization": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
       "notes": ""
     },
-    "P7-publication": {
-      "status": "not_started",
-      "approved_by": null,
-      "approved_at": null,
-      "notes": ""
-    },
-    "P8-localization": {
-      "status": "not_started",
-      "approved_by": null,
-      "approved_at": null,
-      "notes": "So apos validar a edicao pt"
-    },
-    "P9-monitoring": {
+    "P8-monitoring": {
       "status": "not_started",
       "approved_by": null,
       "approved_at": null,
@@ -122,18 +107,18 @@
     {
       "id": "T-01",
       "created_at": "2026-12-11",
-      "stage": "P3-character-reference",
-      "tool": "ChatGPT Images + Color Koala",
-      "description": "Gerar CS-01..CS-05 no ChatGPT; gerar as 14 paginas no Color Koala com CS-01..CS-04 como referencia; arte da capa no ChatGPT (depois prompts/color-koala.md e prompts/cover.md)",
-      "prompt_file": "prompts/chatgpt-references.md",
-      "expected_import": "assets/character-sheets/"
+      "stage": "P4-tool-production",
+      "tool": "Color Koala (Publishing Mode)",
+      "description": "Colar o prompt unico, confirmar as configuracoes, revisar paginas e capa e baixar interior, capa e listing",
+      "prompt_file": "prompts/color-koala.md",
+      "expected_import": "assets/from-tool/"
     },
     {
       "id": "T-00",
       "created_at": "2026-12-11",
-      "stage": "P6-quality",
+      "stage": "P6-publication",
       "tool": "Amazon (manual)",
-      "description": "Buscar titulos iguais ou muito parecidos",
+      "description": "Buscar titulos iguais ou muito parecidos a \"Noah's Ark and Lia the Little Dove\"",
       "prompt_file": null,
       "expected_import": "research/N0001-arca-de-noe-hibrido/imports/"
     }
@@ -158,6 +143,11 @@
     {
       "date": "2026-12-11",
       "event": "Prompts refeitos para Color Koala (campos reais); ilustracoes em retrato 3:4 com faixa de texto; ChatGPT para folhas-modelo, correcoes e capa",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Fluxo novo (prompt mestre definitivo do operador): ideia -> pesquisa -> prompt unico -> Color Koala. Folhas-modelo, prompts por ilustracao e diagramacao por script removidos; livro refeito em ingles com 24 paginas no prompt",
       "by": "coordinator"
     }
   ]

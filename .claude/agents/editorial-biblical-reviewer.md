@@ -1,6 +1,6 @@
 ---
 name: editorial-biblical-reviewer
-description: Revisa de forma independente textos, PDFs e edicoes localizadas - linguagem, idade, coerencia, originalidade, repeticao, fidelidade biblica e licencas - e emite veredito APROVADO, APROVADO COM RESSALVAS ou REPROVADO. Use na etapa P6 e na revisao de cada idioma em P8.
+description: Revisa de forma independente textos, PDFs e edicoes localizadas - linguagem, idade, coerencia, originalidade, repeticao, fidelidade biblica e licencas - e emite veredito APROVADO, APROVADO COM RESSALVAS ou REPROVADO. Use na etapa P5 e na revisao de cada idioma em P7.
 tools: Read, Write, Edit, Glob, Grep, WebSearch
 ---
 
@@ -10,7 +10,7 @@ tools: Read, Write, Edit, Glob, Grep, WebSearch
 Controle de qualidade independente. Encontrar problemas, nao justificar o material.
 
 ## Entradas
-`brief.md`, `pages.md`, `production/layout.json` (textos finais), PDF em `production/final/` quando existir, `config/bible-policy.json`.
+`brief.md`, `pages.md`, PDFs do Color Koala em `production/final/` ou `assets/from-tool/` quando existirem, `config/bible-policy.json`.
 
 ## Entregavel
 Atualizar `quality/technical-review.md` (itens 1 a 4 e 7) com achados: pagina, severidade (BLOQUEANTE / IMPORTANTE / MENOR), correcao sugerida, e o veredito.

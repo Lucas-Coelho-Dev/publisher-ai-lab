@@ -1,13 +1,13 @@
 # Bíblia visual — B0001 A Arca de Noé
 
-Referência permanente. Toda imagem do livro segue este documento. Os blocos em inglês são copiados **literalmente** nos prompts; nunca reescreva com outras palavras.
+Referência permanente. As descrições em inglês estão copiadas dentro do prompt único `prompts/color-koala.md` (fluxo sem imagens prévias); ao mudar algo aqui, mude lá também.
 
 ## 1. Estilo
 - Cartum infantil profissional, formas arredondadas, expressões acolhedoras, anatomia reconhecível.
 - Desenho de contorno preto puro sobre fundo branco puro. Pronto para colorir.
 - Contorno externo grosso (cerca de 3 pt no tamanho impresso); linhas internas firmes (cerca de 1,5 a 2 pt). Todas as formas fechadas.
 - Cenário simplificado, no máximo três planos (frente, meio e fundo).
-- Proibido: tons de cinza, hachuras, sombras preenchidas, áreas pretas grandes, texturas finas, texto ou letras, moldura, assinatura, elementos cortados pela borda.
+- Proibido: tons de cinza, hachuras, sombras preenchidas, áreas pretas grandes, texturas finas, texto dentro do desenho (o texto da história fica na faixa de cima), moldura, assinatura, elementos cortados pela borda.
 - Permitido: preenchimentos pretos pequenos e necessários (pupilas, narinas, bico entreaberto), nunca áreas grandes.
 - Nenhuma área para pintar menor que cerca de 8 mm no tamanho impresso.
 - Não imitar artistas, estúdios ou franquias.
@@ -73,15 +73,8 @@ ANIMALS: friendly cartoon animals in matching pairs of the same species and size
 ARK: a large wooden ark with wide horizontal planks, a gently curved hull, a simple gabled roof, one big door on the side with a ramp, and one row of small square windows under the roof
 ```
 
-## 5. Formato técnico das imagens
-Todas as ilustrações do livro são **retrato, proporção da página carta (8,5 x 11)**. Nada de imagens quadradas.
-
-| Uso | Formato | Área útil na página | Pixels mínimos a 300 DPI |
-|---|---|---|---|
-| Cenas I-03 a I-12 | retrato 8,5 x 11; **os 20% de cima ficam em branco** para o texto | 7,5 x 10 pol (margem de 0,5 pol) | 2250 x 3000 |
-| I-01, I-02, I-13, I-14 | retrato 8,5 x 11; os 15% de cima em branco para título ou enunciado | 7,5 x 10 pol | 2250 x 3000 |
-| Folhas-modelo (CS) | paisagem; referência, não vai para o livro | — | 1536 px de largura |
-| Capa | ver `prompts/cover.md` | capa completa com sangria | 5192 x 3375 |
-
-Margem interna da arte: nenhum elemento importante a menos de 5% da borda da imagem. Contorno externo equivalente a 3 pt no tamanho impresso, linhas internas de 1,5 a 2 pt, áreas para pintar de pelo menos 8 mm.
-Se a imagem vier com menos pixels que o mínimo, aumentar a resolução antes de diagramar (ver `prompts/review-fix.md`, U-01).
+## 5. Formato técnico
+Páginas em retrato 8,5 × 11 pol, sem sangria, margem de 0,5 pol. Nada de imagem quadrada no meio de página vertical.
+Nas cenas, os 20% de cima ficam para o texto da história. A capa colorida e os PDFs (interior e capa, 300 DPI) são
+gerados pelo Color Koala em Publishing Mode, com medidas para 24 páginas.
+Linhas: contorno externo grosso, linhas internas médias, formas fechadas, áreas grandes para pintar.

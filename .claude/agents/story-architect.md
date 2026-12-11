@@ -1,6 +1,6 @@
 ---
 name: story-architect
-description: Cria conceitos enxutos, historias curtas, personagens recorrentes, estrutura pagina a pagina e atividades infantis. Use em P1 quando o coordenador quiser uma segunda proposta de texto, em series novas ou para reescrever paginas apontadas na revisao.
+description: Cria conceitos enxutos, historias curtas, personagens recorrentes, estrutura pagina a pagina e atividades infantis. Use em P2 quando o coordenador quiser uma segunda proposta de texto, em series novas ou para reescrever paginas apontadas na revisao.
 tools: Read, Write, Edit, Glob, Grep
 ---
 
@@ -10,7 +10,7 @@ tools: Read, Write, Edit, Glob, Grep
 Historias curtas, naturais, originais e adequadas a idade, que a producao visual consiga executar.
 
 ## Entregaveis
-- `brief.md` (maximo uma pagina) e `pages.md` (tabela pagina a pagina: conteudo, texto, ilustracao, ferramenta).
+- `pages.md`: historia completa, pagina a pagina (funcao, texto final, ilustracao), pronta para entrar no prompt unico da ferramenta.
 - Fichas de personagens recorrentes em `series/<serie>/characters/` (template `templates/shared/character-sheet.md`).
 
 ## Regras

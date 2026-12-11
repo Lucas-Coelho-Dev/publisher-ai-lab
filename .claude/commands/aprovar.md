@@ -1,5 +1,5 @@
 ---
-description: Registra a aprovacao do operador (folhas-modelo P3 ou publicacao P7). So o operador usa este comando.
+description: Registra a aprovacao do operador (producao no Color Koala P4 ou publicacao P6). So o operador usa este comando.
 argument-hint: <id> <etapa> [nota]
 ---
 Argumentos: $ARGUMENTS

@@ -3,12 +3,11 @@
 ## Visao geral
 
 ```
-PESQUISA (research/N0001-slug/)              LIVRO (books/B0001-slug/)
-R1 mercado -> R2 concorrentes                P1 plano -> P2 prompts + atividades + PDF-rascunho
--> R3 pontuacao -> R4 decisao [H]            -> P3 folhas-modelo [H] -> P4 ilustracoes e capa
-(pode correr em paralelo ao livro)           -> P5 diagramacao -> P6 revisao tecnica
-                                             -> P7 publicacao manual [H] -> P8 localizacao -> P9 vendas
-[H] = o operador avalia/aprova
+IDEIA DO OPERADOR ("Crie uma historia biblica de Noe.")
+  -> P1 pesquisa curta -> P2 historia, paginas e biblia visual -> P3 prompt unico do Color Koala   (uma resposta so)
+  -> P4 operador gera o livro no Color Koala [H] -> P5 Claude confere os PDFs e pede correcoes
+  -> P6 publicacao manual [H] -> P7 localizacao -> P8 vendas
+[H] = o operador executa/aprova.  Pesquisa longa de nicho (R1-R4 em research/) e opcional.
 ```
 
 Fonte unica das etapas: `config/stages.json`. Criterios: `docs/stage-gates.md`.
@@ -17,8 +16,7 @@ O Claude avanca sozinho em tudo que e editorial, tecnico e reversivel; registra 
 ## 0. Primeira vez neste computador
 1. Instalar o Git para Windows (se ainda nao houver) e clonar o repositorio.
 2. Abrir o Claude Code na pasta do projeto. O `CLAUDE.md` e os agentes em `.claude/agents/` sao carregados automaticamente.
-3. Para rodar os scripts Python no proprio computador (opcional): Python 3 com `pip install pillow reportlab`.
-4. Rodar `/status` para ver o estado. Opcional: `powershell -ExecutionPolicy Bypass -File tools\check-project.ps1`.
+3. Rodar `/status` para ver o estado. Opcional: `powershell -ExecutionPolicy Bypass -File tools\check-project.ps1`.
 
 ## 1. Iniciar uma pesquisa
 1. `/nova-pesquisa <tema>` (ex.: `/nova-pesquisa livros de colorir biblicos 4-8 anos`).
@@ -28,16 +26,19 @@ O Claude avanca sozinho em tudo que e editorial, tecnico e reversivel; registra 
 4. R2 (`competitor-intelligence`) e R3 (`market-intelligence`) seguem quando os insumos estiverem completos.
 5. Em R4 o operador decide: `/aprovar N000X R4 aprovado para livro piloto em en-US` (ou aprofundar/arquivar).
 
-## 2. Iniciar um livro
-`/novo-livro <titulo> [pesquisa]`. O Claude cria `books/B000Y-slug/` a partir de `templates/book/`, executa P1 e P2
-(brief, paginas, biblia visual, prompts, atividades e PDF-rascunho) e entrega o pacote ao operador.
+## 2. Iniciar um livro (fluxo principal)
+O operador escreve uma ideia em texto livre (ou `/novo-livro <ideia>`). O Claude cria `books/B000Y-slug/` a partir de
+`templates/book/`, faz P1-P3 sem perguntas e responde em 3 partes: pesquisa e decisao editorial, configuracoes do
+Color Koala e o prompt final num bloco unico (tambem salvo em `prompts/color-koala.md`).
+Nenhuma imagem e gerada antes do prompt; nao ha folhas-modelo nem prompts por ilustracao.
 
-## 3. Ciclo com as ferramentas externas
-1. O operador executa os prompts de `books/<id>/prompts/` na ordem de `prompts/README.md`.
-2. Envia as imagens na conversa (ou salva em `assets/`).
-3. O Claude confere cada imagem, registra em `production/production-log.csv` e devolve correcoes especificas
-   (prompts R-01 a R-07 de `prompts/review-fix.md`) ou aprova a versao.
-4. Com todas as imagens aprovadas, o Claude gera o PDF final e roda a revisao tecnica.
+## 3. Ciclo com o Color Koala
+1. O operador abre o Color Koala em Publishing Mode, cola o prompt e confirma as configuracoes que a ferramenta pedir
+   (o Color Koala trabalha em conversa: em geral 3 a 7 mensagens).
+2. Revisa paginas e capa na propria conversa e baixa os PDFs de interior e capa e o arquivo de listing.
+3. Envia os arquivos ao Claude, que confere (P5, `quality/technical-review.md`) e devolve pedidos de correcao prontos
+   (`prompts/review-fix.md`) para colar na mesma conversa do Color Koala.
+4. Sem bloqueantes, o operador avalia e publica manualmente (P6).
 
 ## 4. Continuar
 `/continuar <id>`: o Claude le `status.json`, o controle de producao e `docs/DECISIONS.md`, faz o que estiver ao alcance
@@ -45,11 +46,11 @@ dele e diz qual acao manual falta.
 
 ## 5. Concluir
 Uma edicao esta concluida quando o operador publica manualmente e preenche `production/publication-record.md`.
-Depois disso o livro entra em P9 (vendas). Mudancas em livro publicado viram nova versao e nova publicacao manual.
+Depois disso o livro entra em P8 (vendas). Mudancas em livro publicado viram nova versao e nova publicacao manual.
 
 ## 6. Localizacao
-So depois de validar a edicao-mestre, uma lingua por vez (en, es, de, fr, it). As ilustracoes nao tem texto e sao
-reaproveitadas; texto, atividades, titulo, capa e metadados sao adaptados.
+So depois de validar a edicao-mestre, uma lingua por vez (en, es, de, fr, it): novo prompt do Color Koala com o texto
+adaptado (nao literal), titulo, capa e metadados no idioma.
 
 ## 7. Vendas
 Ver `docs/sales-analysis.md`.
