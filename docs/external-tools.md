@@ -22,7 +22,7 @@ Preencher **somente com o que o operador confirmou** usando a ferramenta. Nada a
 | Picsart Flow | Folhas-modelo, ilustrações, arte de capa | Fluxos com nós de imagem e folhas de personagem como referência; vários modelos (ex.: FLUX.2, Ideogram Character) | Tutoriais e blog da Picsart (2026) | Plano do operador a confirmar no teste T-01 |
 | Canva | Texto e montagem da capa; alternativa manual de diagramação | Exporta PDF; gerador de página para colorir a partir de foto | canva.com (2026) | Sangria e marcas de corte a conferir na exportação |
 | Book Bolt | Pesquisa de nichos e concorrentes (opcional) | Segundo análises de terceiros: pesquisa de produtos/palavras-chave e editor de interiores | Reviews (não oficial) | Opcional; não usado no B0001 |
-| Color Koala | — | Nenhum | Não encontrada | Fora do fluxo até o operador indicar o link |
+| Color Koala | colorkoala.ai | Manual pelo operador | Verificada em 2026-12-11 (site e FAQ): modos Standard/Publishing/Storybook, upload de imagem de referência, uso comercial, verificador de capa KDP. Limite de páginas e nomes exatos das opções não documentados | Principal para as 14 ilustrações do B0001 |
 | Calculadora de capa do KDP | Medidas e modelo da capa | Oficial e gratuita | kdp.amazon.com | Usar em toda capa |
 | Scripts do projeto | Atividades, prompts, PDF | `tools/make_activities.py`, `tools/build_prompts.py`, `tools/build_interior.py` | Este repositório | Em uso |
 | Amazon (busca manual) | Concorrentes, títulos, preços | Navegação sem login | — | A leitura automática é bloqueada pela Amazon |

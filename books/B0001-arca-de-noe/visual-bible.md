@@ -8,17 +8,18 @@ Referência permanente. Toda imagem do livro segue este documento. Os blocos em 
 - Contorno externo grosso (cerca de 3 pt no tamanho impresso); linhas internas firmes (cerca de 1,5 a 2 pt). Todas as formas fechadas.
 - Cenário simplificado, no máximo três planos (frente, meio e fundo).
 - Proibido: tons de cinza, hachuras, sombras preenchidas, áreas pretas grandes, texturas finas, texto ou letras, moldura, assinatura, elementos cortados pela borda.
+- Permitido: preenchimentos pretos pequenos e necessários (pupilas, narinas, bico entreaberto), nunca áreas grandes.
 - Nenhuma área para pintar menor que cerca de 8 mm no tamanho impresso.
 - Não imitar artistas, estúdios ou franquias.
 
 **Bloco de estilo (STYLE)**
 ```
-children's coloring book page, professional cartoon style for ages 6-8, rounded friendly shapes, warm expressions, clean pure black line art on pure white background, thick bold outer contours, medium clean inner lines, all shapes fully closed, large open areas easy to color, simplified background with at most three depth layers, no shading, no grey tones, no hatching, no solid black fills, no textures, no text, no letters, no border, no signature, every important element fully inside the frame with generous empty margin around it
+children's coloring book page, professional cartoon style for ages 6-8, rounded friendly shapes, warm expressions, clean pure black line art on pure white background, thick bold outer contours, medium clean inner lines, all shapes fully closed, large open areas easy to color, simplified background with at most three depth layers, no shading, no grey tones, no hatching, small solid black fills only for pupils and tiny details, no large black areas, no textures, no text, no letters, no border, no signature, every important element fully inside the frame with generous empty margin around it
 ```
 
 **Bloco de restrições (NEGATIVE)** (usar no campo negativo, se a ferramenta tiver; senão, no fim do prompt como "Avoid: ...")
 ```
-grey, gradient, shading, hatching, cross-hatching, solid black areas, color, text, letters, watermark, signature, frame, cropped characters, extra fingers, missing fingers, fused limbs, extra legs, distorted faces, realistic photo style, anime style, tiny details, thin sketchy lines, open gaps in outlines
+grey, gradient, shading, hatching, cross-hatching, large solid black areas, black backgrounds, color, text, letters, watermark, signature, frame, cropped characters, extra fingers, missing fingers, fused limbs, extra legs, distorted faces, realistic photo style, anime style, tiny details, thin sketchy lines, open gaps in outlines
 ```
 
 ## 2. Personagens (descrições fixas)
@@ -73,11 +74,14 @@ ARK: a large wooden ark with wide horizontal planks, a gently curved hull, a sim
 ```
 
 ## 5. Formato técnico das imagens
-| Uso | Proporção para gerar | Tamanho na página | Pixels mínimos a 300 DPI |
-|---|---|---|---|
-| Cenas I-03 a I-12 (com texto acima) | 1:1 quadrada | 7,5 x 7,5 pol | 2250 x 2250 |
-| I-01, I-02, I-13, I-14 (página quase inteira) | 4:5 retrato | 7,5 x 9,4 pol | 2250 x 2813 |
-| Folha-modelo | 16:9 paisagem | referência, não impressa | 2048 de largura |
-| Capa | ver `prompts/cover.md` | capa completa | conforme calculadora KDP |
+Todas as ilustrações do livro são **retrato, proporção da página carta (8,5 x 11)**. Nada de imagens quadradas.
 
-Se a ferramenta entregar menos pixels, aumentar a resolução (upscale) antes de diagramar: ver `prompts/review-fix.md`.
+| Uso | Formato | Área útil na página | Pixels mínimos a 300 DPI |
+|---|---|---|---|
+| Cenas I-03 a I-12 | retrato 8,5 x 11; **os 20% de cima ficam em branco** para o texto | 7,5 x 10 pol (margem de 0,5 pol) | 2250 x 3000 |
+| I-01, I-02, I-13, I-14 | retrato 8,5 x 11; os 15% de cima em branco para título ou enunciado | 7,5 x 10 pol | 2250 x 3000 |
+| Folhas-modelo (CS) | paisagem; referência, não vai para o livro | — | 1536 px de largura |
+| Capa | ver `prompts/cover.md` | capa completa com sangria | 5192 x 3375 |
+
+Margem interna da arte: nenhum elemento importante a menos de 5% da borda da imagem. Contorno externo equivalente a 3 pt no tamanho impresso, linhas internas de 1,5 a 2 pt, áreas para pintar de pelo menos 8 mm.
+Se a imagem vier com menos pixels que o mínimo, aumentar a resolução antes de diagramar (ver `prompts/review-fix.md`, U-01).

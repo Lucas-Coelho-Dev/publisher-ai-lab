@@ -17,10 +17,11 @@
 
 Baixe o modelo oficial (PDF/PNG com guias) na calculadora de capa do KDP, com: paperback, 8,5 x 11, papel branco, tinta preta, 24 páginas.
 
-## Passo 1: arte da frente (Picsart Flow)
-- Anexar: CS-00, CS-01, CS-02 · Proporção 4:5 retrato · Gerar 4 variações · Salvar em `assets/cover/C-01_frente.png`
+## Passo 1: arte da frente (ChatGPT Images, na conversa das folhas-modelo)
+- Mesma conversa de `chatgpt-references.md`, para usar CS-01 e CS-02 como referência · Formato **retrato 3:4** (a frente com sangria tem 8,75 x 11,25 pol, proporção 0,78) · Salvar em `assets/cover/C-01_frente.png`
+- Resolução: o ChatGPT entrega cerca de 1024 a 1536 px; a frente precisa de 2625 x 3375 px. Aumente a resolução (upscale 2x) antes de montar, ou me envie que eu indico a ferramenta.
 ```
-Use the attached reference images as the exact character designs. Keep Lia and Noah identical to the references: same proportions, face, beard, crest, wing marks, tail feathers and clothing patterns.
+Cover art. Use CS-01 and CS-02 from this chat as the exact character designs. Keep Lia and Noah identical: same proportions, face, beard, crest, wing marks, tail feathers and clothing patterns.
 
 Full color children's book cover illustration: a big friendly wooden ark on a grassy hill under a bright clear sky with a soft rainbow. Noah stands in front of the ark smiling and waving with his staff in the other hand. Lia the small white dove flies in the foreground at the right, large and clearly visible. Pairs of friendly animals peek out: two giraffes with their heads above the ark roof, two elephants and two lions beside the ramp, two rabbits at Noah's feet.
 
@@ -37,8 +38,8 @@ Style: professional children's picture book illustration for ages 6-8, rounded f
 Avoid: text, letters, logos, watermark, dark or stormy mood, water flood, cropped characters, extra fingers, distorted faces, realistic photo style, anime style.
 ```
 
-## Passo 2: contracapa (Picsart Flow)
-- Proporção 4:5 · Salvar em `assets/cover/C-02_verso.png`
+## Passo 2: contracapa (ChatGPT Images)
+- Retrato 3:4 · Salvar em `assets/cover/C-02_verso.png`
 ```
 Full color simple children's book back cover background matching a Noah's ark cover: light blue sky with a few soft white clouds at the top, a soft rainbow at the upper right, a gentle green grassy hill at the bottom. Lia, a small round white dove with a three-feather crest, leaf marks on her wings and a five-feather fan tail, flies near the upper left. The center of the image is calm open sky with no objects, reserved for text. No text, no letters, no logos.
 ```
@@ -53,4 +54,5 @@ Full color simple children's book back cover background matching a Noah's ark co
    > Embarque com Noé e a pombinha Lia na história da arca! Neste livro, a criança lê uma versão curta e acolhedora de Gênesis 6 a 9, pinta 14 ilustrações grandes e se diverte com labirinto, caça-palavras, ligue os pontos e perguntas para conversar em família. No final, cria o seu próprio "arco-íris de promessas".
    > • Linhas grossas e áreas grandes, ideais para 6 a 8 anos • Personagens que se repetem em todas as páginas • Recomendado: lápis de cor ou giz de cera
 6. Deixe livre a área do código de barras.
-7. Exporte em **PDF para impressão**, sem marcas de corte. Salve em `assets/cover/B0001_capa_pt.pdf` e me envie para revisão.
+7. Exporte em **PDF para impressão**, sem marcas de corte. Salve em `assets/cover/B0001_capa_pt.pdf`.
+8. Passe o PDF no verificador gratuito de capa KDP do Color Koala (Amazon KDP Cover Checker: tamanho, sangria, margens, resolução e fontes) e me envie o PDF e o resultado.

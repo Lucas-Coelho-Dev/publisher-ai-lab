@@ -20,8 +20,8 @@
   },
   "tools": {
     "images": [
-      "ChatGPT Images (prompt mestre)",
-      "Picsart Flow (alternativa)"
+      "ChatGPT Images (folhas-modelo e correções)",
+      "Color Koala (14 ilustrações)"
     ],
     "activities": [
       "tools/make_activities.py"
@@ -30,9 +30,10 @@
       "tools/build_interior.py"
     ],
     "cover": [
-      "Picsart Flow",
+      "ChatGPT Images (arte)",
       "Canva",
-      "KDP cover template"
+      "KDP cover template",
+      "Color Koala KDP Cover Checker"
     ]
   },
   "target_editions": [
@@ -122,9 +123,9 @@
       "id": "T-01",
       "created_at": "2026-12-11",
       "stage": "P3-character-reference",
-      "tool": "ChatGPT Images",
-      "description": "Rodar o prompt mestre e gerar CS-01 a CS-05, I-01 a I-14 e a capa",
-      "prompt_file": "prompts/master-prompt-chatgpt.md",
+      "tool": "ChatGPT Images + Color Koala",
+      "description": "Gerar CS-01..CS-05 no ChatGPT; gerar as 14 paginas no Color Koala com CS-01..CS-04 como referencia; arte da capa no ChatGPT (depois prompts/color-koala.md e prompts/cover.md)",
+      "prompt_file": "prompts/chatgpt-references.md",
       "expected_import": "assets/character-sheets/"
     },
     {
@@ -147,6 +148,16 @@
     {
       "date": "2026-12-11",
       "event": "Prompt mestre para ChatGPT Images criado; ferramenta principal de imagens trocada",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Prompt mestre para ChatGPT Images criado (depois substituido)",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Prompts refeitos para Color Koala (campos reais); ilustracoes em retrato 3:4 com faixa de texto; ChatGPT para folhas-modelo, correcoes e capa",
       "by": "coordinator"
     }
   ]

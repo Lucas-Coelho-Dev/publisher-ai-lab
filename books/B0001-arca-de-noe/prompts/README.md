@@ -1,6 +1,6 @@
 # Onde e em que ordem executar cada prompt — B0001
 
-> **Caminho principal (desde 2026-12-11): `master-prompt-chatgpt.md`**, uma conversa no ChatGPT que gera as folhas-modelo, as 14 ilustrações e a arte da capa em sequência. Os arquivos abaixo (Picsart Flow) ficam como alternativa e para correções pontuais.
+> **Caminho principal (atualizado em 2026-12-11):** 1) `chatgpt-references.md` gera as folhas-modelo CS-01 a CS-05; 2) `color-koala.md` gera as 14 ilustrações usando essas folhas como referência; 3) `cover.md` faz a capa. Os prompts de Picsart Flow abaixo ficam como alternativa para refazer uma página isolada.
 
 ## Ferramenta escolhida para cada tarefa
 | Tarefa | Ferramenta | Por quê | Situação |
@@ -11,7 +11,8 @@
 | Diagramação do interior e PDF | Script do projeto (`tools/build_interior.py`) | Margens exatas, fontes incorporadas, checagem de resolução | **Rascunho pronto**; o final sai quando as imagens chegarem |
 | Capa | Picsart Flow (arte) + Canva (texto e montagem) + modelo oficial do KDP | Ver `cover.md` | Prompt pronto |
 | Pesquisa de concorrentes na Amazon | Busca manual (Book Bolt é opcional) | A Amazon bloqueia leitura automática | Ver `research/N0001-arca-de-noe-hibrido/` |
-| Color Koala | Não usado | Não encontrei ferramenta verificável com esse nome. Se você tiver o link, eu avalio | Fora do fluxo |
+| Color Koala ([colorkoala.ai](https://colorkoala.ai/)) | As 14 ilustrações para colorir | Gera livro de colorir com PDF, aceita imagens de referência e pedidos de ajuste, uso comercial liberado | **Principal** (`color-koala.md`) |
+| ChatGPT Images | Folhas-modelo, correções pontuais, arte da capa | Mantém o personagem na conversa e edita só o pedido | **Complementar** (`chatgpt-references.md`) |
 
 ## Passo 0: teste rápido do Picsart Flow (10 minutos)
 1. Crie um Flow novo e adicione um **nó de imagem**.

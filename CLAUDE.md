@@ -46,7 +46,8 @@ personagens fixos pela bíblia visual, folha-modelo como imagem de referência e
 ## 6. Ferramentas e scripts
 | Uso | Ferramenta |
 |---|---|
-| Ilustrações e folhas-modelo | ChatGPT Images, numa conversa só, com o prompt mestre do livro (`prompts/master-prompt-chatgpt.md`); Picsart Flow como alternativa |
+| Folhas-modelo dos personagens e correções pontuais | ChatGPT Images (`prompts/chatgpt-references.md`) |
+| Ilustrações de colorir do miolo | Color Koala, com as folhas-modelo como referência (`prompts/color-koala.md`); ChatGPT corrige páginas que falharem |
 | Capa | ChatGPT Images (arte) + Canva (texto) + modelo da calculadora de capa do KDP |
 | Atividades exatas (labirinto, caça-palavras, ligue os pontos) | `tools/make_activities.py` |
 | Prompts a partir da bíblia visual | `tools/build_prompts.py` |

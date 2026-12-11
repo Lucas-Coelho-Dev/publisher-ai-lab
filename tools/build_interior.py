@@ -101,10 +101,22 @@ class Book:
             self.image(c, p["image"], left, bottom, inner_w, y - 20 - bottom)
 
         elif t == "scene":
-            y = self.text_block(c, p["text"], top, p.get("size", 20))
-            self.image(c, p["image"], left, bottom, inner_w, y - 14 - bottom)
+            # Ilustracao de pagina inteira (retrato) com faixa branca no topo; o texto entra sobre essa faixa.
+            self.image(c, p["image"], left, bottom, inner_w, top - bottom)
+            self.text_block(c, p["text"], top - 6, p.get("size", 20))
 
-        elif t in ("activity", "full_image"):
+        elif t == "full_image":
+            self.image(c, p["image"], left, bottom, inner_w, top - bottom)
+            y = self.text_block(c, p["heading"], top - 4, 22, "Andika-Bold")
+            if p.get("subheading"):
+                self.text_block(c, p["subheading"], y - 4, 17)
+
+        elif t == "title_overlay":
+            self.image(c, p["image"], left, bottom, inner_w, top - bottom)
+            y = self.text_block(c, p["title"], top - 4, 40, "Andika-Bold", leading=1.15)
+            self.text_block(c, p["subtitle"], y - 8, 20)
+
+        elif t == "activity":
             y = self.text_block(c, p["heading"], top, 22, "Andika-Bold")
             if p.get("subheading"):
                 y = self.text_block(c, p["subheading"], y - 4, 17)
