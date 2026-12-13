@@ -4,3 +4,4 @@ P-01,1-24,PDF do interior en,tools/build_interior.py,production/final/B0001_inte
 C-01,,Capa completa en,tools/build_cover.py,production/final/B0001_cover_en.pdf,v1,aguardando operador,arte ampliada por Lanczos (suave),2026-12-11
 T-00,,Busca manual de titulos iguais,Amazon (manual),,,pendente,,2026-12-11
 T-09,,Nome do autor ou selo,Operador,,,pendente,,2026-12-11
+P-02,1-24,Miolos en/pt/es (24 p) e Lulu (32 p) + capas KDP/IngramSpark/Lulu,tools/pipeline.py,production/final/<lang>/,v1,aguardando operador,capa em 119 DPI: falta ampliacao Topaz (cover-front-up e cover-back-up),2026-12-13

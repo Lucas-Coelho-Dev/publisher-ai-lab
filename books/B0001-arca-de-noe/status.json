@@ -20,8 +20,8 @@
   },
   "tools": {
     "book_production": [
-      "Picsart CLI gen-ai (GPT Image 2, lote)",
-      "tools/build_interior.py (texto e PDF)"
+      "tools/pipeline.py (book.json en/pt/es)",
+      "Picsart CLI gen-ai (GPT Image 2, lote v1)"
     ],
     "fallback": [
       "tools/make_activities.py",
@@ -47,12 +47,23 @@
         "amazon.es"
       ],
       "format": "paperback",
-      "justification": "Depois de validar a edicao en (P7), com novo prompt em portugues",
-      "status": "planned"
+      "justification": "Montada pelo pipeline automatico a partir da mesma arte (book.json); validar junto com a en",
+      "status": "draft_built"
+    },
+    {
+      "language": "es",
+      "variant": "es",
+      "marketplaces": [
+        "amazon.com",
+        "amazon.es"
+      ],
+      "format": "paperback",
+      "justification": "Montada pelo pipeline automatico (book.json); validar junto com a en",
+      "status": "draft_built"
     }
   ],
   "created_at": "2026-12-11",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-13",
   "current_stage": "P4-tool-production",
   "stages": {
     "P1-research": {
@@ -110,7 +121,7 @@
       "created_at": "2026-12-11",
       "stage": "P4-tool-production",
       "tool": "Picsart CLI (gen-ai)",
-      "description": "Avaliar B0001_interior_en.pdf e B0001_cover_en.pdf; opcional: ampliar as 2 artes da capa com topaz-upscale-image",
+      "description": "Avaliar o pacote en/pt/es (production/final/B0001_pacote_en-pt-es.zip) e rodar picsart/ampliar-capa.ps1 (capa ainda em 119 DPI); enviar saida/ampliar/results.json",
       "prompt_file": null,
       "expected_import": null
     },
@@ -160,6 +171,11 @@
       "date": "2026-12-11",
       "event": "Lote v1 do Picsart baixado (26 imagens); interior en de 24 p e capa completa montados por script",
       "by": "coordinator"
+    },
+    {
+      "date": "2026-12-13",
+      "event": "Pipeline automatico: book.json en/pt/es; miolos e capas KDP/IngramSpark/Lulu nos 3 idiomas montados (rascunho: capa sem ampliacao)",
+      "by": "thread"
     }
   ]
 }

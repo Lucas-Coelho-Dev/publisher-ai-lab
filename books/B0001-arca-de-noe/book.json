@@ -1,0 +1,702 @@
+{
+ "_doc": "Fonte unica do livro para tools/pipeline.py. Textos em {en, pt, es}. Ver docs/pipeline-automatico.md.",
+ "id": "B0001-arca-de-noe",
+ "languages": [
+  "en",
+  "pt",
+  "es"
+ ],
+ "master_language": "en",
+ "platforms": [
+  "kdp",
+  "ingramspark",
+  "lulu"
+ ],
+ "age_range": "6-8",
+ "author": "",
+ "trim_in": [
+  8.5,
+  11
+ ],
+ "safety_margin_in": 0.5,
+ "min_dpi": 300,
+ "paths": {
+  "raw": "assets/from-tool/v1",
+  "print": "assets/print"
+ },
+ "generation": {
+  "model": "gpt-image-2",
+  "aspectRatio": "3:4",
+  "upscale_model": "topaz-upscale-image",
+  "threshold": 170
+ },
+ "title": {
+  "en": "Noah's Ark and Lia the Little Dove",
+  "pt": "A Arca de Noé e a Pombinha Lia",
+  "es": "El arca de Noé y la palomita Lía"
+ },
+ "subtitle": {
+  "en": "A Bible Story Coloring and Activity Book for Kids Ages 6-8",
+  "pt": "Uma história bíblica para colorir, com atividades, para crianças de 6 a 8 anos",
+  "es": "Una historia bíblica para colorear, con actividades, para niños de 6 a 8 años"
+ },
+ "prompt_header": "Children's Bible coloring book 'Noah's Ark and Lia the Little Dove', ages 6-8.",
+ "interior_rules": "Draw ONE single full-page interior illustration, portrait 8.5x11 page. IMAGE 1 shows the character designs: copy every character exactly from it, but as black line art. Do NOT draw any words, letters, numbers or captions: the top 20% of the page must stay completely empty white because the text is added later. Do not draw a page frame, a page number or several pages; one page only.",
+ "cover_rules": "Full-color cover art, portrait 8.5x11, bright and warm, readable as a small thumbnail. Do NOT draw any words, letters or numbers. Keep faces and important details at least 0.5 in from the edges.",
+ "style": "ILLUSTRATION STYLE (all interior pages): clean black line art on pure white, friendly cartoon for kids, rounded shapes, thick bold outer outlines, medium inner lines, every shape closed, large open areas easy to color with crayons and colored pencils, simple backgrounds with at most 3 depth layers. Small black fills only for pupils and tiny details. No grey, no shading, no hatching, no textures, no large black areas, no page borders. Each scene has a different composition and camera angle.",
+ "characters": "CHARACTERS - keep every character identical on every page and on the cover (same body shape, face, hair, beard, clothes, patterns and accessories). Reuse the exact designs shown on page 3.\n- LIA (original guide character, not named in the Bible; she plays the dove of Genesis 8): small round white dove shaped like a lying teardrop, round head, short triangular beak, big round eyes with one small highlight always on the upper left, curled crest of EXACTLY 3 feathers on top of her head, a leaf-shaped mark on each wing, fan tail of EXACTLY 5 feathers. She is small enough to sit in Noah's palm.\n- LIA'S PARTNER: the same dove shape with NO crest and NO leaf marks.\n- NOAH: kind, strong elderly man, broad shoulders, round face, warm smile, long wavy white beard down to his chest, BALD on top with white hair only on the sides and back, ankle-length tunic, wide belt with a band of diamond shapes, cloak over one shoulder, sandals; outdoors he holds a wooden staff with a spiral top.\n- NOAH'S WIFE: kind elderly woman, a little shorter than Noah, round face, smiling eyes, long head veil with a border of small circles, tunic with wide sleeves, woven wicker basket.\n- SHEM: the tallest son, slim, short straight hair with a headband, short full beard, tunic with vertical stripes, wooden mallet.\n- HAM: medium height, muscular, short voluminous curly hair with nothing on his head, short curly beard, sleeveless tunic, coil of rope over one shoulder.\n- JAPHETH: the shortest and slimmest son, clean-shaven, straight hair tied in a low bun, tunic with a zigzag hem, small scroll.\n- THE THREE WIVES (page 8 only): Shem's wife with a striped veil and a water jar; Ham's wife with a polka-dot veil and curls at the front; Japheth's wife with a short leaf-pattern headscarf and one long braid.\n- ANIMALS (only these): elephants, giraffes, lions (male with mane, female without), camels, zebras (few wide stripes), sheep, rabbits, turtles, bears. Always in matching pairs, friendly faces, correct number of legs, ears and tails, no clothes.\n- THE ARK (same design every time): big wooden boat with wide horizontal planks, curved hull, simple gabled roof, one big side door with a ramp, one row of small square windows under the roof.",
+ "illustrations": [
+  {
+   "id": "p01",
+   "prompt": "the ark on a gentle grassy hill seen from the side, Lia flying in front toward the upper right, a few round clouds."
+  },
+  {
+   "id": "p02",
+   "prompt": "Lia sitting on a small olive branch, centered, with lots of white space."
+  },
+  {
+   "id": "p03",
+   "prompt": "top row Noah (Lia perched on his staff) and his wife; bottom row Shem, Ham and Japheth; all full body, facing the viewer, same scale, nobody overlapping."
+  },
+  {
+   "id": "p04",
+   "prompt": "Noah kneeling in a field at sunrise, eyes closed, hands together praying, staff on the grass; a small flat-roof house behind him with Lia on the roof edge; half sun over the hills."
+  },
+  {
+   "id": "p05",
+   "prompt": "Noah standing, looking up amazed, one hand on his chest, holding his staff; soft wide light rays from big round clouds at the upper right (no figure in the sky); an open scroll with a simple ark drawing on a rock. Slight low angle."
+  },
+  {
+   "id": "p06",
+   "prompt": "the ark's wooden frame under construction; Shem on a low scaffold tapping a plank with his mallet, Ham carrying a long plank, Japheth holding the plan scroll, Lia on the top beam, logs in front. No modern tools."
+  },
+  {
+   "id": "p07",
+   "prompt": "animal pairs walking up the ramp diagonally from lower left to the ark door at right; Noah beside the door raising his staff; Lia and her partner flying above."
+  },
+  {
+   "id": "p08",
+   "prompt": "inside the cozy ark, all 8 people in a semicircle facing the viewer around a clay oil lamp on a wooden crate; the big closed door at the back; a small window with big raindrops; two sheep resting on straw."
+  },
+  {
+   "id": "p09",
+   "prompt": "cutaway of the ark with two clearly separated decks; upper deck: Noah's wife giving hay to two camels and Japheth feeding two rabbits; lower deck: Ham carrying a water bucket to two bears, two sheep resting; Lia and her partner on a beam."
+  },
+  {
+   "id": "p10",
+   "prompt": "the ark floating on big, smooth, rounded waves, three-quarter view, calm clouds with a few big drops, a giraffe head at one window and Lia at another. Nobody in the water."
+  },
+  {
+   "id": "p11",
+   "prompt": "the ark resting on top of rounded mountain peaks, a few wavy water lines below, a simple sun without a face between parting clouds, three swirl lines of wind, Lia at a window."
+  },
+  {
+   "id": "p12",
+   "prompt": "close-up of Noah leaning out of an ark window, joyful, both hands open; Lia flying into his hands with an olive sprig of 3 leaves in her beak; wooden window frame along the left and bottom."
+  },
+  {
+   "id": "p13",
+   "prompt": "Noah with arms raised in thanks, his wife, Shem, Ham and Japheth smiling; pairs of elephants, sheep and rabbits walking down the ramp; a big rainbow with EXACTLY 5 wide empty bands; Lia flying under it; the ark small on a hill."
+  },
+  {
+   "id": "p14",
+   "prompt": "two columns of 5 animals in mixed order (elephant, giraffe, lion, zebra, turtle in the left column; the same 5 animals shuffled in the right column), wide space between the columns, Lia in a corner."
+  },
+  {
+   "id": "p15",
+   "prompt": "Lia with an olive sprig at the lower left, the ark with an open window at the upper right, one wide dotted line that curves gently between them over hills and clouds; no maze."
+  },
+  {
+   "id": "p16",
+   "prompt": "four simple framed pictures in a 2 x 2 grid, each with an empty square box under it, in this order: the ark floating on waves (top left), Noah looking up at light from the clouds (top right), Lia bringing the olive leaf to Noah (bottom left), animals walking up the ramp two by two (bottom right)."
+  },
+  {
+   "id": "p17",
+   "prompt": "the ark's planked side wall seen up close filling the page, roof edge at top, one big completely EMPTY square window in the center, Lia sitting on the window sill."
+  },
+  {
+   "id": "p18",
+   "prompt": "a busy but clear scene of the ark's deck with Noah's family and animals, where Lia, one mallet, one basket, one oil lamp and one turtle each appear exactly once, partly tucked in but easy to find."
+  },
+  {
+   "id": "p19",
+   "prompt": "small Lia at the bottom right, lots of white space."
+  },
+  {
+   "id": "p20",
+   "prompt": "a big rainbow with EXACTLY 5 wide, completely EMPTY bands across the upper two thirds, ending on two fluffy clouds, Lia sitting on the right cloud, a small ark on a distant hill, a grass line at the bottom."
+  },
+  {
+   "id": "p21",
+   "prompt": "a simple frame of olive leaves, a small rainbow at the top, Lia holding an olive sprig at the bottom."
+  },
+  {
+   "id": "p22",
+   "prompt": "Lia sitting on a small cloud at the right side, the rest of the page an open space with a simple grass line at the bottom."
+  },
+  {
+   "id": "p23",
+   "prompt": "a small olive branch at the bottom only."
+  },
+  {
+   "id": "p24",
+   "prompt": "Lia waving one wing, the ark small on a hill, a small rainbow."
+  },
+  {
+   "id": "cover-front",
+   "kind": "cover",
+   "prompt": "Full-color front cover art for the children's book 'Noah's Ark and Lia the Little Dove', portrait 8.5x11. IMAGE 1 is the approved preview: keep its composition, characters, colors and title lettering, redraw at full quality. Title exactly: \"Noah's Ark\" / \"and Lia the Little Dove\"; subtitle banner exactly: \"A Bible Story Coloring and Activity Book for Kids Ages 6-8\". Keep all text and faces at least 0.5 in from the edges. No other text."
+  },
+  {
+   "id": "cover-back",
+   "kind": "cover",
+   "prompt": "Full-color back cover art for the same children's book, portrait 8.5x11, matching the front cover style: blue sky with soft clouds, green hills with flowers, a tree at the left, Lia the dove flying with an olive sprig in the middle. Leave the upper half as calm sky with no objects (text is added later) and the lower right corner (2 x 1.2 in) plain and empty for the barcode. NO text at all. IMAGE 1 is the preview to follow."
+  }
+ ],
+ "images": {
+  "CAST-TOP": {
+   "from": "p03",
+   "crop": [
+    0,
+    0,
+    1,
+    0.49
+   ]
+  },
+  "CAST-BOTTOM": {
+   "from": "p03",
+   "crop": [
+    0,
+    0.505,
+    1,
+    1
+   ]
+  },
+  "LIA-NUVEM": {
+   "from": "p22",
+   "crop": [
+    0.6,
+    0,
+    1,
+    0.38
+   ]
+  },
+  "RAMO": {
+   "from": "p23",
+   "crop": [
+    0.3,
+    0.84,
+    0.7,
+    0.98
+   ]
+  }
+ },
+ "cover": {
+  "front": "cover-front",
+  "back": "cover-back",
+  "title_in_art": [
+   "en"
+  ],
+  "title_band": 0.293,
+  "colors": {
+   "title": [
+    22,
+    42,
+    100
+   ],
+   "title_stroke": "white",
+   "ribbon": [
+    255,
+    212,
+    70
+   ],
+   "ribbon_text": [
+    22,
+    42,
+    100
+   ]
+  },
+  "back_text": {
+   "en": "Color the story of Noah's Ark page by page with Lia, a little dove! 10 story scenes from Genesis 6-9, simple activities, talk-together questions and a certificate. For ages 6-8.",
+   "pt": "Pinte a história da Arca de Noé página por página com a Lia, uma pombinha! 10 cenas de Gênesis 6 a 9, atividades simples, perguntas para conversar e um certificado. Para crianças de 6 a 8 anos.",
+   "es": "¡Colorea la historia del arca de Noé página a página con Lía, una palomita! 10 escenas de Génesis 6 a 9, actividades sencillas, preguntas para conversar y un certificado. Para niños de 6 a 8 años."
+  },
+  "title_lines": {
+   "en": "Noah's Ark\nand Lia the Little Dove",
+   "pt": "A Arca de Noé\ne a Pombinha Lia",
+   "es": "El arca de Noé\ny la palomita Lía"
+  }
+ },
+ "filler_page": {
+  "type": "draw",
+  "heading": {
+   "en": "Draw your own ark scene!",
+   "pt": "Desenhe a sua cena da arca!",
+   "es": "¡Dibuja tu propia escena del arca!"
+  }
+ },
+ "pages": [
+  {
+   "type": "title",
+   "image": "P01",
+   "title": {
+    "en": "Noah's Ark\nand Lia the Little Dove",
+    "pt": "A Arca de Noé\ne a Pombinha Lia",
+    "es": "El arca de Noé\ny la palomita Lía"
+   },
+   "subtitle": {
+    "en": "A Bible Story Coloring and Activity Book",
+    "pt": "Uma história bíblica para colorir, com atividades",
+    "es": "Una historia bíblica para colorear, con actividades"
+   }
+  },
+  {
+   "type": "owner",
+   "heading": {
+    "en": "This book belongs to:",
+    "pt": "Este livro pertence a:",
+    "es": "Este libro pertenece a:"
+   },
+   "intro": {
+    "en": "Hi! I'm Lia, a little dove. My name is made up, but my story comes from the Bible, in Genesis 6 to 9. Come with me!",
+    "pt": "Oi! Eu sou a Lia, uma pombinha. Meu nome foi inventado, mas a minha história vem da Bíblia, em Gênesis 6 a 9. Vem comigo!",
+    "es": "¡Hola! Soy Lía, una palomita. Mi nombre es inventado, pero mi historia viene de la Biblia, en Génesis 6 a 9. ¡Ven conmigo!"
+   },
+   "image": "P02",
+   "credits": {
+    "en": "Text and illustrations created with the help of AI tools and reviewed by the publisher. © 2026. All rights reserved.",
+    "pt": "Texto e ilustrações criados com a ajuda de ferramentas de IA e revisados pela editora. © 2026. Todos os direitos reservados.",
+    "es": "Texto e ilustraciones creados con la ayuda de herramientas de IA y revisados por la editorial. © 2026. Todos los derechos reservados."
+   }
+  },
+  {
+   "type": "cast",
+   "heading": {
+    "en": "Meet the characters!",
+    "pt": "Conheça os personagens!",
+    "es": "¡Conoce a los personajes!"
+   },
+   "rows": [
+    {
+     "image": "CAST-TOP",
+     "labels": [
+      [
+       0.12,
+       {
+        "en": "Lia",
+        "pt": "Lia",
+        "es": "Lía"
+       }
+      ],
+      [
+       0.43,
+       {
+        "en": "Noah",
+        "pt": "Noé",
+        "es": "Noé"
+       }
+      ],
+      [
+       0.8,
+       {
+        "en": "Noah's wife",
+        "pt": "Esposa de Noé",
+        "es": "Esposa de Noé"
+       }
+      ]
+     ]
+    },
+    {
+     "image": "CAST-BOTTOM",
+     "labels": [
+      [
+       0.17,
+       {
+        "en": "Shem",
+        "pt": "Sem",
+        "es": "Sem"
+       }
+      ],
+      [
+       0.52,
+       {
+        "en": "Ham",
+        "pt": "Cam",
+        "es": "Cam"
+       }
+      ],
+      [
+       0.84,
+       {
+        "en": "Japheth",
+        "pt": "Jafé",
+        "es": "Jafet"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "Long ago, people turned away from God and did many wrong things. But Noah was different. He loved God and talked with Him every day.",
+    "pt": "Há muito tempo, as pessoas se afastaram de Deus e faziam muitas coisas erradas. Mas Noé era diferente. Ele amava a Deus e conversava com Ele todos os dias.",
+    "es": "Hace mucho tiempo, la gente se alejó de Dios e hizo muchas cosas malas. Pero Noé era diferente. Él amaba a Dios y hablaba con Él todos los días."
+   },
+   "image": "P04"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "One day God told Noah: a great flood is coming. Build a very big boat, an ark, for your family and for the animals.",
+    "pt": "Um dia, Deus disse a Noé: vai chegar um grande dilúvio. Construa um barco bem grande, uma arca, para a sua família e para os animais.",
+    "es": "Un día, Dios le dijo a Noé: viene un gran diluvio. Construye un barco muy grande, un arca, para tu familia y para los animales."
+   },
+   "image": "P05"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "Noah obeyed. He and his sons, Shem, Ham and Japheth, measured, cut and hammered. Tap, tap, tap! A curious little dove named Lia watched it all.",
+    "pt": "Noé obedeceu. Ele e os filhos, Sem, Cam e Jafé, mediram, cortaram e martelaram. Toc, toc, toc! Uma pombinha curiosa chamada Lia olhava tudo.",
+    "es": "Noé obedeció. Él y sus hijos, Sem, Cam y Jafet, midieron, cortaron y martillaron. ¡Toc, toc, toc! Una palomita curiosa llamada Lía lo miraba todo."
+   },
+   "image": "P06"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "When the ark was ready, the animals came two by two: elephants, giraffes, lions, zebras... and two little doves. One of them was Lia!",
+    "pt": "Quando a arca ficou pronta, os animais vieram de dois em dois: elefantes, girafas, leões, zebras... e duas pombinhas. Uma delas era a Lia!",
+    "es": "Cuando el arca estuvo lista, los animales llegaron de dos en dos: elefantes, jirafas, leones, cebras... y dos palomitas. ¡Una de ellas era Lía!"
+   },
+   "image": "P07"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "Noah, his wife, their three sons and their wives went inside. Then God shut the door. Drip, drop... the rain began.",
+    "pt": "Noé, a esposa, os três filhos e as esposas deles entraram. Então Deus fechou a porta. Plic, ploc... a chuva começou.",
+    "es": "Noé, su esposa, sus tres hijos y las esposas de ellos entraron. Entonces Dios cerró la puerta. Plic, plic... empezó la lluvia."
+   },
+   "image": "P08"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "It rained for forty days and forty nights. Inside the ark, the family took care of every animal with food, water and lots of love.",
+    "pt": "Choveu quarenta dias e quarenta noites. Dentro da arca, a família cuidava de cada animal com comida, água e muito amor.",
+    "es": "Llovió cuarenta días y cuarenta noches. Dentro del arca, la familia cuidaba de cada animal con comida, agua y mucho amor."
+   },
+   "image": "P09"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "Water covered the whole earth, but the ark floated safely. God was watching over everyone inside.",
+    "pt": "A água cobriu a terra inteira, mas a arca flutuava em segurança. Deus cuidava de todos lá dentro.",
+    "es": "El agua cubrió toda la tierra, pero el arca flotaba segura. Dios cuidaba de todos los que estaban dentro."
+   },
+   "image": "P10"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "God remembered Noah and sent a wind. Little by little the water went down, and the ark came to rest on the mountains.",
+    "pt": "Deus se lembrou de Noé e mandou um vento. Pouco a pouco a água baixou, e a arca parou sobre os montes.",
+    "es": "Dios se acordó de Noé y envió un viento. Poco a poco el agua bajó, y el arca se detuvo sobre los montes."
+   },
+   "image": "P11"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "Noah sent Lia out of the window. In the evening she came back with a fresh olive leaf in her beak. The land was drying!",
+    "pt": "Noé soltou a Lia pela janela. À tardinha ela voltou com uma folha nova de oliveira no bico. A terra estava secando!",
+    "es": "Noé soltó a Lía por la ventana. Por la tarde volvió con una hoja nueva de olivo en el pico. ¡La tierra se estaba secando!"
+   },
+   "image": "P12"
+  },
+  {
+   "type": "story",
+   "text": {
+    "en": "Everyone came out of the ark and thanked God. A rainbow filled the sky. God promised: never again will a flood cover the whole earth.",
+    "pt": "Todos saíram da arca e agradeceram a Deus. Um arco-íris encheu o céu. Deus prometeu: nunca mais um dilúvio vai cobrir a terra inteira.",
+    "es": "Todos salieron del arca y dieron gracias a Dios. Un arcoíris llenó el cielo. Dios prometió: nunca más un diluvio cubrirá toda la tierra."
+   },
+   "image": "P13"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": {
+    "en": "Match the pairs!",
+    "pt": "Ligue os pares!",
+    "es": "¡Une las parejas!"
+   },
+   "subtext": {
+    "en": "Draw a line from each animal pair to the same pair on the other side.",
+    "pt": "Ligue cada par de animais ao mesmo par do outro lado.",
+    "es": "Traza una línea de cada pareja de animales a la misma pareja del otro lado."
+   },
+   "image": "P14"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": {
+    "en": "Help Lia fly back to the ark!",
+    "pt": "Ajude a Lia a voltar voando para a arca!",
+    "es": "¡Ayuda a Lía a volver volando al arca!"
+   },
+   "subtext": {
+    "en": "Trace the dotted line.",
+    "pt": "Cubra a linha pontilhada.",
+    "es": "Repasa la línea punteada."
+   },
+   "image": "P15"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": {
+    "en": "What happened first?",
+    "pt": "O que aconteceu primeiro?",
+    "es": "¿Qué pasó primero?"
+   },
+   "subtext": {
+    "en": "Write 1, 2, 3 and 4 in the boxes.",
+    "pt": "Escreva 1, 2, 3 e 4 nos quadrinhos.",
+    "es": "Escribe 1, 2, 3 y 4 en los cuadritos."
+   },
+   "image": "P16"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": {
+    "en": "Draw your favorite animal looking out of the ark's window!",
+    "pt": "Desenhe o seu animal preferido olhando pela janela da arca!",
+    "es": "¡Dibuja tu animal favorito mirando por la ventana del arca!"
+   },
+   "image": "P17"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": {
+    "en": "Find and circle:",
+    "pt": "Encontre e circule:",
+    "es": "Busca y encierra en un círculo:"
+   },
+   "subtext": {
+    "en": "Lia, a mallet, a basket, a lamp and two turtles.",
+    "pt": "a Lia, um martelo de madeira, uma cesta, uma lamparina e duas tartarugas.",
+    "es": "a Lía, un mazo, una cesta, una lámpara y dos tortugas."
+   },
+   "image": "P18"
+  },
+  {
+   "type": "questions",
+   "heading": {
+    "en": "Let's talk!",
+    "pt": "Vamos conversar!",
+    "es": "¡Vamos a conversar!"
+   },
+   "questions": [
+    {
+     "en": "Who asked Noah to build the ark?",
+     "pt": "Quem pediu a Noé para construir a arca?",
+     "es": "¿Quién le pidió a Noé que construyera el arca?"
+    },
+    {
+     "en": "How did the animals go into the ark?",
+     "pt": "Como os animais entraram na arca?",
+     "es": "¿Cómo entraron los animales en el arca?"
+    },
+    {
+     "en": "What did Lia bring in her beak?",
+     "pt": "O que a Lia trouxe no bico?",
+     "es": "¿Qué trajo Lía en el pico?"
+    },
+    {
+     "en": "What does the rainbow remind us of?",
+     "pt": "O arco-íris nos lembra de quê?",
+     "es": "¿Qué nos recuerda el arcoíris?"
+    },
+    {
+     "en": "Noah obeyed before he saw any rain. When is it hard for you to obey?",
+     "pt": "Noé obedeceu antes de ver qualquer chuva. Quando é difícil para você obedecer?",
+     "es": "Noé obedeció antes de ver la lluvia. ¿Cuándo te cuesta obedecer?"
+    },
+    {
+     "en": "How can you take care of an animal or of nature this week?",
+     "pt": "Como você pode cuidar de um animal ou da natureza nesta semana?",
+     "es": "¿Cómo puedes cuidar de un animal o de la naturaleza esta semana?"
+    }
+   ],
+   "image": "LIA-NUVEM"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 22,
+   "text": {
+    "en": "My rainbow of thanks",
+    "pt": "Meu arco-íris de gratidão",
+    "es": "Mi arcoíris de gratitud"
+   },
+   "subtext": {
+    "en": "In each band, write or draw something you thank God for. Then color it!",
+    "pt": "Em cada faixa, escreva ou desenhe algo pelo qual você agradece a Deus. Depois, pinte!",
+    "es": "En cada franja, escribe o dibuja algo por lo que das gracias a Dios. ¡Después, coloréalo!"
+   },
+   "image": "P20"
+  },
+  {
+   "type": "certificate_art",
+   "heading": {
+    "en": "Ark Friend Certificate",
+    "pt": "Certificado de Amigo da Arca",
+    "es": "Certificado de Amigo del Arca"
+   },
+   "text": {
+    "en": "heard the story of Noah, colored every page and learned that God keeps His promises.",
+    "pt": "ouviu a história de Noé, pintou todas as páginas e aprendeu que Deus cumpre as Suas promessas.",
+    "es": "escuchó la historia de Noé, coloreó todas las páginas y aprendió que Dios cumple Sus promesas."
+   },
+   "image": "P21"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 24,
+   "text": {
+    "en": "Draw yourself with Lia!",
+    "pt": "Desenhe você com a Lia!",
+    "es": "¡Dibújate con Lía!"
+   },
+   "image": "P22"
+  },
+  {
+   "type": "text",
+   "heading": {
+    "en": "For parents and teachers",
+    "pt": "Para pais e professores",
+    "es": "Para padres y maestros"
+   },
+   "size": 15,
+   "paragraphs": [
+    {
+     "en": "This book tells Genesis 6 to 9 in simple words for children ages 6 to 8. Some details, like the dove's name, Lia, and the scenes of caring for the animals, were imagined to help children follow the story without changing its message.",
+     "pt": "Este livro conta Gênesis 6 a 9 em palavras simples para crianças de 6 a 8 anos. Alguns detalhes, como o nome da pombinha, Lia, e as cenas de cuidado com os animais, foram imaginados para ajudar as crianças a acompanhar a história sem mudar a sua mensagem.",
+     "es": "Este libro cuenta Génesis 6 a 9 con palabras sencillas para niños de 6 a 8 años. Algunos detalles, como el nombre de la palomita, Lía, y las escenas de cuidado de los animales, se imaginaron para ayudar a los niños a seguir la historia sin cambiar su mensaje."
+    },
+    {
+     "en": "Read one page at a time and use the questions on page 19 to talk together.",
+     "pt": "Leia uma página por vez e use as perguntas da página 19 para conversar juntos.",
+     "es": "Lean una página a la vez y usen las preguntas de la página 19 para conversar juntos."
+    },
+    {
+     "en": "Read it in the Bible: Genesis 6:9-22; 7:1-16; 8:1-22; 9:8-17.",
+     "pt": "Leia na Bíblia: Gênesis 6.9-22; 7.1-16; 8.1-22; 9.8-17.",
+     "es": "Léanlo en la Biblia: Génesis 6:9-22; 7:1-16; 8:1-22; 9:8-17."
+    },
+    {
+     "en": "Tip: crayons and colored pencils work best; markers may bleed through the paper.",
+     "pt": "Dica: giz de cera e lápis de cor funcionam melhor; canetinhas podem atravessar o papel.",
+     "es": "Consejo: las crayolas y los lápices de colores funcionan mejor; los marcadores pueden traspasar el papel."
+    },
+    {
+     "en": "Created with the help of AI tools.",
+     "pt": "Criado com a ajuda de ferramentas de IA.",
+     "es": "Creado con la ayuda de herramientas de IA."
+    }
+   ],
+   "image": "RAMO"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 30,
+   "text": {
+    "en": "God takes care of you too.\nThe End!",
+    "pt": "Deus cuida de você também.\nFim!",
+    "es": "Dios también cuida de ti.\n¡Fin!"
+   },
+   "image": "P24"
+  }
+ ],
+ "listing": {
+  "en": {
+   "marketplaces": [
+    "amazon.com",
+    "amazon.co.uk",
+    "amazon.ca",
+    "amazon.com.au"
+   ],
+   "categories": [
+    "Juvenile Nonfiction / Religious / Christian / Activity Books",
+    "Juvenile Nonfiction / Activity Books / Coloring"
+   ],
+   "keywords": [
+    "noah's ark coloring book",
+    "bible story coloring book for kids",
+    "christian coloring book ages 6-8",
+    "bible activity book for kids",
+    "sunday school coloring pages",
+    "noah's ark gifts for kids",
+    "faith coloring book for children"
+   ],
+   "description": "Color the story of Noah's Ark page by page with Lia, a curious little dove!\n\nThis 24-page coloring and activity book retells Genesis 6 to 9 in simple words for children ages 6 to 8. Each story page pairs a short text with a large, clear illustration to color.\n\nInside you will find:\n- 10 story scenes, from building the ark to the rainbow promise\n- Matching, tracing, sequencing and find-and-circle activities\n- Talk-together questions for families, Sunday school and homeschool\n- A rainbow of thanks and an Ark Friend certificate\n\nLia is an original guide character; the story follows the Bible's message. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
+  },
+  "pt": {
+   "marketplaces": [
+    "amazon.com (paperback em português)",
+    "amazon.es",
+    "amazon.com.br: só ebook (o paperback do KDP não é vendido lá)"
+   ],
+   "categories": [
+    "Infantojuvenil / Religião / Cristianismo / Livros de atividades",
+    "Infantojuvenil / Livros de colorir"
+   ],
+   "keywords": [
+    "livro de colorir bíblico infantil",
+    "arca de noé livro infantil",
+    "histórias bíblicas para crianças",
+    "livro de atividades cristão",
+    "escola bíblica dominical",
+    "presente cristão para crianças",
+    "colorir 6 a 8 anos"
+   ],
+   "description": "Pinte a história da Arca de Noé página por página com a Lia, uma pombinha curiosa!\n\nEste livro de colorir e atividades, com 24 páginas, reconta Gênesis 6 a 9 em palavras simples para crianças de 6 a 8 anos. Cada página da história traz um texto curto e uma ilustração grande e clara para colorir.\n\nVocê vai encontrar:\n- 10 cenas da história, da construção da arca à promessa do arco-íris\n- Atividades de ligar, cobrir o pontilhado, ordenar e encontrar\n- Perguntas para conversar em família, na escola dominical ou no ensino em casa\n- Um arco-íris de gratidão e o certificado de Amigo da Arca\n\nA Lia é uma personagem-guia original; a história segue a mensagem da Bíblia. Páginas de 21,6 x 27,9 cm. Recomendamos giz de cera e lápis de cor.",
+   "notes": "O paperback do KDP não é vendido na Amazon.com.br. No Brasil: ebook (KDP) ou impressão por outra gráfica; a Lulu e a IngramSpark vendem fora da Amazon."
+  },
+  "es": {
+   "marketplaces": [
+    "amazon.com (libros en español)",
+    "amazon.es"
+   ],
+   "categories": [
+    "Juvenil no ficción / Religión / Cristianismo / Libros de actividades",
+    "Juvenil no ficción / Libros para colorear"
+   ],
+   "keywords": [
+    "libro para colorear bíblico",
+    "arca de noé libro infantil",
+    "historias bíblicas para niños",
+    "libro de actividades cristiano",
+    "escuela dominical niños",
+    "regalo cristiano para niños",
+    "colorear 6 a 8 años"
+   ],
+   "description": "¡Colorea la historia del arca de Noé página a página con Lía, una palomita curiosa!\n\nEste libro para colorear y de actividades, de 24 páginas, vuelve a contar Génesis 6 a 9 con palabras sencillas para niños de 6 a 8 años. Cada página de la historia tiene un texto corto y una ilustración grande y clara para colorear.\n\nEncontrarás:\n- 10 escenas de la historia, desde la construcción del arca hasta la promesa del arcoíris\n- Actividades de unir, repasar, ordenar y buscar\n- Preguntas para conversar en familia, en la escuela dominical o en casa\n- Un arcoíris de gratitud y el certificado de Amigo del Arca\n\nLía es un personaje guía original; la historia sigue el mensaje de la Biblia. Páginas de 21,6 x 27,9 cm. Se recomiendan crayolas y lápices de colores."
+  }
+ }
+}
