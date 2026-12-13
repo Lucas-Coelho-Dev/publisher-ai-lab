@@ -211,6 +211,12 @@ class Book:
             if p.get("image"):
                 self.image(c, p["image"], self.w / 2 - 130, bottom, 260, min(y - 30 - bottom, 160))
 
+        elif t == "draw":
+            # Pagina livre para desenhar (usada para completar o minimo de paginas de uma plataforma).
+            y = self.text_block(c, p["heading"], top, 24, "Andika-Bold")
+            c.setLineWidth(3)
+            c.roundRect(left, bottom, inner_w, y - 20 - bottom, 24)
+
         elif t == "end":
             y = self.text_block(c, p["text"], top - 120, 32, "Andika-Bold")
             self.image(c, p["image"], self.w / 2 - 150, y - 360, 300, 320)
