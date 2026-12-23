@@ -179,7 +179,7 @@ def jobs(cfg):
         else:
             j["ref_front"] = ill.get("ref_front", True)
             phase2.append(j)
-        if ill.get("kind") == "cover":
+        if ill.get("kind") == "cover" and d.get("upscale") != "local":
             phase3.append({"id": ill["id"] + "-up", "model": d.get("upscale_model", "topaz-upscale-image"), "source": ill["id"]})
     return phase1, phase2, phase3
 
@@ -303,7 +303,10 @@ def cmd_manifest(cfg):
     m3 = {"jobs": [{"id": j["id"], "model": j["model"],
                     "imageUrls": [f"saida/{'1-capa' if j['source'] == front else '2-paginas'}/{j['source']}.png"]} for j in p3]}
     for name, m in (("manifest-1-capa.json", m1), ("manifest-2-paginas.json", m2), ("manifest-3-ampliar.json", m3)):
-        (out / name).write_text(json.dumps(m, indent=2, ensure_ascii=False), encoding="utf-8")
+        if m["jobs"]:
+            (out / name).write_text(json.dumps(m, indent=2, ensure_ascii=False), encoding="utf-8")
+        else:
+            (out / name).unlink(missing_ok=True)
     shutil.copy(TOOLS / "picsart" / "gerar.ps1", out / "gerar.ps1")
     print(f"Manifestos em {out}: {len(m1['jobs']) + len(m2['jobs'])} imagens + {len(m3['jobs'])} ampliacoes. "
           "O operador roda gerar.ps1 e devolve saida/resultados.json.")
@@ -479,7 +482,7 @@ def back_text(img, text, colors, safe_px):
     d.rounded_rectangle((safe_px, top, safe_px + box_w, top + lh * len(lines) + int(f.size * 1.2)), radius=int(f.size), fill="white")
     y = top + int(f.size * 0.6)
     for ln in lines:
-        d.text((W / 2, y), ln, font=f, fill=colors.get("title", (20, 40, 100)), anchor="ma")
+        d.text((W / 2, y), ln, font=f, fill=colors.get("back_text", colors.get("title", (20, 40, 100))), anchor="ma")
         y += lh
 
 

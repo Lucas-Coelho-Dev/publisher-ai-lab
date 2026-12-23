@@ -1,0 +1,569 @@
+{
+ "_doc": "Fonte unica do livro para tools/pipeline.py. So ingles (pedido do operador); textos em {en} para facilitar pt/es depois.",
+ "id": "B0002-primeiro-natal",
+ "languages": [
+  "en"
+ ],
+ "master_language": "en",
+ "platforms": [
+  "kdp"
+ ],
+ "age_range": "4-8",
+ "author": "",
+ "trim_in": [
+  8.5,
+  11
+ ],
+ "safety_margin_in": 0.5,
+ "min_dpi": 300,
+ "generation": {
+  "model": "gpt-image-2",
+  "aspectRatio": "3:4",
+  "upscale": "local",
+  "threshold": 170
+ },
+ "title": {
+  "en": "The First Christmas with Toby the Little Donkey"
+ },
+ "subtitle": {
+  "en": "A Nativity Coloring Book for Kids Ages 4-8"
+ },
+ "prompt_header": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.",
+ "interior_rules": "Draw ONE single full-page interior coloring illustration, portrait page. IMAGE 1 is the color cover: copy the design of every character that appears in it exactly, but as black line art. Draw ONLY the characters named in THIS PAGE, each one only once, with whole heads and bodies inside the picture and nothing cut off by the edges. Do NOT draw any words, letters, numbers or captions: the top 15% of the page must stay completely empty white because the text is added later. One page only, no frame, no page number.",
+ "cover_rules": "Full-color cover art, portrait, warm and bright, bold outlines, readable as a small thumbnail. Do NOT draw any words, letters or numbers. Keep faces and important details at least 0.6 in from the edges.",
+ "style": "ILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+ "characters": "CHARACTERS AND OBJECTS - identical every time they appear:\n- TOBY (original guide character): small young donkey, big round head, very long upright ears with a lighter inner shape, big round eyes with one highlight, light muzzle, short tuft of EXACTLY 3 locks between the ears, short mane, thin tail with a tuft, small round spot shaped like a heart on his left side, woven striped blanket on his back, 4 legs. In color: soft grey, cream muzzle, red and cream blanket. Never wears clothes, never stands on two legs.\n- MARY: young woman, olive skin, dark brown hair, long plain head veil, ankle-length dress with a simple sash, kind round face. In color: blue veil, cream dress.\n- JOSEPH: young man, olive skin, short dark brown beard, short wavy hair with a plain headband, ankle-length tunic with vertical stripes, sleeveless cloak, sandals, straight wooden staff. In color: brown and green.\n- BABY JESUS: newborn with a calm sleeping face and a little dark hair, wrapped in cloths, in a wooden manger with X-shaped legs full of hay. Simple soft light around Him, no crown.\n- GABRIEL: young angel with a friendly face, shoulder-length curly hair, two big feathered wings with wide feathers, long plain robe with a wide belt.\n- THE THREE SHEPHERDS: an old man with a long beard and a curved crook; a man with a short beard and a checked head cloth; a boy about 10 with curly hair and a small shoulder bag.\n- THE THREE WISE MEN: an old one with a long white beard and a round turban; a dark-skinned one with a short beard and a tall hat; a young one with no beard and a turban with a feather. Long robes with big simple patterns.\n- THE STAR: big star with EXACTLY 8 points, the bottom point the longest.\n- THE STABLE: simple wooden shelter with a sloped roof and two thick posts, hay on the floor.\nGod the Father is never drawn; show His presence only as wide simple light rays.",
+ "illustrations": [
+  {
+   "id": "cover-front",
+   "kind": "cover",
+   "prompt": "Front cover scene: inside a simple open wooden stable at night, baby JESUS sleeping in the hay-filled manger in the center, MARY kneeling at the left, JOSEPH standing behind at the right with his staff, TOBY the little donkey big and close in the front at the lower right looking at the viewer with a happy face, one small fluffy lamb at the lower left. Deep blue night sky above the stable with THE STAR shining. Every face and full body clearly visible. The top 32% of the picture is only plain night sky with the star small and centered just below that empty area. Warm golden light around the manger."
+  },
+  {
+   "id": "cover-back",
+   "kind": "cover",
+   "prompt": "Back cover scene in the same style: a quiet night landscape, soft rolling hills, the small town of Bethlehem with flat-roof houses far away at the left, THE STAR above it, TOBY standing on the grass at the lower left seen from the side, looking up at the star. The upper half is only plain night sky. The lower right corner is plain dark grass with nothing in it."
+  },
+  {
+   "id": "p01",
+   "prompt": "TOBY standing proudly on a grassy hill in the front, looking at the viewer, and behind him the small town of Bethlehem with flat-roof houses under THE STAR."
+  },
+  {
+   "id": "p02",
+   "prompt": "ONLY TOBY, sitting on the ground like a friendly puppy, facing the viewer, one front hoof raised to say hello. No background at all, lots of white space."
+  },
+  {
+   "id": "p03",
+   "prompt": "daytime in Nazareth: MARY carrying a clay water jar and smiling at JOSEPH, who is sanding a wooden table in front of his simple workshop; TOBY between them; two flat-roof houses behind."
+  },
+  {
+   "id": "p04",
+   "prompt": "inside a simple room, GABRIEL standing at the left with one hand raised in a gentle greeting, MARY kneeling at the right looking up with surprise and joy, one hand on her heart; TOBY peeking in through a window. Only these three characters."
+  },
+  {
+   "id": "p05",
+   "prompt": "JOSEPH asleep on a simple mat under a blanket, peaceful face; above him, inside one big soft dream cloud, GABRIEL with open arms; TOBY asleep on the floor beside the mat. Only one angel."
+  },
+  {
+   "id": "p06",
+   "prompt": "JOSEPH tying a rolled blanket and a bag onto TOBY's back in front of the house, MARY holding a small basket of bread; a road going away toward the hills."
+  },
+  {
+   "id": "p07",
+   "prompt": "side view: MARY riding on TOBY, JOSEPH walking in front holding the rope and his staff, on a winding road through big rounded hills with two palm trees and a simple sun without a face."
+  },
+  {
+   "id": "p08",
+   "prompt": "evening street of Bethlehem: JOSEPH at an open door talking with a kind innkeeper who shows empty hands; MARY standing beside TOBY, tired but calm; flat-roof houses and three simple stars."
+  },
+  {
+   "id": "p09",
+   "prompt": "inside the stable: baby JESUS in the manger in the center, MARY and JOSEPH kneeling on each side looking at Him with love, TOBY lying behind the manger, one cow resting; THE STAR seen through the opening."
+  },
+  {
+   "id": "p10",
+   "prompt": "night field: GABRIEL in the sky at the upper right with wide empty light rays; the THREE SHEPHERDS below at the left looking up amazed, one shading his eyes; four fluffy sheep."
+  },
+  {
+   "id": "p11",
+   "prompt": "a joyful group of EXACTLY 5 angels in the sky on soft clouds, all dressed like GABRIEL, singing with open mouths and raised hands, two of them with long simple trumpets; tiny hills with sheep at the bottom."
+  },
+  {
+   "id": "p12",
+   "prompt": "the THREE SHEPHERDS running happily down a hill path from left to right, the young shepherd boy in front, two sheep running along; the small town with THE STAR in the distance."
+  },
+  {
+   "id": "p13",
+   "prompt": "view into the stable from the front: baby JESUS in the manger, MARY and JOSEPH behind it, the THREE SHEPHERDS kneeling around, the boy holding a lamb, TOBY at the right side."
+  },
+  {
+   "id": "p14",
+   "prompt": "daytime street: the THREE SHEPHERDS dancing and waving, telling the news to a surprised woman with a bread basket and two smiling children; one sheep jumping."
+  },
+  {
+   "id": "p15",
+   "prompt": "desert night: the THREE WISE MEN riding three camels in a line over big smooth dunes from left to right, one pointing at THE STAR at the upper right."
+  },
+  {
+   "id": "p16",
+   "prompt": "inside a simple house (not a stable, no manger): MARY sitting with little JESUS on her lap as a small one-year-old child, the THREE WISE MEN kneeling in front offering a small chest, a round jar and a tall bottle; TOBY looking in through the door."
+  },
+  {
+   "id": "p17",
+   "prompt": "JESUS as a grown man with a kind smile, shoulder-length hair, short beard, plain long robe with a sash and sandals, sitting on a big rock under a leafy tree with four happy children around Him, one child on His knee; TOBY resting on the grass."
+  },
+  {
+   "id": "p18",
+   "prompt": "one very big THE STAR filling most of the page, with simple swirls and dots inside its points as wide shapes to color, four small stars around it, TOBY small at the bottom looking up."
+  },
+  {
+   "id": "p19",
+   "prompt": "one big thick candle with a large simple flame and wide empty light rays, standing in a simple holder with a ring of pine branches, three round berries and a bow."
+  },
+  {
+   "id": "p20",
+   "prompt": "one big wrapped gift box with a wide ribbon and a big bow, wrapping paper with large hearts and stars, two smaller gifts beside it, TOBY wearing a small bow around his neck at the side."
+  },
+  {
+   "id": "p21",
+   "prompt": "two big Christmas bells tied with a wide ribbon bow, holly leaves with round berries above, a few simple curved sound lines on each side."
+  },
+  {
+   "id": "p22",
+   "prompt": "modern living room: a mother, a father, a girl and a boy placing small nativity figures (Mary, Joseph, baby Jesus in the manger, a donkey) in a toy wooden stable on a low table; a decorated Christmas tree with big round ornaments behind."
+  },
+  {
+   "id": "p23",
+   "prompt": "EXACTLY 6 children of different backgrounds in simple choir robes standing in two rows and singing, each holding a closed songbook with a blank cover; an arched church window with big plain panes behind them."
+  },
+  {
+   "id": "p24",
+   "prompt": "modern winter day: a girl and a boy giving a basket of food and a warm blanket to a smiling grandmother at her front door, big simple snowflakes, a wreath on the door."
+  },
+  {
+   "id": "p25",
+   "prompt": "one wise man on a camel at the lower left, the small town of Bethlehem under THE STAR at the upper right, and between them one single wide dotted line that curves gently over the dunes. No maze, no other lines."
+  },
+  {
+   "id": "p26",
+   "prompt": "one very large gift box seen from the front, its front side is a completely EMPTY white rectangle that takes most of the page, a big bow on top, TOBY peeking from behind the right side."
+  },
+  {
+   "id": "p27",
+   "prompt": "the stable from the front: baby JESUS in the manger at the left with a lamb, TOBY at the right side, and a large completely EMPTY white space in the middle and front for a child to draw in."
+  },
+  {
+   "id": "spot",
+   "prompt": "ONLY one small simple empty manger with hay and THE STAR right above it, centered, no background, no characters."
+  },
+  {
+   "id": "p30",
+   "prompt": "TOBY jumping with joy in the center wearing a small wreath of leaves around his neck, THE STAR above, hills of Bethlehem behind."
+  }
+ ],
+ "images": {},
+ "cover": {
+  "front": "cover-front",
+  "back": "cover-back",
+  "title_lines": {
+   "en": "The First Christmas\nwith Toby the Little Donkey"
+  },
+  "colors": {
+   "title": [
+    255,
+    255,
+    255
+   ],
+   "title_stroke": [
+    22,
+    32,
+    84
+   ],
+   "ribbon": [
+    255,
+    212,
+    70
+   ],
+   "ribbon_text": [
+    22,
+    42,
+    100
+   ],
+   "back_text": [
+    22,
+    42,
+    100
+   ]
+  },
+  "back_text": {
+   "en": "Walk to Bethlehem with Toby, a little donkey, and color the story of the very first Christmas! 15 Bible story scenes, 7 pages about what Christmas reminds us of, simple activities and questions to talk about together. For ages 4-8."
+  }
+ },
+ "filler_page": {
+  "type": "draw",
+  "heading": {
+   "en": "Draw your own Christmas scene!"
+  }
+ },
+ "pages": [
+  {
+   "type": "title",
+   "title": {
+    "en": "The First Christmas"
+   },
+   "subtitle": {
+    "en": "with Toby the Little Donkey\nA Nativity Coloring Book"
+   },
+   "image": "P01"
+  },
+  {
+   "type": "owner",
+   "heading": {
+    "en": "This book belongs to:"
+   },
+   "intro": {
+    "en": "Hi! I'm Toby, a little donkey. The Bible does not tell about me. I am here to walk with you through a true story: the night Jesus was born!"
+   },
+   "image": "P02",
+   "credits": {
+    "en": "Text and illustrations created with the help of AI tools and reviewed by the publisher. © 2026. All rights reserved."
+   }
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Mary lived in a small town called Nazareth. She loved God. Soon she would marry Joseph, a kind carpenter."
+   },
+   "image": "P03"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "God sent the angel Gabriel with big news. Mary would have a baby boy, the Son of God. His name would be Jesus!"
+   },
+   "image": "P04"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "An angel spoke to Joseph in a dream, too. Joseph woke up and did what God asked. He took care of Mary."
+   },
+   "image": "P05"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Then the ruler ordered everyone to be counted. Joseph and Mary had to travel far, to the town of Bethlehem."
+   },
+   "image": "P06"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Up the hills and down the hills they went. Step by step, day by day."
+   },
+   "image": "P07"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Bethlehem was full of people. There was no room left for them to stay!"
+   },
+   "image": "P08"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "That night, Jesus was born! Mary wrapped Him in cloths and laid Him in a manger, a feeding box for animals."
+   },
+   "image": "P09"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "In the fields nearby, shepherds were watching their sheep. Suddenly an angel came, and God's light shone all around!"
+   },
+   "image": "P10"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "The angel said, \"Good news for everyone! Today your Savior is born.\" Then the sky was filled with angels praising God."
+   },
+   "image": "P11"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "\"Let's go and see!\" said the shepherds. They hurried to Bethlehem as fast as they could."
+   },
+   "image": "P12"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "They found baby Jesus lying in the manger, just as the angel had said."
+   },
+   "image": "P13"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "The shepherds were so happy! They told everyone about Jesus and thanked God all the way home."
+   },
+   "image": "P14"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Far away, wise men saw a special star. \"A king is born!\" they said, and they followed it."
+   },
+   "image": "P15"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "The star led them to a house. There they found Jesus with Mary. They bowed down and gave Him gold, frankincense and myrrh."
+   },
+   "image": "P16"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Jesus grew up. He welcomed children, helped people and showed everyone how much God loves us."
+   },
+   "image": "P17"
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "The Star"
+   },
+   "image": "P18",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "It led the wise men to Jesus. It reminds us that God shows us the way."
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "The Candle"
+   },
+   "image": "P19",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "It shines in the dark. Jesus is the light of the world."
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "The Gift"
+   },
+   "image": "P20",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "We give gifts because Jesus is God's greatest gift to us."
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "The Bells"
+   },
+   "image": "P21",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "Bells ring out the good news. We can share it too!"
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "The Nativity Scene"
+   },
+   "image": "P22",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "Many families set one up at home to remember the first Christmas."
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "Singing Together"
+   },
+   "image": "P23",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "All around the world, Christians sing to thank God for Jesus."
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "Sharing Love"
+   },
+   "image": "P24",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "Jesus teaches us to love others. A kind heart is a Christmas gift!"
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "Follow the star!"
+   },
+   "image": "P25",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "Trace the dotted line and take the wise men to Bethlehem."
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "My gift for Jesus"
+   },
+   "image": "P26",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "What can you give Him? A prayer, a song, a kind act? Draw it inside the box!"
+   }
+  },
+  {
+   "type": "story",
+   "size": 24,
+   "text": {
+    "en": "You are there!"
+   },
+   "image": "P27",
+   "font": "Andika-Bold",
+   "subsize": 17,
+   "subtext": {
+    "en": "Draw yourself in the stable with Toby."
+   }
+  },
+  {
+   "type": "questions",
+   "heading": {
+    "en": "Let's talk!"
+   },
+   "questions": [
+    {
+     "en": "What news did the angel give to Mary?"
+    },
+    {
+     "en": "Where did Mary lay baby Jesus?"
+    },
+    {
+     "en": "Who came first to see Jesus?"
+    },
+    {
+     "en": "What gifts did the wise men bring?"
+    },
+    {
+     "en": "Why is Jesus the greatest gift of all?"
+    },
+    {
+     "en": "How can you show love to someone this Christmas?"
+    }
+   ],
+   "image": "P02"
+  },
+  {
+   "type": "text",
+   "heading": {
+    "en": "For parents and teachers"
+   },
+   "size": 15,
+   "paragraphs": [
+    {
+     "en": "This book tells the story of the birth of Jesus in simple words for children ages 4 to 8, and then shows what some Christmas traditions can remind us of."
+    },
+    {
+     "en": "Read it in the Bible: Luke 1:26-38; Matthew 1:18-25; Luke 2:1-20; Matthew 2:1-12; Mark 10:13-16; John 3:16; John 8:12."
+    },
+    {
+     "en": "Some details come from tradition or imagination. Toby is an original character. The Bible does not mention a donkey or a stable, does not name the angel in the field or in Joseph's dream, and does not say how many shepherds or wise men there were. The wise men came some time later, to a house."
+    },
+    {
+     "en": "Tip: crayons and colored pencils work best. Markers may bleed through, so place a sheet of paper behind the page."
+    },
+    {
+     "en": "Created with the help of AI tools."
+    }
+   ],
+   "image": "SPOT"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 30,
+   "text": {
+    "en": "Merry Christmas!\nJesus loves you."
+   },
+   "image": "P30"
+  }
+ ],
+ "listing": {
+  "en": {
+   "marketplaces": [
+    "amazon.com",
+    "amazon.co.uk",
+    "amazon.ca",
+    "amazon.com.au"
+   ],
+   "categories": [
+    "Infantil / Religioes / Cristianismo (historias da Biblia ou feriados)",
+    "Infantil / Atividades, artesanato e jogos / Livros de colorir",
+    "Infantil / Feriados e celebracoes / Natal e Advento"
+   ],
+   "keywords": [
+    "christian stocking stuffers for boys and girls",
+    "sunday school advent activities",
+    "baby jesus manger shepherds wise men pictures",
+    "bible story activity pages preschool kindergarten",
+    "religious holiday gift from grandma",
+    "church christmas party favors children",
+    "christian homeschool december crafts"
+   ],
+   "description": "Color the story of the very first Christmas with Toby, a friendly little donkey!\n\nThis 30-page coloring book tells the story of the birth of Jesus in short, simple sentences for children ages 4 to 8. Every page has a large picture with bold lines and big spaces, just right for crayons.\n\nInside you will find:\n- 15 Bible story scenes, from the angel's visit to Mary to Jesus welcoming the children\n- 7 pages about what Christmas reminds us of: the star, the candle, gifts, bells, the nativity scene, singing and sharing\n- 3 simple activities to trace and draw\n- Questions to talk about at home, in Sunday school or homeschool\n- A page for parents and teachers with the Bible passages\n\nToby is an original guide character; the story follows the Gospels of Matthew and Luke. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
+  }
+ }
+}
