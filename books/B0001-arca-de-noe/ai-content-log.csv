@@ -6,3 +6,4 @@ date,stage,edition,content_type,classification,tool,model_or_feature,file,descri
 2026-12-11,P4-tool-production,en,image,gerado por IA,Picsart CLI,gpt-image-2,assets/from-tool/v1/,24 ilustracoes do interior e 2 artes de capa,ampliacao e binarizacao por script; texto aplicado por script,coordinator
 2026-12-13,P7,pt,text,gerado por IA,Claude,Claude Opus 5.5,book.json,Tradução e adaptação de todos os textos do miolo capa e cadastro para português,nenhuma ainda,thread
 2026-12-13,P7,es,text,gerado por IA,Claude,Claude Opus 5.5,book.json,Tradução e adaptação de todos os textos do miolo capa e cadastro para espanhol,nenhuma ainda,thread
+2026-12-23,P5-quality,all,image,gerado por IA,Real-ESRGAN,realesrgan-x4plus,assets/from-tool/v1/cover-*-up.png,Ampliacao das duas artes da capa para 300 DPI,conferencia visual pelo Claude,thread

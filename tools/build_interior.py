@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -77,6 +77,11 @@ class Book:
             c.drawCentredString(x + w / 2, y + h / 2 - 12, label or spec.get("note", "imagem pendente"))
             return
         img = Image.open(path)
+        if spec.get("erase"):  # retangulos (fracoes da imagem inteira) apagados antes do corte
+            img = img.convert("L")
+            d = ImageDraw.Draw(img)
+            for x0, y0, x1, y1 in spec["erase"]:
+                d.rectangle((x0 * img.width, y0 * img.height, x1 * img.width, y1 * img.height), fill=255)
         if crop:
             W, H = img.size
             img = img.crop((int(crop[0] * W), int(crop[1] * H), int(crop[2] * W), int(crop[3] * H)))
@@ -226,7 +231,7 @@ class Book:
 
     def build(self, out):
         out.parent.mkdir(parents=True, exist_ok=True)
-        c = canvas.Canvas(str(out), pagesize=(self.w, self.h))
+        c = canvas.Canvas(str(out), pagesize=(self.w, self.h), initialFontName="Andika")  # sem Helvetica: o KDP exige fontes incorporadas
         c.setTitle(self.cfg["title"])
         c.setAuthor(self.cfg.get("author", ""))
         for p in self.cfg["pages"]:

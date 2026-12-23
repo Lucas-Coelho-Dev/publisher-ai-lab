@@ -160,16 +160,22 @@
     0,
     0,
     1,
-    0.49
+    0.4925
+   ],
+   "erase": [
+    [0, 0.476, 0.29, 1]
    ]
   },
   "CAST-BOTTOM": {
    "from": "p03",
    "crop": [
     0,
-    0.505,
+    0.478,
     1,
     1
+   ],
+   "erase": [
+    [0.29, 0, 1, 0.494]
    ]
   },
   "LIA-NUVEM": {
@@ -194,6 +200,7 @@
  "cover": {
   "front": "cover-front",
   "back": "cover-back",
+  "barcode_in_art": true,
   "title_in_art": [
    "en"
   ],
@@ -642,17 +649,18 @@
     "amazon.com.au"
    ],
    "categories": [
-    "Juvenile Nonfiction / Religious / Christian / Activity Books",
-    "Juvenile Nonfiction / Activity Books / Coloring"
+    "Infantil / Religioes / Cristianismo (historias da Biblia)",
+    "Infantil / Atividades, artesanato e jogos / Livros de colorir",
+    "Infantil / Atividades, artesanato e jogos / Livros de atividades"
    ],
    "keywords": [
-    "noah's ark coloring book",
-    "bible story coloring book for kids",
-    "christian coloring book ages 6-8",
-    "bible activity book for kids",
-    "sunday school coloring pages",
-    "noah's ark gifts for kids",
-    "faith coloring book for children"
+    "christian gifts for girls and boys",
+    "sunday school resources for children",
+    "christian homeschool first grade second grade",
+    "old testament genesis flood animals rainbow",
+    "religious easter basket stuffers",
+    "vacation bible school vbs activities",
+    "simple pictures for crayons church quiet time"
    ],
    "description": "Color the story of Noah's Ark page by page with Lia, a curious little dove!\n\nThis 24-page coloring and activity book retells Genesis 6 to 9 in simple words for children ages 6 to 8. Each story page pairs a short text with a large, clear illustration to color.\n\nInside you will find:\n- 10 story scenes, from building the ark to the rainbow promise\n- Matching, tracing, sequencing and find-and-circle activities\n- Talk-together questions for families, Sunday school and homeschool\n- A rainbow of thanks and an Ark Friend certificate\n\nLia is an original guide character; the story follows the Bible's message. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
   },

@@ -359,7 +359,7 @@ def layout_for(cfg, lang, min_pages):
     for i in ill_ids:
         images[i.upper()] = {"file": str((prt / f"{i}.png").relative_to(cfg["_base"]))}
     for k, v in cfg.get("images", {}).items():
-        images[k] = {"file": str((prt / f"{v['from']}.png").relative_to(cfg["_base"])), **({"crop": v["crop"]} if "crop" in v else {})}
+        images[k] = {"file": str((prt / f"{v['from']}.png").relative_to(cfg["_base"])), **{o: v[o] for o in ("crop", "erase") if o in v}}
     return {
         "title": localize(cfg["title"], lang, langs), "author": cfg.get("author", ""),
         "trim_in": cfg.get("trim_in", [8.5, 11]), "safety_margin_in": cfg.get("safety_margin_in", 0.5),
@@ -524,7 +524,8 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
     bw, bh = spec["barcode_box_in"]
     bx1 = panel - round((0.25 + 0.125 + 0.25) * DPI)
     by1 = H - round((0.25 + 0.125 + 0.25) * DPI)
-    ImageDraw.Draw(back).rectangle((bx1 - round(bw * DPI), by1 - round(bh * DPI), bx1, by1), fill="white")
+    if not cov.get("barcode_in_art"):
+        ImageDraw.Draw(back).rectangle((bx1 - round(bw * DPI), by1 - round(bh * DPI), bx1, by1), fill="white")
     sheet = Image.new("RGB", (W, H), "white")
     sheet.paste(back, (0, 0))
     sheet.paste(front, (panel + sp, 0))
@@ -541,7 +542,7 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
     from reportlab.lib.utils import ImageReader
     from reportlab.pdfgen import canvas
     out.parent.mkdir(parents=True, exist_ok=True)
-    c = canvas.Canvas(str(out), pagesize=(W / DPI * 72, H / DPI * 72))
+    c = canvas.Canvas(str(out), pagesize=(W / DPI * 72, H / DPI * 72), initialFontName="Andika")
     c.setTitle(f"{title} - capa {plat_name}")
     buf = io.BytesIO()
     sheet.convert(mode).save(buf, "JPEG", quality=94, dpi=(DPI, DPI))
