@@ -159,7 +159,10 @@ def report_check(errors, warns, quiet):
 def job_prompt(cfg, ill):
     head = cfg.get("prompt_header", "")
     kind = ill.get("kind", "interior")
-    if kind == "interior":
+    if ill.get("refs"):  # refacao com referencias proprias: sem a lista de personagens, que faz o modelo repetir a capa
+        rules = "interior_rules_refs" if kind == "interior" else "cover_rules"
+        parts = [head, cfg.get(rules, ""), ("THIS PAGE: " if kind == "interior" else "") + ill["prompt"], cfg.get("style", "") if kind == "interior" else ""]
+    elif kind == "interior":
         parts = [head, cfg.get("interior_rules", ""), "THIS PAGE: " + ill["prompt"], cfg.get("style", ""), cfg.get("characters", "")]
     else:
         parts = [head, cfg.get("cover_rules", ""), ill["prompt"], cfg.get("characters", "")]
@@ -264,8 +267,10 @@ def cmd_generate(cfg, only=None, mock=False):
                     params = {"imageUrls": [results[j["source"]]["url"]]}
                 else:
                     params = {k: j[k] for k in ("prompt", "aspectRatio")}
-                    if j.get("ref_front"):
-                        params["imageUrls"] = [results[cfg["cover"]["front"]]["url"]]
+                    own = next(i for i in cfg["illustrations"] if i["id"] == j["id"]).get("refs")
+                    refs = own or ([cfg["cover"]["front"]] if j.get("ref_front") else [])
+                    if refs:
+                        params["imageUrls"] = [results[r]["url"] for r in refs]
                 url = api_call(key, j["model"], params)
                 download(url, raw / f"{j['id']}.png")
             results[j["id"]] = {"id": j["id"], "model": j["model"], "status": "completed", "url": url}
@@ -286,6 +291,28 @@ def cmd_generate(cfg, only=None, mock=False):
     failed = [r["id"] for r in results.values() if r["status"] != "completed"]
     print("Falharam:", failed or "nenhuma")
     return not failed
+
+
+def cmd_manifest_redo(cfg, only):
+    """manifest --only: um manifesto so com as imagens a refazer; usa como referencia as ja geradas em saida/."""
+    out = cfg["_base"] / "picsart"
+    p1, p2, _ = jobs(cfg)
+    front = cfg["cover"]["front"]
+    ills = {i["id"]: i for i in cfg["illustrations"]}
+    where = lambda r: f"saida/{'1-capa' if r == front else '2-paginas'}/{r}.png"
+    todo = []
+    for j in p1 + p2:
+        if j["id"] in only:
+            refs = ills[j["id"]].get("refs") or ([front] if j.get("ref_front") else [])
+            todo.append({**{k: j[k] for k in ("id", "model", "prompt", "aspectRatio")}, **({"imageUrls": [where(r) for r in refs]} if refs else {})})
+    unknown = set(only) - {j["id"] for j in todo}
+    if unknown:
+        print("Ilustracao desconhecida:", ", ".join(sorted(unknown)))
+        return False
+    (out / "manifest-refazer.json").write_text(json.dumps({"jobs": todo}, indent=2, ensure_ascii=False), encoding="utf-8")
+    shutil.copy(TOOLS / "picsart" / "refazer.ps1", out / "refazer.ps1")
+    print(f"{out / 'manifest-refazer.json'}: {len(todo)} imagens. O operador roda refazer.ps1.")
+    return True
 
 
 def cmd_manifest(cfg):
@@ -665,7 +692,7 @@ def main():
     elif a.cmd == "generate":
         ok = cmd_generate(cfg, split(a.only), a.mock)
     elif a.cmd == "manifest":
-        ok = cmd_manifest(cfg)
+        ok = cmd_manifest_redo(cfg, split(a.only)) if a.only else cmd_manifest(cfg)
     elif a.cmd == "import":
         ok = cmd_import(cfg, a.results)
     elif a.cmd == "build":

@@ -65,7 +65,7 @@
       "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
-      "notes": "31 ilustracoes ainda nao geradas; diagramacao testada com imagens falsas"
+      "notes": "Lote v1 recebido (31): 20 aceitas; 10 a refazer (cover-front,p12,p13,p19,p20,p21,p23,p25,p27,p30); spot descartada"
     },
     "P5-quality": {
       "status": "not_started",
@@ -98,8 +98,8 @@
       "created_at": "2026-12-23",
       "stage": "P4-tool-production",
       "tool": "Picsart CLI (gen-ai)",
-      "description": "Gerar o lote de 31 imagens (picsart/gerar.ps1) e devolver saida/resultados.json",
-      "prompt_file": "picsart/manifest-2-paginas.json",
+      "description": "Rodar picsart/refazer.ps1 (10 imagens); resultado em saida/3-refazer/results.json",
+      "prompt_file": "picsart/manifest-refazer.json",
       "expected_import": "picsart/resultados.json"
     },
     {

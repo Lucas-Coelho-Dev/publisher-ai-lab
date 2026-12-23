@@ -37,7 +37,10 @@
   {
    "id": "cover-front",
    "kind": "cover",
-   "prompt": "Front cover scene: inside a simple open wooden stable at night, baby JESUS sleeping in the hay-filled manger in the center, MARY kneeling at the left, JOSEPH standing behind at the right with his staff, TOBY the little donkey big and close in the front at the lower right looking at the viewer with a happy face, one small fluffy lamb at the lower left. Deep blue night sky above the stable with THE STAR shining. Every face and full body clearly visible. The top 32% of the picture is only plain night sky with the star small and centered just below that empty area. Warm golden light around the manger."
+   "prompt": "Edit IMAGE 1: keep exactly the same scene, characters, faces, clothes, colors and style, but zoom out so the whole stable and all characters become smaller and sit in the lower 62% of the picture, with straw floor below them and the night landscape at both sides. The top 36% of the picture is ONLY plain deep blue night sky with tiny faint stars, completely empty for a title: no big star there. The big shining star is small, just above the roof, below that empty area. No words.",
+   "refs": [
+    "cover-front"
+   ]
   },
   {
    "id": "cover-back",
@@ -90,11 +93,18 @@
   },
   {
    "id": "p12",
-   "prompt": "the THREE SHEPHERDS running happily down a hill path from left to right, the young shepherd boy in front, two sheep running along; the small town with THE STAR in the distance."
+   "prompt": "the same THREE SHEPHERDS from IMAGE 1 (old man with long beard and crook, man with short beard and checked head cloth, curly-haired boy with shoulder bag) running happily down a hill path from left to right, the boy in front, two fluffy sheep running along; the small town of Bethlehem with one big star far away. No donkey, no angel.",
+   "refs": [
+    "p10"
+   ]
   },
   {
    "id": "p13",
-   "prompt": "view into the stable from the front: baby JESUS in the manger, MARY and JOSEPH behind it, the THREE SHEPHERDS kneeling around, the boy holding a lamb, TOBY at the right side."
+   "prompt": "inside the stable of IMAGE 1: baby Jesus in the manger in the center, Mary and Joseph kneeling behind it, exactly as in IMAGE 1; in front, seen from the side, the THREE SHEPHERDS of IMAGE 2 kneeling: the old man with the crook and the man with the checked head cloth on the left, the curly-haired boy holding a small lamb on the right; the donkey of IMAGE 1 looks on from behind at the right. EXACTLY 5 people plus the baby. No angel, no kings, no wise men, no turbans.",
+   "refs": [
+    "p09",
+    "p10"
+   ]
   },
   {
    "id": "p14",
@@ -118,15 +128,24 @@
   },
   {
    "id": "p19",
-   "prompt": "one big thick candle with a large simple flame and wide empty light rays, standing in a simple holder with a ring of pine branches, three round berries and a bow."
+   "prompt": "ONE very big thick Christmas candle filling most of the page, with a large simple flame and wide empty light rays around it, standing in a round holder with a ring of pine branches, round berries and a big ribbon bow. ONLY the candle: no people, no animals, no stable.",
+   "refs": [
+    "p18"
+   ]
   },
   {
    "id": "p20",
-   "prompt": "one big wrapped gift box with a wide ribbon and a big bow, wrapping paper with large hearts and stars, two smaller gifts beside it, TOBY wearing a small bow around his neck at the side."
+   "prompt": "one very big wrapped gift box in the center with a wide ribbon and a huge bow, wrapping paper with large hearts and stars; two smaller gifts beside it; TOBY the little donkey exactly as in IMAGE 1 (big round head, long upright ears, striped blanket with fringe, small heart on his hip) sitting at the right side with a small bow around his neck. White background with a few outlined stars. No people, no stable.",
+   "refs": [
+    "p02"
+   ]
   },
   {
    "id": "p21",
-   "prompt": "two big Christmas bells tied with a wide ribbon bow, holly leaves with round berries above, a few simple curved sound lines on each side."
+   "prompt": "TWO very big Christmas bells side by side filling most of the page, tied together with a huge ribbon bow, holly leaves with round berries above them, a few simple curved sound lines on each side, simple star decorations on the bells. ONLY the bells: no people, no animals, no stable.",
+   "refs": [
+    "p18"
+   ]
   },
   {
    "id": "p22",
@@ -134,7 +153,10 @@
   },
   {
    "id": "p23",
-   "prompt": "EXACTLY 6 children of different backgrounds in simple choir robes standing in two rows and singing, each holding a closed songbook with a blank cover; an arched church window with big plain panes behind them."
+   "prompt": "EXACTLY 6 happy modern children about 6 to 9 years old, of different backgrounds and hairstyles (short curls, two braids, straight bob, afro puffs, short straight hair, long ponytail), in simple choir robes with a wide collar, standing in two rows and singing, each holding a closed songbook with a blank cover; a big arched church window with plain panes behind them. No hats, no head coverings, no beards, no adults. Same drawing style as IMAGE 1, not its people.",
+   "refs": [
+    "p22"
+   ]
   },
   {
    "id": "p24",
@@ -142,7 +164,10 @@
   },
   {
    "id": "p25",
-   "prompt": "one wise man on a camel at the lower left, the small town of Bethlehem under THE STAR at the upper right, and between them one single wide dotted line that curves gently over the dunes. No maze, no other lines."
+   "prompt": "the old wise man of IMAGE 1 riding his camel (a real camel with a camel head, small ears and one hump) at the lower left; the small town of Bethlehem under one big star at the upper right; between them ONE single wide line of big round dots that starts right in front of the camel, curves gently over the smooth empty dunes and ends at the town. Only one person and one camel. No donkey, no maze, no other lines.",
+   "refs": [
+    "p15"
+   ]
   },
   {
    "id": "p26",
@@ -150,15 +175,17 @@
   },
   {
    "id": "p27",
-   "prompt": "the stable from the front: baby JESUS in the manger at the left with a lamb, TOBY at the right side, and a large completely EMPTY white space in the middle and front for a child to draw in."
-  },
-  {
-   "id": "spot",
-   "prompt": "ONLY one small simple empty manger with hay and THE STAR right above it, centered, no background, no characters."
+   "prompt": "the stable of IMAGE 1 seen from the front with its two posts and roof: baby Jesus asleep in the manger at the far left, the donkey of IMAGE 1 lying at the far right, and between them a very large completely EMPTY white space in the middle and in front, half of the page, for a child to draw in. No other people, no other animals, plain floor without hay lines.",
+   "refs": [
+    "p09"
+   ]
   },
   {
    "id": "p30",
-   "prompt": "TOBY jumping with joy in the center wearing a small wreath of leaves around his neck, THE STAR above, hills of Bethlehem behind."
+   "prompt": "TOBY the little donkey exactly as in IMAGE 1 (big round head, long upright ears, striped blanket with fringe, small heart on his hip) jumping with joy in the center, very big, with a small wreath of leaves around his neck; one big star above him; simple round hills and three tiny flat-roof houses behind. No people, no stable, no manger.",
+   "refs": [
+    "p02"
+   ]
   }
  ],
  "images": {},
@@ -529,7 +556,7 @@
      "en": "Created with the help of AI tools."
     }
    ],
-   "image": "SPOT"
+   "image": "P21"
   },
   {
    "type": "story",
@@ -565,5 +592,6 @@
    ],
    "description": "Color the story of the very first Christmas with Toby, a friendly little donkey!\n\nThis 30-page coloring book tells the story of the birth of Jesus in short, simple sentences for children ages 4 to 8. Every page has a large picture with bold lines and big spaces, just right for crayons.\n\nInside you will find:\n- 15 Bible story scenes, from the angel's visit to Mary to Jesus welcoming the children\n- 7 pages about what Christmas reminds us of: the star, the candle, gifts, bells, the nativity scene, singing and sharing\n- 3 simple activities to trace and draw\n- Questions to talk about at home, in Sunday school or homeschool\n- A page for parents and teachers with the Bible passages\n\nToby is an original guide character; the story follows the Gospels of Matthew and Luke. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
   }
- }
+ },
+ "interior_rules_refs": "Draw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number."
 }
