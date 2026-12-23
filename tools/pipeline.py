@@ -542,12 +542,13 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
     from reportlab.lib.utils import ImageReader
     from reportlab.pdfgen import canvas
     out.parent.mkdir(parents=True, exist_ok=True)
-    c = canvas.Canvas(str(out), pagesize=(W / DPI * 72, H / DPI * 72), initialFontName="Andika")
+    pw, ph = (2 * bleed + 2 * trim_w + spine) * 72, (trim_h + 2 * bleed) * 72  # medida exata, sem arredondar para pixel
+    c = canvas.Canvas(str(out), pagesize=(pw, ph), initialFontName="Andika")
     c.setTitle(f"{title} - capa {plat_name}")
     buf = io.BytesIO()
     sheet.convert(mode).save(buf, "JPEG", quality=94, dpi=(DPI, DPI))
     buf.seek(0)
-    c.drawImage(ImageReader(buf), 0, 0, W / DPI * 72, H / DPI * 72)
+    c.drawImage(ImageReader(buf), 0, 0, pw, ph)
     c.save()
     prev = sheet.resize((W // 5, H // 5))
     pd = ImageDraw.Draw(prev)
