@@ -20,3 +20,7 @@ desktop.ini
 
 # Configuracao local do Claude Code
 .claude/settings.local.json
+
+# Python e saidas locais da Picsart
+__pycache__/
+books/*/picsart/saida/

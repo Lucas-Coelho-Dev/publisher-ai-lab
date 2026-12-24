@@ -1,0 +1,3 @@
+id,page,item,tool,file,version,review_status,issues,updated_at
+1,1-30,miolo KDP en,tools/pipeline.py,production/final/en/B0002_interior_en.pdf,v1,aguardando operador,,2026-12-24
+2,capa,capa KDP en,tools/pipeline.py,production/final/en/B0002_cover_en_kdp.pdf,v1,aguardando operador,,2026-12-24

@@ -1,0 +1,137 @@
+{
+  "schema_version": 2,
+  "type": "book",
+  "id": "B0002-primeiro-natal",
+  "working_title": "The First Christmas with Toby the Little Donkey",
+  "research_id": null,
+  "opened_by": "Lucas, 2026-12-23",
+  "format": "coloring-story",
+  "age_range": "4-8",
+  "page_count": 30,
+  "trim_size": "8.5x11in",
+  "bleed": false,
+  "interior": "black",
+  "working_language": "en",
+  "biblical": {
+    "applies": true,
+    "fidelity_level": "adapted",
+    "doctrinal_sensitivity": "ecumenical",
+    "translation_for_quotes": null
+  },
+  "tools": {
+    "book_production": [
+      "Picsart (gpt-image-2, lote)",
+      "tools/pipeline.py"
+    ],
+    "fallback": [
+      "Color Koala"
+    ]
+  },
+  "target_editions": [
+    {
+      "language": "en",
+      "variant": "en-US",
+      "marketplaces": [
+        "amazon.com"
+      ],
+      "format": "paperback",
+      "justification": "Pedido do operador",
+      "status": "in_production"
+    }
+  ],
+  "created_at": "2026-12-23",
+  "updated_at": "2026-12-24",
+  "current_stage": "P4-tool-production",
+  "stages": {
+    "P1-research": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-23",
+      "notes": "brief.md"
+    },
+    "P2-editorial": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-23",
+      "notes": "book.json"
+    },
+    "P3-tool-prompt": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-23",
+      "notes": "picsart/manifest-*.json"
+    },
+    "P4-tool-production": {
+      "status": "in_review",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "Lote v1: 20 aceitas; 10 corrigidas ou redesenhadas localmente, sem creditos; spot descartada"
+    },
+    "P5-quality": {
+      "status": "in_progress",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "30 paginas e capa conferidas visualmente pelo Claude; build sem pendencias. Falta a avaliacao do operador e a previa do KDP"
+    },
+    "P6-publication": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P7-localization": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P8-monitoring": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    }
+  },
+  "pending_operator_actions": [
+    {
+      "id": "T-00",
+      "created_at": "2026-12-23",
+      "stage": "P6-publication",
+      "tool": "Amazon (manual)",
+      "description": "Buscar titulos iguais ou muito parecidos",
+      "prompt_file": null,
+      "expected_import": null
+    },
+    {
+      "id": "T-02",
+      "created_at": "2026-12-24",
+      "stage": "P6-publication",
+      "tool": "PDF",
+      "description": "Avaliar miolo e capa",
+      "prompt_file": null,
+      "expected_import": null
+    },
+    {
+      "id": "T-03",
+      "created_at": "2026-12-24",
+      "stage": "P6-publication",
+      "tool": "KDP (manual)",
+      "description": "Definir nome do autor, preco e publicar, declarando conteudo de IA",
+      "prompt_file": null,
+      "expected_import": null
+    }
+  ],
+  "blockers": [],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "event": "Livro aberto",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Miolo e capa KDP montados e entregues para avaliacao",
+      "by": "coordinator"
+    }
+  ]
+}

@@ -20,8 +20,8 @@
   },
   "tools": {
     "book_production": [
-      "Picsart CLI gen-ai (GPT Image 2, lote)",
-      "tools/build_interior.py (texto e PDF)"
+      "tools/pipeline.py (book.json en/pt/es)",
+      "Picsart CLI gen-ai (GPT Image 2, lote v1)"
     ],
     "fallback": [
       "tools/make_activities.py",
@@ -47,12 +47,23 @@
         "amazon.es"
       ],
       "format": "paperback",
-      "justification": "Depois de validar a edicao en (P7), com novo prompt em portugues",
-      "status": "planned"
+      "justification": "Montada pelo pipeline automatico a partir da mesma arte (book.json); validar junto com a en",
+      "status": "draft_built"
+    },
+    {
+      "language": "es",
+      "variant": "es",
+      "marketplaces": [
+        "amazon.com",
+        "amazon.es"
+      ],
+      "format": "paperback",
+      "justification": "Montada pelo pipeline automatico (book.json); validar junto com a en",
+      "status": "draft_built"
     }
   ],
   "created_at": "2026-12-11",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-23",
   "current_stage": "P4-tool-production",
   "stages": {
     "P1-research": {
@@ -83,7 +94,7 @@
       "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
-      "notes": "quality/technical-review.md"
+      "notes": "Miolo e capa KDP en v2 (2026-12-23): capa a 300 DPI, p. 3 corrigida, fontes incorporadas. Aguarda avaliacao do operador"
     },
     "P6-publication": {
       "status": "not_started",
@@ -109,8 +120,8 @@
       "id": "T-01",
       "created_at": "2026-12-11",
       "stage": "P4-tool-production",
-      "tool": "Picsart CLI (gen-ai)",
-      "description": "Avaliar B0001_interior_en.pdf e B0001_cover_en.pdf; opcional: ampliar as 2 artes da capa com topaz-upscale-image",
+      "tool": "KDP",
+      "description": "Avaliar miolo e capa KDP en v2 na previa do KDP (ampliacao da capa resolvida em 2026-12-23)",
       "prompt_file": null,
       "expected_import": null
     },
@@ -160,6 +171,16 @@
       "date": "2026-12-11",
       "event": "Lote v1 do Picsart baixado (26 imagens); interior en de 24 p e capa completa montados por script",
       "by": "coordinator"
+    },
+    {
+      "date": "2026-12-13",
+      "event": "Pipeline automatico: book.json en/pt/es; miolos e capas KDP/IngramSpark/Lulu nos 3 idiomas montados (rascunho: capa sem ampliacao)",
+      "by": "thread"
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Pacote KDP en v2 entregue: capa ampliada com Real-ESRGAN, pagina 3 e fontes corrigidas; novas palavras-chave e categorias",
+      "by": "thread"
     }
   ]
 }
