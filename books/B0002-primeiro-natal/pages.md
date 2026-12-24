@@ -26,7 +26,7 @@ Resumo gerado de `book.json` (fonte unica).
 22. **story** - The Nativity Scene - Many families set one up at home to remember the first Christmas.
 23. **story** - Singing Together - All around the world, Christians sing to thank God for Jesus.
 24. **story** - Sharing Love - Jesus teaches us to love others. A kind heart is a Christmas gift!
-25. **story** - Follow the star! - Trace the dotted line and take the wise men to Bethlehem.
+25. **story** - Follow the star! - Trace the dotted line and help the wise man get to Bethlehem.
 26. **story** - My gift for Jesus - What can you give Him? A prayer, a song, a kind act? Draw it inside the box!
 27. **story** - You are there! - Draw yourself in the stable with Toby.
 28. **questions** - Let's talk!

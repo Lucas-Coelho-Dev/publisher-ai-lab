@@ -372,7 +372,7 @@ def prepare_art(cfg):
             continue
         src, dst = raw / f"{ill['id']}.png", prt / f"{ill['id']}.png"
         if src.exists() and (not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime):
-            prep(src, dst, 3, thr)
+            prep(src, dst, 3, thr, thicken=cfg.get("generation", {}).get("thicken", False))
 
 
 def layout_for(cfg, lang, min_pages):
@@ -497,7 +497,10 @@ def draw_title(img, title, subtitle, colors, top, max_h):
 
 
 def draw_title_fit(img, title, subtitle, colors, widths, top):
-    """Cada linha do titulo ocupa a fracao da largura pedida em `widths` (a ultima fracao e a do subtitulo na faixa)."""
+    """Cada linha do titulo ocupa a fracao da largura pedida em `widths` (a ultima fracao e a do subtitulo na faixa).
+
+    Devolve (texto, tamanho, x central, linha de base, cor) de cada linha, para repetir como texto real no PDF."""
+    live = []
     W, _ = img.size
     d = ImageDraw.Draw(img)
     y = top
@@ -506,13 +509,17 @@ def draw_title_fit(img, title, subtitle, colors, widths, top):
         box = d.textbbox((W / 2, 0), ln, font=f, anchor="ma")
         st = max(6, f.size // 11)
         d.text((W / 2, y - box[1] + st), ln, font=f, fill=colors.get("title", "white"), anchor="ma", stroke_width=st, stroke_fill=colors.get("title_stroke", "white"))
+        live.append((ln, f.size, W / 2, y - box[1] + st + f.getmetrics()[0], colors.get("title", (255, 255, 255))))
         y += box[3] - box[1] + 2 * st + int(W * 0.012)
     f = fit_font(d, subtitle, W * widths[-1], int(W * 0.06))
     h = int(f.size * 1.7)
     w = d.textlength(subtitle, font=f) + f.size * 1.6
     y += int(W * 0.008)
     d.rounded_rectangle(((W - w) / 2, y, (W + w) / 2, y + h), radius=h // 2, fill=colors.get("ribbon", (255, 214, 70)))
-    d.text((W / 2, y + h / 2), subtitle, font=f, fill=colors.get("ribbon_text", (20, 40, 100)), anchor="mm")
+    base = y + h / 2 + (f.getmetrics()[0] - f.getmetrics()[1]) / 2
+    d.text((W / 2, base), subtitle, font=f, fill=colors.get("ribbon_text", (20, 40, 100)), anchor="ms")
+    live.append((subtitle, f.size, W / 2, base, colors.get("ribbon_text", (20, 40, 100))))
+    return live
 
 
 def back_text(img, text, colors, safe_px, left=0):
@@ -561,6 +568,7 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
             issues.append(f"capa: arte da {name} com {eff:.0f} DPI (precisa da ampliacao Topaz, fase 3)")
     colors = {k: tuple(v) if isinstance(v, list) else v for k, v in cov.get("colors", {}).items()}
     front = fill(f_img, panel, H)
+    live = []
     title, subtitle = localize(cfg["title"], lang, langs), localize(cfg["subtitle"], lang, langs)
     cover_title = localize(cov["title_lines"], lang, langs) if cov.get("title_lines") else title
     if lang in cov.get("title_in_art", []):
@@ -568,7 +576,7 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
     elif cov.get("title_band"):
         title_panel(front, cover_title, subtitle, cov["title_band"], colors)
     elif cov.get("title_fit"):
-        draw_title_fit(front, cover_title, subtitle, colors, cov["title_fit"], top=round((bleed + 0.4) * DPI))
+        live = draw_title_fit(front, cover_title, subtitle, colors, cov["title_fit"], top=round((bleed + 0.4) * DPI))
     else:
         draw_title(front, cover_title, subtitle, colors, top=round((bleed + 0.45) * DPI), max_h=int(H * cov.get("title_max_h", 0.3)))
     back = fill(b_img, panel, H)
@@ -601,6 +609,11 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
     sheet.convert(mode).save(buf, "JPEG", quality=94, dpi=(DPI, DPI))
     buf.seek(0)
     c.drawImage(ImageReader(buf), 0, 0, pw, ph)
+    k = 72 / DPI  # titulo como texto real: nitido na impressao e legivel pela verificacao automatica do KDP
+    for text, size, x, base, color in live:
+        c.setFillColorRGB(*(v / 255 for v in color))
+        c.setFont("Andika-Bold", size * k)
+        c.drawCentredString((panel + sp + x) * k, ph - base * k, text)
     c.save()
     prev = sheet.resize((W // 5, H // 5))
     pd = ImageDraw.Draw(prev)

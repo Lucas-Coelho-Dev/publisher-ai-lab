@@ -21,6 +21,7 @@
   "tools": {
     "book_production": [
       "Picsart (gpt-image-2, lote)",
+      "tools/gerar_local.py (FLUX.2 klein 4B)",
       "tools/pipeline.py"
     ],
     "fallback": [
@@ -65,13 +66,13 @@
       "status": "in_review",
       "approved_by": null,
       "approved_at": null,
-      "notes": "Lote v1: 20 aceitas; 10 corrigidas ou redesenhadas localmente, sem creditos; spot descartada"
+      "notes": "Lote v1: 20 aceitas; p13, p23, p25 e capa corrigidas localmente; p19, p20, p21, p27 e p30 geradas com FLUX.2 klein local, sem creditos"
     },
     "P5-quality": {
       "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
-      "notes": "30 paginas e capa conferidas visualmente pelo Claude; build sem pendencias. Falta a avaliacao do operador e a previa do KDP"
+      "notes": "v2: 30 paginas e capa conferidas pelo Claude; quality/technical-review.md. Falta a avaliacao do operador e a previa do KDP"
     },
     "P6-publication": {
       "status": "not_started",
@@ -131,6 +132,11 @@
     {
       "date": "2026-12-24",
       "event": "Miolo e capa KDP montados e entregues para avaliacao",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "v2 do pacote KDP: 5 paginas novas, linhas engrossadas, capa com titulo em fonte real",
       "by": "coordinator"
     }
   ]

@@ -182,7 +182,8 @@ class Book:
             y -= 16
             for i, q in enumerate(p["questions"], 1):
                 y = self.text_block(c, f"{i}. {q}", y, 17, align="left") - 18
-            self.image(c, p["image"], self.w - self.m - 170, bottom, 170, 170)
+            # Grande de proposito: a arte muito reduzida fica com linhas abaixo de 0,75 pt.
+            self.image(c, p["image"], self.w / 2 - 180, bottom, 360, min(y - 20 - bottom, 360))
 
         elif t == "certificate":
             c.setLineWidth(5)
@@ -214,7 +215,7 @@ class Book:
             for para in p["paragraphs"]:
                 y = self.text_block(c, para, y - 14, p.get("size", 14), align="left") - 6
             if p.get("image"):
-                self.image(c, p["image"], self.w / 2 - 130, bottom, 260, min(y - 30 - bottom, 160))
+                self.image(c, p["image"], self.w / 2 - 150, bottom, 300, min(y - 30 - bottom, 260))
 
         elif t == "draw":
             # Pagina livre para desenhar (usada para completar o minimo de paginas de uma plataforma).

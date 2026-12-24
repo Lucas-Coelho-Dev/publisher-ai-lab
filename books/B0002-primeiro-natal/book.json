@@ -20,7 +20,8 @@
   "model": "gpt-image-2",
   "aspectRatio": "3:4",
   "upscale": "local",
-  "threshold": 170
+  "threshold": 170,
+  "thicken": true
  },
  "title": {
   "en": "The First Christmas with Toby the Little Donkey"
@@ -483,7 +484,7 @@
    "font": "Andika-Bold",
    "subsize": 17,
    "subtext": {
-    "en": "Trace the dotted line and take the wise men to Bethlehem."
+    "en": "Trace the dotted line and help the wise man get to Bethlehem."
    }
   },
   {
@@ -562,7 +563,7 @@
      "en": "Created with the help of AI tools."
     }
    ],
-   "image": "P21"
+   "image": "P19"
   },
   {
    "type": "story",

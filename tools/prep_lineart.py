@@ -12,11 +12,21 @@ from pathlib import Path
 from PIL import Image, ImageFilter
 
 
-def prep(src, dst, factor=3, threshold=170, pad=0.02):
+def thin_share(img, px=5):
+    """Fracao do preto que esta em tracos mais finos que `px` pixels."""
+    black = img.histogram()[0]
+    kept = img.filter(ImageFilter.MaxFilter(px)).filter(ImageFilter.MinFilter(px)).histogram()[0]
+    return 1 - kept / black if black else 0
+
+
+def prep(src, dst, factor=3, threshold=170, pad=0.02, thicken=False):
+    """thicken=True engrossa 2 px as paginas de traco fino, para respeitar o minimo de 0,75 pt do KDP."""
     img = Image.open(src).convert("L")
     img = img.resize((img.width * factor, img.height * factor), Image.LANCZOS)
     img = img.filter(ImageFilter.GaussianBlur(0.6))
     img = img.point(lambda v: 255 if v > threshold else 0)
+    if thicken and thin_share(img) > 0.1:
+        img = img.filter(ImageFilter.MinFilter(3))
     bbox = Image.eval(img, lambda v: 255 - v).getbbox()
     if bbox:
         px, py = int(img.width * pad), int(img.height * pad)

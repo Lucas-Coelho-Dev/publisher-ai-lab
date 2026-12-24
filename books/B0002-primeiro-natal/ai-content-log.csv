@@ -4,3 +4,5 @@ date,stage,edition,content_type,classification,tool,model_or_feature,file,descri
 2026-12-24,P5,en,image,gerado por IA e editado,Claude (Python/PIL),recorte e redesenho,"assets/raw/p13,p23,p25,cover-front",Correcoes locais em ilustracoes do lote v1,nenhuma,coordinator
 2026-12-24,P5,en,image,gerado por IA,Claude (SVG),desenho vetorial e recortes do lote v1,"assets/raw/p19,p20,p21,p27,p30",Paginas redesenhadas sem creditos do Picsart,nenhuma,coordinator
 2026-12-24,P5,en,image,ampliado por IA,Real-ESRGAN,realesr-animevideov3-x3,"assets/raw/cover-front-up.png,cover-back-up.png",Capa ampliada para 300 DPI,nenhuma,coordinator
+2026-12-24,P5,en,image,gerado por IA e editado,FLUX.2 klein 4B (local),tools/gerar_local.py,"assets/raw/p19,p20,p21,p27,p30",Substituem as versoes vetoriais; p27 com cidade e estrela da p25,moldura apagada na p21; horizonte da p27 redesenhado,coordinator
+2026-12-24,P5,en,image,gerado por IA e editado,Claude (Python/PIL),retoque,"assets/raw/p14,p15,p25,cover-back-up.png","Barbas pretas abertas, mancha apagada, rabo do Toby fora do corte",nenhuma,coordinator
