@@ -1,0 +1,248 @@
+[
+ {
+  "id": "cover-front",
+  "prompt": "A big festive carnival night. In the lower 60 percent of the picture, large in the foreground: the little toucan from image 1, colored: deep navy blue body and wings, sunny yellow chest and cheeks, big bright orange beak with a red tip band, red neckerchief, orange feet, playing a red and yellow drum that hangs from a strap; beside him the girl from image 2 with light brown skin and dark brown curly hair in two round puffs, dancing with open arms, wearing her sun costume in color: golden sun rays headband, long sleeve turquoise tunic with a golden sun, yellow trousers with ruffles. Behind them a turquoise bay, green hills, the smooth rounded Sugarloaf Mountain, paper streamers and confetti in pink, yellow and turquoise. The upper 40 percent of the picture is ONLY plain empty deep violet blue sky with a few confetti dots near the edges. Bright cheerful children's book cover illustration, flat vivid colors, thick dark outlines, clean cartoon style, no text, no letters, no border.",
+  "refs": [
+   "assets/refs/beto.png",
+   "assets/refs/bia-sol.png"
+  ],
+  "w": 896,
+  "h": 1168,
+  "seed": 7,
+  "color": true
+ },
+ {
+  "id": "cover-back",
+  "prompt": "Wide quiet evening view of a turquoise bay with the smooth rounded Sugarloaf Mountain and green hills, the little toucan from image 1, colored: deep navy blue body and wings, sunny yellow chest and cheeks, big bright orange beak with a red tip band, red neckerchief, orange feet, small, sitting on a green hill at the lower left, looking up. The upper half is ONLY plain empty deep violet blue evening sky with a few tiny confetti dots. The lower right corner is plain green grass with nothing on it. Bright cheerful children's book cover illustration, flat vivid colors, thick dark outlines, clean cartoon style, no text, no letters, no border.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1168,
+  "seed": 7,
+  "color": true
+ },
+ {
+  "id": "p01",
+  "prompt": "a parade scene: the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) standing on top of a big round drum in the middle of the page, one wing up, wearing a small crown with three feathers; a garland of triangle bunting flags hangs across the top, two palm trees at the sides, big confetti circles. Only one toucan. No letters. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p02",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) popping out of the top of a very large round drum decorated with big triangles, only his head and his two open wings are visible above the drum, the rest of his body is hidden inside the drum. Only one toucan, plain white background. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p03",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) sitting on a thick tree branch with very large tropical leaves and two big hibiscus flowers around him; far behind, simple rounded mountains by the sea and a small sailboat. Only one toucan. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p04",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) standing on a branch with his beak wide open, croaking loudly, eyes squeezed shut; on a second branch at the right three tiny round songbirds cover their ears with their wings. Large leaves. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p05",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) flying in the air with both wings spread wide, seen from the side, above rounded hills covered with big round treetops, two fluffy clouds, a simple sun without a face. Only one toucan. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p06",
+  "prompt": "one big round cable car cabin hanging from a thick cable, the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) looking out of its large open window and waving; behind it the tall smooth rounded Sugarloaf Mountain of Rio de Janeiro rising from the sea, simple waves and one small boat. Only one toucan. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p07",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) standing on a sandy beach under a big striped beach umbrella, drinking from a large green coconut with a straw; calm sea waves and two palm trees behind. Only one toucan. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p08",
+  "prompt": "side view of one small old-fashioned open-sided tram on rails: long rounded roof held by thin posts, no walls, no doors, rows of wooden benches, small metal train wheels; the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) sits on the front bench inside the tram. The tram rides on the top of a tall white stone bridge with big round arches. Only one toucan, no other passengers, no letters, no numbers. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p09",
+  "prompt": "the girl from image 1 (curly hair in two round puffs, star t-shirt, ruffled skirt, sneakers) playing one big round drum that stands on the floor in front of her, holding one padded drumstick, laughing. Only one girl. Simple music swirls around, no letters. No border, no frame.",
+  "refs": [
+   "assets/refs/bia.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p10",
+  "prompt": "the girl from image 2 (curly hair in two round puffs, star t-shirt, ruffled skirt) kneeling and holding out a round crown with large feathers; the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) stands in front of her looking at the crown with surprise. One girl and one toucan only. Plain background with a few stars. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png",
+   "assets/refs/bia.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p11",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) on a small step ladder, seen from behind and from the side, painting a very large plain star with a wide paintbrush, the star has only a few big dots and wide stripes; one open paint bucket on the floor. Only one toucan. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p12",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) wearing a gigantic carnival hat with a wide brim, tall feathers and a big round jewel, the hat is much too large and tips over one of his eyes; he laughs, wings up. Only one toucan, plain background with a few confetti circles. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p16",
+  "prompt": "one happy little boy about six years old with short curly hair, full body, wearing a butterfly costume: very large butterfly wings with big simple spots, a headband with two round antennae, plain long sleeve shirt and long trousers, arms open. Only one boy, big confetti circles. No border, no frame.",
+  "refs": [],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p17",
+  "prompt": "one elegant smiling Brazilian woman, full body, seen from the front, long curly hair, sparkling tiara, long sleeve ball gown with a huge round skirt down to the floor decorated with a few big stars and hearts. Her right hand is closed tightly around a tall flag pole that stands beside her on the left side of the picture, away from her face; a large waving flag flies from the top of the pole and shows only one big plain sun. Her other hand holds out her skirt. Only one woman, two arms. No border, no frame.",
+  "refs": [],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p18",
+  "prompt": "one elegant smiling Brazilian man dancing, full body, wearing a long embroidered coat with big buttons and wide cuffs, knee breeches, long stockings, buckled shoes, a curly white wig and a hat with feathers, holding an open hand fan, one leg forward in a bow. Only one man. No border, no frame.",
+  "refs": [],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p19",
+  "prompt": "one smiling Brazilian grandmother dancing, full body, wearing a head wrap turban, a wide lace blouse covering her shoulders, big round bead necklaces and an enormous round bell-shaped skirt decorated with large flowers, arms open. Only one woman. No border, no frame.",
+  "refs": [],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p20",
+  "prompt": "ONE giant carnival parade float seen from the side: a long low flat stage platform with a wide curtain skirt that hides the wheels, on top of the platform one enormous smiling fish sculpture with a few very large round scales and big fins, three giant simple flowers and two seashells beside it. Few details, big open areas. No people, no letters. No border, no frame.",
+  "refs": [],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p21",
+  "prompt": "the girl from image 1 in the same sun costume, standing on both feet, exactly two legs, both arms raised high in joy, a big garland of triangle bunting flags across the top, two tall street lamps and confetti circles. Only one girl. No border, no frame.",
+  "refs": [
+   "assets/refs/bia-sol.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p22",
+  "prompt": "the girl from image 2 in her sun costume kneeling and talking to the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) who stands in front of her and looks up at her; a round drum on the ground beside them. One girl and one toucan only, plain background. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png",
+   "assets/refs/bia-sol.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p23",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) leaning forward and tapping the tip of his huge beak on the top of a big round drum, eyes closed happily, short impact lines around the beak tip, stars and swirls flying up. Only one toucan and one drum. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p24",
+  "prompt": "the girl from image 2 in her sun costume dancing with arms up, side by side with the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) who jumps with both wings up; confetti circles and streamers. One girl and one toucan only. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png",
+   "assets/refs/bia-sol.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p25",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) sleeping peacefully with closed eyes, curled up on a big hammock tied between two palm trees; above him in the sky three very large simple flower-shaped fireworks with few wide petals and a crescent moon; the smooth rounded Sugarloaf Mountain and the sea behind. White sky. Only one toucan. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ },
+ {
+  "id": "p30",
+  "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) jumping high in the air with joy, both wings spread up, two feet with three toes each clearly visible below his body, big smile; a garland of confetti circles and curled paper streamers around him, his small round shadow on the ground below. Only one toucan, two legs, plain background. No border, no frame.",
+  "refs": [
+   "assets/refs/beto.png"
+  ],
+  "w": 896,
+  "h": 1040,
+  "seed": 7
+ }
+]
