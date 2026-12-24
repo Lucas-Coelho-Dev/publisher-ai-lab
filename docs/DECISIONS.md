@@ -51,3 +51,7 @@ Decisões globais e de cada livro, com motivo. Nunca apagar entradas; corrigir c
 | 2026-12-24 | B0002 | As 10 imagens reprovadas foram corrigidas ou redesenhadas localmente (recorte e vetor); `refazer.ps1` nao e mais necessario | Creditos do Picsart acabaram | Claude |
 | 2026-12-24 | B0002 | "KDP completo" lido como o livro de Natal; so as 5 paginas mais fracas (19, 20, 21, 27, 30) foram refeitas, com FLUX.2 klein local; as outras 25 e a capa mantidas | Nao gastar creditos nem arriscar paginas boas | Claude |
 | 2026-12-24 | Pipeline | `generation.thicken` engrossa tracos finos do miolo; capa leva titulo e subtitulo tambem como fonte real incorporada | Linha minima de 0,75 pt e aviso do KDP sobre titulo no livro do Noe | Claude |
+| 2026-12-24 | B0003 | "Rio Carnival with Beto the Little Toucan": infantil 4-8 anos, 30 paginas, so ingles e KDP, mesmo formato do B0002 | Ingles pedido pelo operador; os concorrentes vistos sobre o Carnaval do Rio sao quase todos para adultos (HIPOTESE de lacuna) | Claude |
+| 2026-12-24 | B0003 | Tucano como guia; capivara evitada (concorrente direto) e macaco evitado (associacao racial ruim num livro de cultura afro-brasileira) | Diferenciacao e respeito cultural | Claude |
+| 2026-12-24 | B0003 | Sem Cristo Redentor, arco da Sapucai, Escadaria Selaron ou escolas de samba reais | Risco de direitos de imagem e marca | Claude |
+| 2026-12-24 | Ferramentas | `tools/ampliar_capa.py`: ampliacao da capa com Real-ESRGAN versionada no repo | O passo era feito a mao nos livros anteriores | Claude |
