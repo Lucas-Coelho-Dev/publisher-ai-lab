@@ -42,7 +42,7 @@
   ],
   "created_at": "2026-12-23",
   "updated_at": "2026-12-24",
-  "current_stage": "P4-tool-production",
+  "current_stage": "P6-publication",
   "stages": {
     "P1-research": {
       "status": "approved",
@@ -75,10 +75,10 @@
       "notes": "v2: 30 paginas e capa conferidas pelo Claude; quality/technical-review.md. Falta a avaliacao do operador e a previa do KDP"
     },
     "P6-publication": {
-      "status": "not_started",
+      "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
-      "notes": ""
+      "notes": "Lucas informou em 2026-12-24 que publicou no KDP; ASIN, preco e data de ativacao ainda nao informados"
     },
     "P7-localization": {
       "status": "not_started",
@@ -102,24 +102,6 @@
       "description": "Buscar titulos iguais ou muito parecidos",
       "prompt_file": null,
       "expected_import": null
-    },
-    {
-      "id": "T-02",
-      "created_at": "2026-12-24",
-      "stage": "P6-publication",
-      "tool": "PDF",
-      "description": "Avaliar miolo e capa",
-      "prompt_file": null,
-      "expected_import": null
-    },
-    {
-      "id": "T-03",
-      "created_at": "2026-12-24",
-      "stage": "P6-publication",
-      "tool": "KDP (manual)",
-      "description": "Definir nome do autor, preco e publicar, declarando conteudo de IA",
-      "prompt_file": null,
-      "expected_import": null
     }
   ],
   "blockers": [],
@@ -138,6 +120,11 @@
       "date": "2026-12-24",
       "event": "v2 do pacote KDP: 5 paginas novas, linhas engrossadas, capa com titulo em fonte real",
       "by": "coordinator"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Operador informou a publicacao no KDP (\"Publiquei la ficou top\")",
+      "by": "Lucas"
     }
   ]
 }
