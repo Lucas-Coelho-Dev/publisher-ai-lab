@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "type": "book",
+  "id": "B0004-animal-secrets-word-search",
+  "working_title": "Wild Animal Secrets Word Search for Kids",
+  "research_id": "N0002-nicho-infantil",
+  "opened_by": "Lucas, 2026-12-24",
+  "format": "word-search",
+  "age_range": "8-12",
+  "page_count": 128,
+  "trim_size": "8.5x11in",
+  "bleed": false,
+  "interior": "black",
+  "working_language": "en",
+  "biblical": {
+    "applies": false,
+    "fidelity_level": null,
+    "doctrinal_sensitivity": null,
+    "translation_for_quotes": null
+  },
+  "tools": {
+    "book_production": [
+      "gerar_grades.py",
+      "montar.py",
+      "capa.py",
+      "tools/gerar_local.py (FLUX.2 klein 4B)"
+    ],
+    "fallback": []
+  },
+  "target_editions": [
+    {
+      "language": "en",
+      "variant": "en-US",
+      "marketplaces": [
+        "amazon.com"
+      ],
+      "format": "paperback",
+      "justification": "Pedido do operador",
+      "status": "in_production"
+    }
+  ],
+  "created_at": "2026-12-24",
+  "updated_at": "2026-12-24",
+  "current_stage": "P5-quality",
+  "stages": {
+    "P1-research": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-24",
+      "notes": "brief.md"
+    },
+    "P2-editorial": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-24",
+      "notes": "puzzles.txt"
+    },
+    "P3-tool-prompt": {
+      "status": "approved",
+      "approved_by": "auto-checklist",
+      "approved_at": "2026-12-24",
+      "notes": "jobs.json"
+    },
+    "P4-tool-production": {
+      "status": "in_review",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "12 ilustracoes e 10 icones conferidos pelo Claude"
+    },
+    "P5-quality": {
+      "status": "in_progress",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "quality/technical-review.md; falta a avaliacao do operador"
+    },
+    "P6-publication": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P7-localization": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    },
+    "P8-monitoring": {
+      "status": "not_started",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": ""
+    }
+  },
+  "pending_operator_actions": [
+    {
+      "id": "T-01",
+      "created_at": "2026-12-24",
+      "stage": "P6-publication",
+      "tool": "KDP (manual)",
+      "description": "Avaliar os PDFs, definir autor e preco, conferir a previa do KDP e publicar",
+      "prompt_file": null,
+      "expected_import": null
+    }
+  ],
+  "blockers": [],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "event": "Livro aberto a partir da ideia do operador",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Miolo e capa KDP v1 montados e entregues para avaliacao",
+      "by": "coordinator"
+    }
+  ]
+}

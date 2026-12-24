@@ -1,0 +1,5 @@
+date,stage,edition,content_type,classification,tool,model_or_feature,file,description,human_edits,logged_by
+2026-12-24,P2,en,text,gerado por IA,Claude,Claude Opus 5.6,puzzles.txt,Listas de palavras perguntas respostas e cadastro,nenhuma,coordinator
+2026-12-24,P2,en,activity,algoritmo sem IA,Python,gerar_grades.py,grids.json,100 grades geradas e resolvidas por programa,nenhuma,coordinator
+2026-12-24,P4,en,image,gerado por IA,FLUX.2 klein 4B (local),tools/gerar_local.py,assets/raw/,Capa aberturas e icones,nenhuma,coordinator
+2026-12-24,P5,en,image,ampliado por IA,Real-ESRGAN,realesr-animevideov3-x4,assets/raw/cover-*-up.png,Capa ampliada para 300 DPI,nenhuma,coordinator
