@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -77,6 +77,11 @@ class Book:
             c.drawCentredString(x + w / 2, y + h / 2 - 12, label or spec.get("note", "imagem pendente"))
             return
         img = Image.open(path)
+        if spec.get("erase"):  # retangulos (fracoes da imagem inteira) apagados antes do corte
+            img = img.convert("L")
+            d = ImageDraw.Draw(img)
+            for x0, y0, x1, y1 in spec["erase"]:
+                d.rectangle((x0 * img.width, y0 * img.height, x1 * img.width, y1 * img.height), fill=255)
         if crop:
             W, H = img.size
             img = img.crop((int(crop[0] * W), int(crop[1] * H), int(crop[2] * W), int(crop[3] * H)))
@@ -177,7 +182,8 @@ class Book:
             y -= 16
             for i, q in enumerate(p["questions"], 1):
                 y = self.text_block(c, f"{i}. {q}", y, 17, align="left") - 18
-            self.image(c, p["image"], self.w - self.m - 170, bottom, 170, 170)
+            # Grande de proposito: a arte muito reduzida fica com linhas abaixo de 0,75 pt.
+            self.image(c, p["image"], self.w / 2 - 180, bottom, 360, min(y - 20 - bottom, 360))
 
         elif t == "certificate":
             c.setLineWidth(5)
@@ -209,7 +215,13 @@ class Book:
             for para in p["paragraphs"]:
                 y = self.text_block(c, para, y - 14, p.get("size", 14), align="left") - 6
             if p.get("image"):
-                self.image(c, p["image"], self.w / 2 - 130, bottom, 260, min(y - 30 - bottom, 160))
+                self.image(c, p["image"], self.w / 2 - 150, bottom, 300, min(y - 30 - bottom, 260))
+
+        elif t == "draw":
+            # Pagina livre para desenhar (usada para completar o minimo de paginas de uma plataforma).
+            y = self.text_block(c, p["heading"], top, 24, "Andika-Bold")
+            c.setLineWidth(3)
+            c.roundRect(left, bottom, inner_w, y - 20 - bottom, 24)
 
         elif t == "end":
             y = self.text_block(c, p["text"], top - 120, 32, "Andika-Bold")
@@ -220,7 +232,7 @@ class Book:
 
     def build(self, out):
         out.parent.mkdir(parents=True, exist_ok=True)
-        c = canvas.Canvas(str(out), pagesize=(self.w, self.h))
+        c = canvas.Canvas(str(out), pagesize=(self.w, self.h), initialFontName="Andika")  # sem Helvetica: o KDP exige fontes incorporadas
         c.setTitle(self.cfg["title"])
         c.setAuthor(self.cfg.get("author", ""))
         for p in self.cfg["pages"]:

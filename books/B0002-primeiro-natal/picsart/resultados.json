@@ -1,0 +1,252 @@
+{
+  "jobs": [
+    {
+      "id": "cover-front",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/f2c6fa3c-63e3-43ae-9fd4-10ca88bb1e56.png",
+      "durationMs": 89372,
+      "localPath": "saida\\1-capa\\cover-front.png"
+    },
+    {
+      "id": "p03",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/fcee5647-30f2-4bd9-8f14-764297c5c79e.png",
+      "durationMs": 6786664,
+      "localPath": "saida\\2-paginas\\p03.png"
+    },
+    {
+      "id": "p02",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/cedc03d5-8cba-47f6-88a0-233410cbfe86.png",
+      "durationMs": 6786861,
+      "localPath": "saida\\2-paginas\\p02.png"
+    },
+    {
+      "id": "p07",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/7b658933-a7a3-418e-99e0-18467386cc48.png",
+      "durationMs": 86171,
+      "localPath": "saida\\2-paginas\\p07.png"
+    },
+    {
+      "id": "p06",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/aded2d24-b216-469a-96ec-894cb36b0548.png",
+      "durationMs": 86627,
+      "localPath": "saida\\2-paginas\\p06.png"
+    },
+    {
+      "id": "p08",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/0f40f4ac-845c-4cc6-be70-72f384d5fe9e.png",
+      "durationMs": 82636,
+      "localPath": "saida\\2-paginas\\p08.png"
+    },
+    {
+      "id": "p09",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/642a5c11-0c83-4819-b960-9e6caf8799b2.png",
+      "durationMs": 85509,
+      "localPath": "saida\\2-paginas\\p09.png"
+    },
+    {
+      "id": "p10",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/195b3e41-12e8-4472-b3e1-4c660cd2c537.png",
+      "durationMs": 87169,
+      "localPath": "saida\\2-paginas\\p10.png"
+    },
+    {
+      "id": "p11",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/83ac26e5-de95-4a17-8893-0b91c6a1ce84.png",
+      "durationMs": 93926,
+      "localPath": "saida\\2-paginas\\p11.png"
+    },
+    {
+      "id": "p12",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/7aef55ff-069b-424a-9c99-dd8c632cf040.png",
+      "durationMs": 97210,
+      "localPath": "saida\\2-paginas\\p12.png"
+    },
+    {
+      "id": "p13",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/d6265175-72d7-4eba-a41d-4dd766157c52.png",
+      "durationMs": 102213,
+      "localPath": "saida\\2-paginas\\p13.png"
+    },
+    {
+      "id": "p15",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/2182498c-eb37-4714-8e9b-282ede2da8cf.png",
+      "durationMs": 80507,
+      "localPath": "saida\\2-paginas\\p15.png"
+    },
+    {
+      "id": "p14",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/5c9b263e-c2d0-4867-bd45-7142ef138f69.png",
+      "durationMs": 88206,
+      "localPath": "saida\\2-paginas\\p14.png"
+    },
+    {
+      "id": "p16",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/4772c387-a114-4e3c-8252-91ed3de3fb42.png",
+      "durationMs": 85382,
+      "localPath": "saida\\2-paginas\\p16.png"
+    },
+    {
+      "id": "p17",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/367adff8-ed0e-417f-8ad8-36b1ae5fc7cc.png",
+      "durationMs": 85423,
+      "localPath": "saida\\2-paginas\\p17.png"
+    },
+    {
+      "id": "p18",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/63af304a-0be1-4f7f-a07c-a6073b6db0e3.png",
+      "durationMs": 68557,
+      "localPath": "saida\\2-paginas\\p18.png"
+    },
+    {
+      "id": "p19",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/7b75d6f0-049d-493f-9f2d-447e53fe9565.png",
+      "durationMs": 87546,
+      "localPath": "saida\\2-paginas\\p19.png"
+    },
+    {
+      "id": "p20",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/b78d61f3-c7d3-4794-a308-e618cdee3625.png",
+      "durationMs": 87538,
+      "localPath": "saida\\2-paginas\\p20.png"
+    },
+    {
+      "id": "p21",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/72ed921d-fe19-4b0f-b815-04255580215f.png",
+      "durationMs": 87816,
+      "localPath": "saida\\2-paginas\\p21.png"
+    },
+    {
+      "id": "p22",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/09c2635a-3641-4d2d-9300-5384517e7f5d.png",
+      "durationMs": 84513,
+      "localPath": "saida\\2-paginas\\p22.png"
+    },
+    {
+      "id": "p23",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/4c938e05-a29d-4973-9d4a-1b7e270f8858.png",
+      "durationMs": 81175,
+      "localPath": "saida\\2-paginas\\p23.png"
+    },
+    {
+      "id": "p24",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/6bfe756a-3168-4805-a815-170d8775c4cb.png",
+      "durationMs": 84443,
+      "localPath": "saida\\2-paginas\\p24.png"
+    },
+    {
+      "id": "p25",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/27fe6826-e57d-4c91-8a2d-9ca469f772a4.png",
+      "durationMs": 78175,
+      "localPath": "saida\\2-paginas\\p25.png"
+    },
+    {
+      "id": "p26",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/08dc8f05-4d3c-4c5d-babe-d4c525b3ff49.png",
+      "durationMs": 71929,
+      "localPath": "saida\\2-paginas\\p26.png"
+    },
+    {
+      "id": "p27",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/e2e8b80e-fc15-4c36-b812-7d882c7cfe2f.png",
+      "durationMs": 87557,
+      "localPath": "saida\\2-paginas\\p27.png"
+    },
+    {
+      "id": "spot",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/04dc4dbb-c8da-4c05-8248-dc9e720d5ede.png",
+      "durationMs": 87438,
+      "localPath": "saida\\2-paginas\\spot.png"
+    },
+    {
+      "id": "p30",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/5ddddcca-8630-4918-a7f9-93af58234f23.png",
+      "durationMs": 87456,
+      "localPath": "saida\\2-paginas\\p30.png"
+    },
+    {
+      "id": "p04",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/fb51eb18-bec1-454d-8553-703f6691b7ec.png",
+      "durationMs": 78502,
+      "localPath": "saida\\2-paginas\\p04.png"
+    },
+    {
+      "id": "cover-back",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/c02dc028-9272-40d1-8208-e049eba2124a.png",
+      "durationMs": 81653,
+      "localPath": "saida\\2-paginas\\cover-back.png"
+    },
+    {
+      "id": "p05",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/6627d597-86fb-4a55-98a3-6dfc6ff7d8ac.png",
+      "durationMs": 84485,
+      "localPath": "saida\\2-paginas\\p05.png"
+    },
+    {
+      "id": "p01",
+      "model": "gpt-image-2",
+      "status": "completed",
+      "url": "https://gcdn.picsart.com/pipeline-output/0773ccd2-aacf-4efe-a10d-cc3bfa2a373a.png",
+      "durationMs": 87628,
+      "localPath": "saida\\2-paginas\\p01.png"
+    }
+  ]
+}

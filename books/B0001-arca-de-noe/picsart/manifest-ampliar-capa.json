@@ -1,0 +1,6 @@
+{
+  "jobs": [
+    {"id": "cover-front-up", "model": "topaz-upscale-image", "imageUrls": ["https://gcdn.picsart.com/pipeline-output/2bde79a2-f57a-4e16-91ef-95d9dd38a0b2.png"]},
+    {"id": "cover-back-up", "model": "topaz-upscale-image", "imageUrls": ["https://gcdn.picsart.com/pipeline-output/1176b660-f558-49fb-969b-4c7cc40eaaa9.png"]}
+  ]
+}
