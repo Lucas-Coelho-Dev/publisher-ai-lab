@@ -1,0 +1,3 @@
+id,page,item,tool,file,version,review_status,issues,updated_at
+1,1-128,miolo KDP en,montar.py,production/final/B0004_interior_en.pdf,v1,aguardando operador,,2026-12-24
+2,capa,capa KDP en,capa.py,production/final/B0004_cover_en_kdp.pdf,v1,aguardando operador,,2026-12-24

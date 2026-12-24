@@ -1,0 +1,158 @@
+[
+ {
+  "id": "cover-front",
+  "color": true,
+  "w": 896,
+  "h": 1168,
+  "seed": 5,
+  "prompt": "Friendly jungle animals gathered in the lower 40 percent of the picture and looking at the viewer: a big orange tiger in the center, a grey elephant on the left, a red fox on the right, a green frog in front. A colorful toucan sits on a leafy branch in the upper left corner. Large green tropical leaves frame the left and right edges. The whole middle and top of the picture is ONLY plain empty bright turquoise blue sky. Bright cheerful children's book cover illustration, flat vivid colors, thick dark outlines, clean cartoon style, no text, no letters, no border."
+ },
+ {
+  "id": "cover-back",
+  "color": true,
+  "w": 896,
+  "h": 1168,
+  "seed": 5,
+  "prompt": "Large green tropical leaves frame the edges and the bottom, one small red fox sitting in the grass at the lower left corner. The whole middle and top of the picture is ONLY plain empty bright turquoise blue sky. The lower right corner is plain green grass. Bright cheerful children's book cover illustration, flat vivid colors, thick dark outlines, clean cartoon style, no text, no letters, no border."
+ },
+ {
+  "id": "c01",
+  "prompt": "a cheerful garden scene: one big robin bird perched on a watering can, one snail on the ground, large simple flowers, one butterfly in the air, a wooden fence behind. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c02",
+  "prompt": "a farm scene: one friendly cow standing beside a wooden fence, one hen on the ground, a simple barn and a hill behind. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c03",
+  "prompt": "a forest scene: one fox sitting under a big oak tree, one owl perched on a branch above, mushrooms and ferns on the ground. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c04",
+  "prompt": "an African savanna scene: one big friendly elephant standing in tall grass, a flat topped acacia tree behind, a round sun. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c05",
+  "prompt": "an underwater ocean scene: one large sea turtle swimming, three small fish, simple corals and seaweed at the bottom, bubbles. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c06",
+  "prompt": "a rainforest scene: one sloth hanging from a thick branch, one toucan perched on the same branch, very large tropical leaves. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c07",
+  "prompt": "a desert scene: one camel standing on a sand dune, two tall cactus plants, a small lizard on a rock, a round sun. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c08",
+  "prompt": "a snowy scene: one big polar bear sitting on the ice, one small polar bear cub beside it, icebergs and snowflakes behind. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c09",
+  "prompt": "a river scene: one friendly crocodile resting on the bank with mouth closed, one heron standing in the water, reeds and lily pads. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "c10",
+  "prompt": "an action scene: one cheetah running very fast across the grass, side view, four legs, speed lines behind, clouds and hills. No border, no frame.",
+  "w": 896,
+  "h": 1040,
+  "seed": 4
+ },
+ {
+  "id": "i01",
+  "prompt": "one single cute robin bird, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i02",
+  "prompt": "one single cute hen, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i03",
+  "prompt": "one single cute fox sitting, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i04",
+  "prompt": "one single cute elephant, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i05",
+  "prompt": "one single cute octopus with eight arms, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i06",
+  "prompt": "one single cute sloth hanging from a branch, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i07",
+  "prompt": "one single cute camel, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i08",
+  "prompt": "one single cute penguin, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i09",
+  "prompt": "one single cute frog sitting on a lily pad, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ },
+ {
+  "id": "i10",
+  "prompt": "one single cute owl with open wings, full body, alone, isolated on plain white background, nothing else. No border.",
+  "w": 640,
+  "h": 640,
+  "seed": 4
+ }
+]

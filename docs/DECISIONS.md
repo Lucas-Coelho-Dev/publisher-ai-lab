@@ -56,3 +56,4 @@ Decisões globais e de cada livro, com motivo. Nunca apagar entradas; corrigir c
 | 2026-12-24 | B0003 | Tucano como guia; capivara evitada (concorrente direto) e macaco evitado (associacao racial ruim num livro de cultura afro-brasileira) | Diferenciacao e respeito cultural | Claude |
 | 2026-12-24 | B0003 | Sem Cristo Redentor, arco da Sapucai, Escadaria Selaron ou escolas de samba reais | Risco de direitos de imagem e marca | Claude |
 | 2026-12-24 | Ferramentas | `tools/ampliar_capa.py`: ampliacao da capa com Real-ESRGAN versionada no repo | O passo era feito a mao nos livros anteriores | Claude |
+| 2026-12-24 | B0004 | "Wild Animal Secrets Word Search for Kids": 8-12 anos, 100 jogos, 128 paginas, so ingles e KDP; script proprio em vez do pipeline; letras que sobram respondem a pergunta da pagina | Metricas dos lideres (N0002) e reclamacao de "facil demais" num concorrente | Claude |

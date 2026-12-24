@@ -1,0 +1,14144 @@
+[
+ {
+  "name": "Backyard and Garden",
+  "puzzles": [
+   {
+    "title": "Garden Birds",
+    "question": "What sweet liquid does a hummingbird drink from flowers?",
+    "answer": "NECTAR",
+    "fact": "Hummingbirds sip nectar with a long, quick tongue. They also eat tiny insects.",
+    "words": [
+     "ROBIN",
+     "SPARROW",
+     "BLUE JAY",
+     "CARDINAL",
+     "FINCH",
+     "WREN",
+     "STARLING",
+     "PIGEON",
+     "CHICKADEE",
+     "DOVE"
+    ],
+    "n": 1,
+    "grid": [
+     "NECHICKADEEP",
+     "SCTSTARLINGI",
+     "PAWRENDRFGPG",
+     "ACFOEZOSFYNE",
+     "RAIYGEVRSCIO",
+     "RRNMOBEIOIUN",
+     "ODCONXTEHFBD",
+     "WIHHSBLUEJAY",
+     "WNSLEREOETIE",
+     "UAYIYTRHEGWS",
+     "CLFLSKLLWUTO",
+     "FAFBFQCROBIN"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "pos": {
+     "ROBIN": [
+      11,
+      7,
+      0,
+      1
+     ],
+     "SPARROW": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "BLUE JAY": [
+      7,
+      5,
+      0,
+      1
+     ],
+     "CARDINAL": [
+      3,
+      1,
+      1,
+      0
+     ],
+     "FINCH": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "WREN": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "STARLING": [
+      1,
+      3,
+      0,
+      1
+     ],
+     "PIGEON": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "CHICKADEE": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "DOVE": [
+      2,
+      6,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Busy Bees",
+    "question": "What shape are the cells in a honeycomb?",
+    "answer": "HEXAGON",
+    "fact": "A hexagon has six sides. Hexagons fit together with no gaps, so bees need less wax.",
+    "words": [
+     "HIVE",
+     "HONEY",
+     "QUEEN",
+     "WORKER",
+     "DRONE",
+     "POLLEN",
+     "STING",
+     "BUZZ",
+     "SWARM",
+     "FLOWER"
+    ],
+    "n": 2,
+    "grid": [
+     "HEWORKERXSPH",
+     "DBASTINGGWOO",
+     "RUONEHIVEALN",
+     "OZNNNRPVNRLE",
+     "NZFGZXPGRMEY",
+     "EAVSEPENGLNE",
+     "HDIHMVQUEENL",
+     "BZTKXZXPRTCB",
+     "LSFLOWEREIAG",
+     "YLDPMRCRCYDZ",
+     "LJLFGSKTENAO",
+     "YMWGNRUUWXEC"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "pos": {
+     "HIVE": [
+      2,
+      5,
+      0,
+      1
+     ],
+     "HONEY": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "QUEEN": [
+      6,
+      6,
+      0,
+      1
+     ],
+     "WORKER": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "DRONE": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "POLLEN": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "STING": [
+      1,
+      3,
+      0,
+      1
+     ],
+     "BUZZ": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "SWARM": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "FLOWER": [
+      8,
+      2,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Butterfly Life",
+    "question": "Which body part does a butterfly use to taste a leaf?",
+    "answer": "FEET",
+    "fact": "Butterflies have taste sensors on their feet, so they can taste a plant by standing on it.",
+    "words": [
+     "EGG",
+     "CATERPILLAR",
+     "CHRYSALIS",
+     "WINGS",
+     "MONARCH",
+     "ANTENNAE",
+     "LEAF",
+     "SCALES",
+     "MIGRATE",
+     "PUPA"
+    ],
+    "n": 3,
+    "grid": [
+     "CFANTENNAEEE",
+     "HTATWINGSTMT",
+     "RESPPUPAWTOB",
+     "YZCSZGGBSRND",
+     "SCATERPILLAR",
+     "AOLFFBIOUERO",
+     "LLEDEOVFWACH",
+     "ILSFGOEZOFHL",
+     "SBTPGRALMBRE",
+     "ILLANGPHTPLO",
+     "TMQGOOILACDY",
+     "QMIGRATETJYR"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "pos": {
+     "EGG": [
+      6,
+      4,
+      1,
+      0
+     ],
+     "CATERPILLAR": [
+      4,
+      1,
+      0,
+      1
+     ],
+     "CHRYSALIS": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "WINGS": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "MONARCH": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "ANTENNAE": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "LEAF": [
+      4,
+      9,
+      1,
+      0
+     ],
+     "SCALES": [
+      2,
+      2,
+      1,
+      0
+     ],
+     "MIGRATE": [
+      11,
+      1,
+      0,
+      1
+     ],
+     "PUPA": [
+      2,
+      4,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Ant City",
+    "question": "Ants breathe through tiny holes in their sides. What do they not have?",
+    "answer": "LUNGS",
+    "fact": "Air goes in through little holes called spiracles and travels along tubes inside the body.",
+    "words": [
+     "COLONY",
+     "TUNNEL",
+     "QUEEN",
+     "NEST",
+     "LARVA",
+     "SOLDIER",
+     "CRUMB",
+     "TRAIL",
+     "CHAMBER",
+     "ANTHILL"
+    ],
+    "n": 4,
+    "grid": [
+     "COLONYLLSTUN",
+     "GCRUMBASORTQ",
+     "CHAMBERMLAUO",
+     "DNHPDWVDDIND",
+     "WJRRBEAAILNR",
+     "XLIKLECKEAES",
+     "BRWDTIRRRNLW",
+     "FLANNESTETOM",
+     "IQUEENSACHNA",
+     "CAGGYGCNKIGL",
+     "FEIFWEACSLOD",
+     "OVEAMLUOELPN"
+    ],
+    "secret": [
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pos": {
+     "COLONY": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "TUNNEL": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "QUEEN": [
+      8,
+      1,
+      0,
+      1
+     ],
+     "NEST": [
+      7,
+      4,
+      0,
+      1
+     ],
+     "LARVA": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "SOLDIER": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "CRUMB": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "TRAIL": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "CHAMBER": [
+      2,
+      0,
+      0,
+      1
+     ],
+     "ANTHILL": [
+      5,
+      9,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Spider Webs",
+    "question": "How many legs does a spider have?",
+    "answer": "EIGHT",
+    "fact": "Spiders have eight legs and insects have six. That is one way to tell them apart.",
+    "words": [
+     "SILK",
+     "FANGS",
+     "SPINNERET",
+     "TARANTULA",
+     "WEAVER",
+     "TRAP",
+     "PREY",
+     "THREAD",
+     "WOLF SPIDER",
+     "STICKY"
+    ],
+    "n": 5,
+    "grid": [
+     "EITARANTULAG",
+     "HSWTCHOASTEL",
+     "PTEWTRAPIIES",
+     "RIACCBSNLUNP",
+     "ECVFGIIFKOTI",
+     "YKEESDBTSRKN",
+     "JYREENXKUUTN",
+     "EFANGSOFLPHE",
+     "SYIRTHREADRR",
+     "SWOLFSPIDERE",
+     "OYNNNLSYTOST",
+     "RPQDMYTSEYGH"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "pos": {
+     "SILK": [
+      1,
+      8,
+      1,
+      0
+     ],
+     "FANGS": [
+      7,
+      1,
+      0,
+      1
+     ],
+     "SPINNERET": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "TARANTULA": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "WEAVER": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "TRAP": [
+      2,
+      4,
+      0,
+      1
+     ],
+     "PREY": [
+      2,
+      0,
+      1,
+      0
+     ],
+     "THREAD": [
+      8,
+      4,
+      0,
+      1
+     ],
+     "WOLF SPIDER": [
+      9,
+      1,
+      0,
+      1
+     ],
+     "STICKY": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Squirrel Snacks",
+    "question": "A squirrel forgets where it buried an acorn. What may grow there?",
+    "answer": "OAK TREE",
+    "fact": "Squirrels do not find every nut they bury, and some of those nuts sprout.",
+    "words": [
+     "WALNUT",
+     "PECAN",
+     "SEEDS",
+     "BERRIES",
+     "HAZELNUT",
+     "PINECONE",
+     "BARK",
+     "MUSHROOM",
+     "CORN",
+     "ALMOND"
+    ],
+    "n": 6,
+    "grid": [
+     "OPINECONEAWK",
+     "TRALMONDEHAE",
+     "SONMLVSJTALB",
+     "EEYUETODSZNP",
+     "AEBSBHEIBEUR",
+     "PPSHANTWHLTE",
+     "AEPRRLPFSNWI",
+     "BCSOKEGBNUXU",
+     "DAIOICGNTTSW",
+     "LNVMTASEEDSH",
+     "MBERRIESCORN",
+     "JODLUCOHRYNB"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    "pos": {
+     "WALNUT": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "PECAN": [
+      5,
+      1,
+      1,
+      0
+     ],
+     "SEEDS": [
+      9,
+      6,
+      0,
+      1
+     ],
+     "BERRIES": [
+      10,
+      1,
+      0,
+      1
+     ],
+     "HAZELNUT": [
+      1,
+      9,
+      1,
+      0
+     ],
+     "PINECONE": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "BARK": [
+      4,
+      4,
+      1,
+      0
+     ],
+     "MUSHROOM": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "CORN": [
+      10,
+      8,
+      0,
+      1
+     ],
+     "ALMOND": [
+      1,
+      2,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Under a Rock",
+    "question": "What is a snail's ribbon of tiny teeth called?",
+    "answer": "RADULA",
+    "fact": "A snail scrapes its food with the radula, which can hold thousands of tiny teeth.",
+    "words": [
+     "WORM",
+     "BEETLE",
+     "SNAIL",
+     "SLUG",
+     "CENTIPEDE",
+     "MILLIPEDE",
+     "EARWIG",
+     "CRICKET",
+     "WOODLOUSE",
+     "TERMITE"
+    ],
+    "n": 7,
+    "grid": [
+     "RACENTIPEDED",
+     "MULWOODLOUSE",
+     "ITERMITESALC",
+     "LBEARWIGNSLR",
+     "LELLZAEPALLC",
+     "IENOEOVTIURR",
+     "PTEKSHRMLGYI",
+     "ELOWMRRAVITC",
+     "DEEHNAGUILLK",
+     "EIPAGNSTILIE",
+     "NWWRNICXRSMT",
+     "WORMXWTYOZTW"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "pos": {
+     "WORM": [
+      11,
+      0,
+      0,
+      1
+     ],
+     "BEETLE": [
+      3,
+      1,
+      1,
+      0
+     ],
+     "SNAIL": [
+      2,
+      8,
+      1,
+      0
+     ],
+     "SLUG": [
+      3,
+      9,
+      1,
+      0
+     ],
+     "CENTIPEDE": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "MILLIPEDE": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "EARWIG": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "CRICKET": [
+      4,
+      11,
+      1,
+      0
+     ],
+     "WOODLOUSE": [
+      1,
+      3,
+      0,
+      1
+     ],
+     "TERMITE": [
+      2,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Ladybug Luck",
+    "question": "Which tiny garden pests do ladybugs love to eat?",
+    "answer": "APHIDS",
+    "fact": "Aphids suck the juice out of plants, so gardeners are happy to see ladybugs.",
+    "words": [
+     "SPOTS",
+     "BRIGHT",
+     "SHELL",
+     "ANTENNA",
+     "INSECT",
+     "GARDEN",
+     "PREDATOR",
+     "WINGS",
+     "STEM",
+     "ROSE"
+    ],
+    "n": 8,
+    "grid": [
+     "SGAPANTENNAH",
+     "HAIPSPOTSDSI",
+     "ERRRTINSECTE",
+     "LDBEEYIFGHZB",
+     "LERDMDROSEGA",
+     "VNIAIGMWFFEV",
+     "CJGTPOKXVMAB",
+     "PLHOPWINGSRS",
+     "FDTRGWWMYMQQ",
+     "QYYPRERYLDOL",
+     "GZCCTSROCYTB",
+     "HBHZQMEILIGA"
+    ],
+    "secret": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    "pos": {
+     "SPOTS": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "BRIGHT": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "SHELL": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "ANTENNA": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "INSECT": [
+      2,
+      5,
+      0,
+      1
+     ],
+     "GARDEN": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "PREDATOR": [
+      1,
+      3,
+      1,
+      0
+     ],
+     "WINGS": [
+      7,
+      5,
+      0,
+      1
+     ],
+     "STEM": [
+      1,
+      4,
+      1,
+      0
+     ],
+     "ROSE": [
+      4,
+      6,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Frogs and Toads",
+    "question": "Which body parts help a frog push food down its throat?",
+    "answer": "EYES",
+    "fact": "When a frog swallows, its eyes sink down into its head and help push the food along.",
+    "words": [
+     "TADPOLE",
+     "POND",
+     "CROAK",
+     "JUMP",
+     "WARTS",
+     "LILY PAD",
+     "TONGUE",
+     "BULLFROG",
+     "AMPHIBIAN",
+     "SLIMY"
+    ],
+    "n": 9,
+    "grid": [
+     "EYTWTAPESOCG",
+     "LLOAAMOCROAK",
+     "NRNRDPNZISWX",
+     "JUGTPHDPCUDG",
+     "QOUSOIQSYIMC",
+     "RGEDLBLKFNBL",
+     "LIONEIIQDCHC",
+     "VERFNASLIMYP",
+     "QETAENREGAKA",
+     "CLBULLFROGPL",
+     "EGLILYPADOUH",
+     "TZJUMPGYYEYO"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ]
+    ],
+    "pos": {
+     "TADPOLE": [
+      0,
+      4,
+      1,
+      0
+     ],
+     "POND": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "CROAK": [
+      1,
+      7,
+      0,
+      1
+     ],
+     "JUMP": [
+      11,
+      2,
+      0,
+      1
+     ],
+     "WARTS": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "LILY PAD": [
+      10,
+      2,
+      0,
+      1
+     ],
+     "TONGUE": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "BULLFROG": [
+      9,
+      2,
+      0,
+      1
+     ],
+     "AMPHIBIAN": [
+      0,
+      5,
+      1,
+      0
+     ],
+     "SLIMY": [
+      7,
+      6,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Hello, Hedgehog!",
+    "question": "A frightened hedgehog rolls up into a prickly... what?",
+    "answer": "BALL",
+    "fact": "A strong muscle pulls the prickly skin around its body like a drawstring bag.",
+    "words": [
+     "SPINES",
+     "SNOUT",
+     "NIGHT",
+     "HEDGE",
+     "BURROW",
+     "INSECTS",
+     "PAWS",
+     "CURL",
+     "HIBERNATE",
+     "QUILLS"
+    ],
+    "n": 10,
+    "grid": [
+     "BAPHLNQLSPLU",
+     "INAIAIUVPXGP",
+     "NUWBTGIWIOBW",
+     "HWSEGHLLNZYE",
+     "EAERBTLJETJC",
+     "IACNIPSDSNAK",
+     "LVCAYKSNOUTZ",
+     "RCSTQOCURLCU",
+     "EMGEJGSMIPOD",
+     "SUIBURROWMDR",
+     "AEHOJAHEDGES",
+     "OIWINSECTSQE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      7
+     ]
+    ],
+    "pos": {
+     "SPINES": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "SNOUT": [
+      6,
+      6,
+      0,
+      1
+     ],
+     "NIGHT": [
+      0,
+      5,
+      1,
+      0
+     ],
+     "HEDGE": [
+      10,
+      6,
+      0,
+      1
+     ],
+     "BURROW": [
+      9,
+      3,
+      0,
+      1
+     ],
+     "INSECTS": [
+      11,
+      3,
+      0,
+      1
+     ],
+     "PAWS": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "CURL": [
+      7,
+      6,
+      0,
+      1
+     ],
+     "HIBERNATE": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "QUILLS": [
+      0,
+      6,
+      1,
+      0
+     ]
+    }
+   }
+  ],
+  "level": "easy"
+ },
+ {
+  "name": "Farm and Pets",
+  "puzzles": [
+   {
+    "title": "On the Farm",
+    "question": "How many parts does a cow's stomach have?",
+    "answer": "FOUR",
+    "fact": "The four parts help a cow digest tough grass. A cow also brings food back up to chew it again.",
+    "words": [
+     "BARN",
+     "TRACTOR",
+     "FARMER",
+     "SILO",
+     "FENCE",
+     "PASTURE",
+     "HAY",
+     "MILK",
+     "STABLE",
+     "CHICKEN"
+    ],
+    "n": 11,
+    "grid": [
+     "FARMERFOTUMR",
+     "HAYFITCSRBIF",
+     "EFENCEUTAALC",
+     "PASTUREACRKH",
+     "CIREOWOBTNYI",
+     "OYCMFPSLOTQC",
+     "UTULAKZERGEK",
+     "PJVVDTCDTAFE",
+     "YOSALHYNIAQN",
+     "NJTPPCNUORAA",
+     "ETLGPERUOSQL",
+     "GAOQSILOPLNO"
+    ],
+    "secret": [
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ]
+    ],
+    "pos": {
+     "BARN": [
+      1,
+      9,
+      1,
+      0
+     ],
+     "TRACTOR": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "FARMER": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "SILO": [
+      11,
+      4,
+      0,
+      1
+     ],
+     "FENCE": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "PASTURE": [
+      3,
+      0,
+      0,
+      1
+     ],
+     "HAY": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "MILK": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "STABLE": [
+      1,
+      7,
+      1,
+      0
+     ],
+     "CHICKEN": [
+      2,
+      11,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Dog Breeds",
+    "question": "What is different on every dog, like your fingerprint?",
+    "answer": "NOSE PRINT",
+    "fact": "The pattern of lines and bumps on a dog's nose is its own.",
+    "words": [
+     "POODLE",
+     "BEAGLE",
+     "BULLDOG",
+     "COLLIE",
+     "HUSKY",
+     "BOXER",
+     "DALMATIAN",
+     "CORGI",
+     "TERRIER",
+     "GREYHOUND"
+    ],
+    "n": 12,
+    "grid": [
+     "CBNDTERRIERO",
+     "OOSAEHUSKYPR",
+     "LXILBNTAAPSE",
+     "LEPMUHESSODF",
+     "IRMALADQNOEA",
+     "ERPTLIUPODFE",
+     "NPWIDRYPDLGY",
+     "NELAOYGLLEVG",
+     "OAHNGCORGIEL",
+     "GREYHOUNDOPG",
+     "OTUMFGTEPINR",
+     "OCNBEAGLEAAT"
+    ],
+    "secret": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      6
+     ]
+    ],
+    "pos": {
+     "POODLE": [
+      2,
+      9,
+      1,
+      0
+     ],
+     "BEAGLE": [
+      11,
+      3,
+      0,
+      1
+     ],
+     "BULLDOG": [
+      2,
+      4,
+      1,
+      0
+     ],
+     "COLLIE": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "HUSKY": [
+      1,
+      5,
+      0,
+      1
+     ],
+     "BOXER": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "DALMATIAN": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "CORGI": [
+      8,
+      5,
+      0,
+      1
+     ],
+     "TERRIER": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "GREYHOUND": [
+      9,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Clever Cats",
+    "question": "Which kind of taste can cats not notice?",
+    "answer": "SWEET",
+    "fact": "Cats are missing a working sweet taste sensor, so sugar does not taste sweet to them.",
+    "words": [
+     "SIAMESE",
+     "PERSIAN",
+     "KITTEN",
+     "WHISKERS",
+     "PURR",
+     "CLAWS",
+     "TABBY",
+     "MEOW",
+     "CATNIP",
+     "SPHYNX"
+    ],
+    "n": 13,
+    "grid": [
+     "CCWSKITTENWE",
+     "ALHETYMEOWLU",
+     "TAIEPXDSWJYL",
+     "NWSEEXBSOXBI",
+     "ISKLRFVHVYNS",
+     "PPEZSWCINTFR",
+     "PERAIAEGTLLN",
+     "UWSEAAHTWILY",
+     "RWCJNTPNACEF",
+     "RGPITSIAMESE",
+     "AEMTABBYAIIC",
+     "LWSPHYNXKKXB"
+    ],
+    "secret": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "pos": {
+     "SIAMESE": [
+      9,
+      5,
+      0,
+      1
+     ],
+     "PERSIAN": [
+      2,
+      4,
+      1,
+      0
+     ],
+     "KITTEN": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "WHISKERS": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "PURR": [
+      6,
+      0,
+      1,
+      0
+     ],
+     "CLAWS": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "TABBY": [
+      10,
+      3,
+      0,
+      1
+     ],
+     "MEOW": [
+      1,
+      6,
+      0,
+      1
+     ],
+     "CATNIP": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "SPHYNX": [
+      11,
+      2,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Happy Horses",
+    "question": "How can a horse doze without falling over?",
+    "answer": "STANDING UP",
+    "fact": "Horses can lock their legs and doze on their feet. They lie down for deep sleep.",
+    "words": [
+     "PONY",
+     "STALLION",
+     "MARE",
+     "FOAL",
+     "SADDLE",
+     "GALLOP",
+     "HOOF",
+     "MANE",
+     "TROT",
+     "BRIDLE"
+    ],
+    "n": 14,
+    "grid": [
+     "MSBGALLOPHTA",
+     "ANRDIFOALONG",
+     "RUIPSSBAUOSS",
+     "EKDPMMZTZFBE",
+     "TSLVIEMLSARI",
+     "BFESTALLIONR",
+     "OFGASMRNXKHM",
+     "PONYAPTUPTEK",
+     "ITUIDNQRBOTT",
+     "BREDDINEQRJY",
+     "LOUPLEFTNFKR",
+     "OTSJEMANEOBY"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "pos": {
+     "PONY": [
+      7,
+      0,
+      0,
+      1
+     ],
+     "STALLION": [
+      5,
+      3,
+      0,
+      1
+     ],
+     "MARE": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "FOAL": [
+      1,
+      5,
+      0,
+      1
+     ],
+     "SADDLE": [
+      6,
+      4,
+      1,
+      0
+     ],
+     "GALLOP": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "HOOF": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "MANE": [
+      11,
+      5,
+      0,
+      1
+     ],
+     "TROT": [
+      8,
+      1,
+      1,
+      0
+     ],
+     "BRIDLE": [
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Chicken Coop",
+    "question": "About how many days does a hen sit on her eggs before they hatch?",
+    "answer": "TWENTY ONE",
+    "fact": "It takes about 21 days, or three weeks, for a chick to grow inside the egg.",
+    "words": [
+     "ROOSTER",
+     "FARMYARD",
+     "COOP",
+     "EGGSHELL",
+     "FEATHER",
+     "COMB",
+     "WATTLE",
+     "NEST",
+     "PECK",
+     "FLUFFY"
+    ],
+    "n": 15,
+    "grid": [
+     "TWNFWRCPECKE",
+     "NAEATOOCOMBY",
+     "OTSRNOOEBKIT",
+     "BTTMYSPBDELA",
+     "FLAYHTDLTLEH",
+     "QEOASEDBALUG",
+     "SGYRNRGWCNSE",
+     "NEWDVBJPJGSC",
+     "ACTETFLUFFYO",
+     "MEGGSHELLNON",
+     "NEBTMTTRYRTB",
+     "DFEATHERPDRD"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "pos": {
+     "ROOSTER": [
+      0,
+      5,
+      1,
+      0
+     ],
+     "FARMYARD": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "COOP": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "EGGSHELL": [
+      9,
+      1,
+      0,
+      1
+     ],
+     "FEATHER": [
+      11,
+      1,
+      0,
+      1
+     ],
+     "COMB": [
+      1,
+      7,
+      0,
+      1
+     ],
+     "WATTLE": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "NEST": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "PECK": [
+      0,
+      7,
+      0,
+      1
+     ],
+     "FLUFFY": [
+      8,
+      5,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Bouncy Bunnies",
+    "question": "What is a rabbit's happy jump and twist called?",
+    "answer": "BINKY",
+    "fact": "A rabbit that jumps and twists in the air is showing that it feels happy and safe.",
+    "words": [
+     "BUNNY",
+     "HUTCH",
+     "BURROW",
+     "CLOVER",
+     "LETTUCE",
+     "COTTONTAIL",
+     "FLUFFY",
+     "EARS",
+     "HOP",
+     "WARREN"
+    ],
+    "n": 16,
+    "grid": [
+     "LWBFLUFFYIHN",
+     "EAHKYSICVHUL",
+     "TROEARSLQLTY",
+     "TRPLIMNOIWCE",
+     "UEBUNNYVFUHR",
+     "CNDGBXTENNDO",
+     "EANSEFNRWEHU",
+     "TCOTTONTAILL",
+     "REZFDKRJTBMI",
+     "ZADGRBLHTNYT",
+     "IWBURROWERWN",
+     "VLSHSMSXARHR"
+    ],
+    "secret": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "pos": {
+     "BUNNY": [
+      4,
+      2,
+      0,
+      1
+     ],
+     "HUTCH": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "BURROW": [
+      10,
+      2,
+      0,
+      1
+     ],
+     "CLOVER": [
+      1,
+      7,
+      1,
+      0
+     ],
+     "LETTUCE": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "COTTONTAIL": [
+      7,
+      1,
+      0,
+      1
+     ],
+     "FLUFFY": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "EARS": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "HOP": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "WARREN": [
+      0,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Sheep and Goats",
+    "question": "What shape are the dark pupils in a goat's eyes?",
+    "answer": "RECTANGLE",
+    "fact": "Wide pupils let a goat see far around itself and spot danger while it eats.",
+    "words": [
+     "LAMB",
+     "WOOL",
+     "GRAZE",
+     "RAM",
+     "BLEAT",
+     "SHEAR",
+     "HORNS",
+     "FLOCK",
+     "SHEPHERD",
+     "MEADOW"
+    ],
+    "n": 17,
+    "grid": [
+     "RSHEPHERDHME",
+     "BCRFLOCKTOEA",
+     "LNAGRAZEGRAL",
+     "EEMYZIYILNDB",
+     "ADUWMOMAASOS",
+     "TTAPHENZMLWA",
+     "VJFDUQQVBREB",
+     "VRHOFRNIEWPP",
+     "OHYNPHUMRFRV",
+     "ILERMSMBDSEK",
+     "WOOLYHESHEAR",
+     "WTQQATTLGHNY"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      1
+     ]
+    ],
+    "pos": {
+     "LAMB": [
+      3,
+      8,
+      1,
+      0
+     ],
+     "WOOL": [
+      10,
+      0,
+      0,
+      1
+     ],
+     "GRAZE": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "RAM": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "BLEAT": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "SHEAR": [
+      10,
+      7,
+      0,
+      1
+     ],
+     "HORNS": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "FLOCK": [
+      1,
+      3,
+      0,
+      1
+     ],
+     "SHEPHERD": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "MEADOW": [
+      0,
+      10,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Muddy Pigs",
+    "question": "Pigs hardly sweat. Rolling in the mud keeps them... what?",
+    "answer": "COOL",
+    "fact": "Wet mud cools a pig's skin and protects it from the sun.",
+    "words": [
+     "PIGLET",
+     "SNOUT",
+     "TROUGH",
+     "OINK",
+     "HOOVES",
+     "SOW",
+     "SQUEAL",
+     "CURLY TAIL",
+     "PIGPEN",
+     "WALLOW"
+    ],
+    "n": 18,
+    "grid": [
+     "COHOTROUGHLP",
+     "KSOBGYOINKMI",
+     "NYOSQUEALBPG",
+     "PSVOWALLOWIL",
+     "WNEWWRVECBGE",
+     "IOSTDQLYRSPT",
+     "CUBCKFYODUER",
+     "ETNAWUMIHYNM",
+     "ENDCURLYTAIL",
+     "THAGKBPVQKNN",
+     "NVIDKASNMAAU",
+     "ZWGWMSTYPIEF"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "pos": {
+     "PIGLET": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "SNOUT": [
+      3,
+      1,
+      1,
+      0
+     ],
+     "TROUGH": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "OINK": [
+      1,
+      6,
+      0,
+      1
+     ],
+     "HOOVES": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "SOW": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "SQUEAL": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "CURLY TAIL": [
+      8,
+      3,
+      0,
+      1
+     ],
+     "PIGPEN": [
+      2,
+      10,
+      1,
+      0
+     ],
+     "WALLOW": [
+      3,
+      4,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Little Pets",
+    "question": "Where does a hamster carry its food?",
+    "answer": "IN ITS CHEEKS",
+    "fact": "Hamsters have stretchy cheek pouches that they fill with food to carry home.",
+    "words": [
+     "HAMSTER",
+     "GERBIL",
+     "GUINEA PIG",
+     "FERRET",
+     "PARAKEET",
+     "GOLDFISH",
+     "TURTLE",
+     "WHEEL",
+     "CAGE",
+     "CHINCHILLA"
+    ],
+    "n": 19,
+    "grid": [
+     "INCHINCHILLA",
+     "GIPARAKEETTS",
+     "UHAMSTERTCHC",
+     "IEFERRETUEKA",
+     "NSQSGIRERHRG",
+     "EYDOOFHITEIE",
+     "ASANLLOKLEJG",
+     "PETPDGMCEQTE",
+     "IHHUFIYUSUER",
+     "GQEKIWTVFBPB",
+     "LUOLSOWDZWNI",
+     "TWGJHWHEELGL"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      3,
+      9
+     ],
+     [
+      3,
+      10
+     ],
+     [
+      4,
+      1
+     ]
+    ],
+    "pos": {
+     "HAMSTER": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "GERBIL": [
+      6,
+      11,
+      1,
+      0
+     ],
+     "GUINEA PIG": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "FERRET": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "PARAKEET": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "GOLDFISH": [
+      4,
+      4,
+      1,
+      0
+     ],
+     "TURTLE": [
+      2,
+      8,
+      1,
+      0
+     ],
+     "WHEEL": [
+      11,
+      5,
+      0,
+      1
+     ],
+     "CAGE": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "CHINCHILLA": [
+      0,
+      2,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Ducks and Geese",
+    "question": "What do ducks spread on their feathers to keep water out?",
+    "answer": "OIL",
+    "fact": "The oil comes from a small spot near the tail. Ducks spread it with their bills.",
+    "words": [
+     "WEBBED",
+     "BILL",
+     "DUCKLING",
+     "QUACK",
+     "GOSLING",
+     "PADDLE",
+     "MALLARD",
+     "DRAKE",
+     "POND",
+     "SWAN"
+    ],
+    "n": 20,
+    "grid": [
+     "OPADDLEIQLSB",
+     "PINWGSGEUHWI",
+     "WDRAKEOMAZAL",
+     "DERYDJSPCINL",
+     "RNQAPKLBKESO",
+     "TKLAARIBJEDK",
+     "RVXFEWNOUOWN",
+     "PONDRFGGRWEH",
+     "LMALLARDVGBR",
+     "WVUHNITACPBB",
+     "TNNRBARSKOEB",
+     "DUCKLINGXCDG"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "pos": {
+     "WEBBED": [
+      6,
+      10,
+      1,
+      0
+     ],
+     "BILL": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "DUCKLING": [
+      11,
+      0,
+      0,
+      1
+     ],
+     "QUACK": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "GOSLING": [
+      1,
+      6,
+      1,
+      0
+     ],
+     "PADDLE": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "MALLARD": [
+      8,
+      1,
+      0,
+      1
+     ],
+     "DRAKE": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "POND": [
+      7,
+      0,
+      0,
+      1
+     ],
+     "SWAN": [
+      0,
+      10,
+      1,
+      0
+     ]
+    }
+   }
+  ],
+  "level": "easy"
+ },
+ {
+  "name": "Forest",
+  "puzzles": [
+   {
+    "title": "Big Bears",
+    "question": "Which sense is a bear's strongest?",
+    "answer": "SMELL",
+    "fact": "A bear can smell food from more than a mile away.",
+    "words": [
+     "GRIZZLY",
+     "CUB",
+     "DEN",
+     "HONEY",
+     "SALMON",
+     "CLAWS",
+     "FUR",
+     "BERRIES",
+     "FOREST",
+     "HIBERNATE"
+    ],
+    "n": 21,
+    "grid": [
+     "CSHMGRIZZLYE",
+     "LBILLTCUBLDB",
+     "AEBIFURZTHEJ",
+     "WREDOSALMONE",
+     "SRRAKSCIITTE",
+     "OINTXTLNQFLE",
+     "BEAFRGMRGORD",
+     "PSTNIJFXTRDG",
+     "UNEGCRCZZENR",
+     "TEWTOPASYSEW",
+     "WNLTAIDIBTSI",
+     "OYHONEYALUCW"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "pos": {
+     "GRIZZLY": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "CUB": [
+      1,
+      6,
+      0,
+      1
+     ],
+     "DEN": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "HONEY": [
+      11,
+      2,
+      0,
+      1
+     ],
+     "SALMON": [
+      3,
+      5,
+      0,
+      1
+     ],
+     "CLAWS": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "FUR": [
+      2,
+      4,
+      0,
+      1
+     ],
+     "BERRIES": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "FOREST": [
+      5,
+      9,
+      1,
+      0
+     ],
+     "HIBERNATE": [
+      0,
+      2,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Wise Owls",
+    "question": "What is the lump of fur and bones that an owl coughs up?",
+    "answer": "PELLET",
+    "fact": "Owls often swallow prey whole. The parts they cannot digest come back up as a pellet.",
+    "words": [
+     "BARN OWL",
+     "TALONS",
+     "HOOT",
+     "NIGHT",
+     "FEATHERS",
+     "PERCH",
+     "SILENT",
+     "SNOWY OWL",
+     "BEAK",
+     "MOUSE"
+    ],
+    "n": 22,
+    "grid": [
+     "PPFSNOWYOWLE",
+     "ELEHLEMOUSET",
+     "RCAOMDZBMZVK",
+     "CMTOSFBEAKRN",
+     "HTHTSQMRWNWT",
+     "ETEBINIGHTBO",
+     "IGRALIZIOYCA",
+     "YQSREDNXNNZV",
+     "FPRNNOTALONS",
+     "GTGOTUDSHMTW",
+     "GDAWODNOVYJO",
+     "YATLZQUDTOZA"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    "pos": {
+     "BARN OWL": [
+      5,
+      3,
+      1,
+      0
+     ],
+     "TALONS": [
+      8,
+      6,
+      0,
+      1
+     ],
+     "HOOT": [
+      1,
+      3,
+      1,
+      0
+     ],
+     "NIGHT": [
+      5,
+      5,
+      0,
+      1
+     ],
+     "FEATHERS": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "PERCH": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "SILENT": [
+      4,
+      4,
+      1,
+      0
+     ],
+     "SNOWY OWL": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "BEAK": [
+      3,
+      6,
+      0,
+      1
+     ],
+     "MOUSE": [
+      1,
+      6,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Deer Family",
+    "question": "What does a male deer lose and grow again every year?",
+    "answer": "ANTLERS",
+    "fact": "Antlers are made of bone, and they are among the fastest growing tissues in any animal.",
+    "words": [
+     "DOE",
+     "FAWN",
+     "BUCK",
+     "MOOSE",
+     "ELK",
+     "HOOVES",
+     "MEADOW",
+     "HERD",
+     "SPOTS",
+     "CARIBOU"
+    ],
+    "n": 23,
+    "grid": [
+     "CADSNTMLFAWN",
+     "AEOPRSETHERD",
+     "REEOZVAEYEOW",
+     "IYNTKBDBNNLC",
+     "BROSSUOGLRFM",
+     "OCCFACWBARFG",
+     "UYPVDKMVIUDE",
+     "DVFEHOOVESBC",
+     "FWDEQNKELKJA",
+     "MSEMOOSENAYD",
+     "URBXMAESOZZP",
+     "QSBERUWTROWE"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "pos": {
+     "DOE": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "FAWN": [
+      0,
+      8,
+      0,
+      1
+     ],
+     "BUCK": [
+      3,
+      5,
+      1,
+      0
+     ],
+     "MOOSE": [
+      9,
+      3,
+      0,
+      1
+     ],
+     "ELK": [
+      8,
+      7,
+      0,
+      1
+     ],
+     "HOOVES": [
+      7,
+      4,
+      0,
+      1
+     ],
+     "MEADOW": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "HERD": [
+      1,
+      8,
+      0,
+      1
+     ],
+     "SPOTS": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "CARIBOU": [
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Wolf Pack",
+    "question": "A wolf pack is usually a... what?",
+    "answer": "FAMILY",
+    "fact": "Most packs are a mother, a father and their young from the last few years.",
+    "words": [
+     "HOWL",
+     "PUPS",
+     "DEN",
+     "TRACKS",
+     "TERRITORY",
+     "HUNT",
+     "FANGS",
+     "GRAY WOLF",
+     "MOON",
+     "TAIL"
+    ],
+    "n": 24,
+    "grid": [
+     "MOONFTHFANGS",
+     "AMTILEUPUPSY",
+     "GYADORNUCGYN",
+     "YNIAWRTDENYL",
+     "CSLEHIULFSPU",
+     "FPBTLTUGKBUC",
+     "NPFRUOOTINOW",
+     "HNIAGRAYWOLF",
+     "OHCCDYCDXDGK",
+     "WHUKZSOJXRRP",
+     "LGRSGLLLOEQY",
+     "YCMPNENZOOEU"
+    ],
+    "secret": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    "pos": {
+     "HOWL": [
+      7,
+      0,
+      1,
+      0
+     ],
+     "PUPS": [
+      1,
+      7,
+      0,
+      1
+     ],
+     "DEN": [
+      3,
+      7,
+      0,
+      1
+     ],
+     "TRACKS": [
+      5,
+      3,
+      1,
+      0
+     ],
+     "TERRITORY": [
+      0,
+      5,
+      1,
+      0
+     ],
+     "HUNT": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "FANGS": [
+      0,
+      7,
+      0,
+      1
+     ],
+     "GRAY WOLF": [
+      7,
+      4,
+      0,
+      1
+     ],
+     "MOON": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "TAIL": [
+      1,
+      2,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Red Foxes",
+    "question": "What is a female fox called?",
+    "answer": "VIXEN",
+    "fact": "A mother fox is a vixen, and her babies are called kits.",
+    "words": [
+     "RED FOX",
+     "BUSHY TAIL",
+     "DEN",
+     "KITS",
+     "POUNCE",
+     "CLEVER",
+     "WHISKERS",
+     "FOREST",
+     "PAWS",
+     "STALK"
+    ],
+    "n": 25,
+    "grid": [
+     "BUSHYTAILVDI",
+     "XWCLEVEREKEP",
+     "NHEREDFOXINO",
+     "HITNRINVLTFU",
+     "HSPAWSVTQSSN",
+     "EKLFVOSTALKC",
+     "REMOIKEQIMEE",
+     "ORPRQRHMHQJM",
+     "CSIEDYNVVITW",
+     "CSPSSBOALBZR",
+     "FEETKBHBSERO",
+     "TSYYNNYULOHP"
+    ],
+    "secret": [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "pos": {
+     "RED FOX": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "BUSHY TAIL": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "DEN": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "KITS": [
+      1,
+      9,
+      1,
+      0
+     ],
+     "POUNCE": [
+      1,
+      11,
+      1,
+      0
+     ],
+     "CLEVER": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "WHISKERS": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "FOREST": [
+      5,
+      3,
+      1,
+      0
+     ],
+     "PAWS": [
+      4,
+      2,
+      0,
+      1
+     ],
+     "STALK": [
+      5,
+      6,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Woodpeckers",
+    "question": "Many woodpeckers have a tongue so long it wraps around their... what?",
+    "answer": "SKULL",
+    "fact": "The tongue is held by a long set of thin bones that curls around the back of the head.",
+    "words": [
+     "PECK",
+     "DRUM",
+     "BARK",
+     "TRUNK",
+     "INSECT",
+     "CREST",
+     "HOLE",
+     "NEST",
+     "SAPSUCKER",
+     "FLICKER"
+    ],
+    "n": 26,
+    "grid": [
+     "SFKSAPSUCKER",
+     "ULCRESTLLAGN",
+     "BIINSECTHZBE",
+     "VCHOLEHRJOAS",
+     "QKMSTJJUGCRT",
+     "MEGIOPUNKFKF",
+     "NRROZKNKIFBT",
+     "NIDEGRPLTHBU",
+     "GNIPLPILILQQ",
+     "PMVSJEDOXPZC",
+     "ESESSCDRUMTO",
+     "LVANMKIRAHGU"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    "pos": {
+     "PECK": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "DRUM": [
+      10,
+      6,
+      0,
+      1
+     ],
+     "BARK": [
+      2,
+      10,
+      1,
+      0
+     ],
+     "TRUNK": [
+      2,
+      7,
+      1,
+      0
+     ],
+     "INSECT": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "CREST": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "HOLE": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "NEST": [
+      1,
+      11,
+      1,
+      0
+     ],
+     "SAPSUCKER": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "FLICKER": [
+      0,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Beaver Builders",
+    "question": "What color are a beaver's front teeth?",
+    "answer": "ORANGE",
+    "fact": "Iron makes the teeth orange, and it also makes them very strong.",
+    "words": [
+     "LODGE",
+     "DAM",
+     "LOGS",
+     "GNAW",
+     "STREAM",
+     "TAIL",
+     "FUR",
+     "TIMBER",
+     "POND",
+     "RODENT"
+    ],
+    "n": 27,
+    "grid": [
+     "OLPRSTREAMAG",
+     "TOORODENTNFN",
+     "IDNGLOGSEYUA",
+     "MGDUBRTZWRRW",
+     "BETAILTTTHOO",
+     "EAPCAWDACLOB",
+     "REQCCOGWSLXI",
+     "ALHBFDLUDDGR",
+     "RNHQOMDBESMG",
+     "RADAMPDYXDEK",
+     "DQHMZBURCPSG",
+     "CFEOIGQLSTCT"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      8
+     ]
+    ],
+    "pos": {
+     "LODGE": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "DAM": [
+      9,
+      2,
+      0,
+      1
+     ],
+     "LOGS": [
+      2,
+      4,
+      0,
+      1
+     ],
+     "GNAW": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "STREAM": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "TAIL": [
+      4,
+      2,
+      0,
+      1
+     ],
+     "FUR": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "TIMBER": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "POND": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "RODENT": [
+      1,
+      3,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Woodland Tricksters",
+    "question": "Which animal plays dead when it is very scared?",
+    "answer": "OPOSSUM",
+    "fact": "An opossum can fall over and lie still, sometimes for hours, until danger goes away.",
+    "words": [
+     "RACCOON",
+     "SKUNK",
+     "MASK",
+     "STRIPES",
+     "STINKY",
+     "TRASH CAN",
+     "PORCUPINE",
+     "BADGER",
+     "WEASEL",
+     "CHIPMUNK"
+    ],
+    "n": 28,
+    "grid": [
+     "OSTRASHCANCS",
+     "PTOSSTINKYHK",
+     "SRACCOONPUIU",
+     "MIMASKZTOSPN",
+     "GPWEASELRTMK",
+     "BEMBRNLHCPUO",
+     "ASUALTQRULNL",
+     "DCLIHGIUPHKO",
+     "GTENRDOXIBOO",
+     "ESNCSEEINXAF",
+     "RYGTSFNGETLS",
+     "RIELPBLOREOG"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      0
+     ]
+    ],
+    "pos": {
+     "RACCOON": [
+      2,
+      1,
+      0,
+      1
+     ],
+     "SKUNK": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "MASK": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "STRIPES": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "STINKY": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "TRASH CAN": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "PORCUPINE": [
+      2,
+      8,
+      1,
+      0
+     ],
+     "BADGER": [
+      5,
+      0,
+      1,
+      0
+     ],
+     "WEASEL": [
+      4,
+      2,
+      0,
+      1
+     ],
+     "CHIPMUNK": [
+      0,
+      10,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Forest at Night",
+    "question": "Which is the only kind of mammal that can truly fly?",
+    "answer": "BAT",
+    "fact": "Flying squirrels only glide. Bats flap their wings and really fly.",
+    "words": [
+     "MOTH",
+     "FIREFLY",
+     "OWL",
+     "CRICKET",
+     "STARS",
+     "SHADOW",
+     "DARKNESS",
+     "HOOT",
+     "MOON",
+     "RUSTLE"
+    ],
+    "n": 29,
+    "grid": [
+     "MOONDARKNESS",
+     "CRICKETBSAHT",
+     "FTOMOTHBHIOA",
+     "IRUSTLEUAOOR",
+     "RAGTEBVDDWTS",
+     "EGTTWEUXOLRB",
+     "FULMKYWDWSGE",
+     "LXYZEDVDRTPA",
+     "YFDFFNTRRGUS",
+     "SPMLQYYEHLFL",
+     "XOFDBRKCBFCC",
+     "RDQNQEHTWNEA"
+    ],
+    "secret": [
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pos": {
+     "MOTH": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "FIREFLY": [
+      2,
+      0,
+      1,
+      0
+     ],
+     "OWL": [
+      3,
+      9,
+      1,
+      0
+     ],
+     "CRICKET": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "STARS": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "SHADOW": [
+      1,
+      8,
+      1,
+      0
+     ],
+     "DARKNESS": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "HOOT": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "MOON": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "RUSTLE": [
+      3,
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Tracks and Clues",
+    "question": "What do scientists call wild animal poop?",
+    "answer": "SCAT",
+    "fact": "Scat tells scientists which animal passed by and what it ate.",
+    "words": [
+     "FOOTPRINT",
+     "FEATHER",
+     "NEST",
+     "BURROW",
+     "SCRATCH",
+     "TRAIL",
+     "ANTLER",
+     "MUD",
+     "SNOW",
+     "CLUES"
+    ],
+    "n": 30,
+    "grid": [
+     "FOOTPRINTSCT",
+     "ATANTLERUFMR",
+     "SCRATCHKNEHA",
+     "EVCLUESHEAEI",
+     "MOPSNOWJTTUL",
+     "BMNAIEJJNHAO",
+     "BHHOCTBEEEMF",
+     "YBAUTBUESRDN",
+     "RALIAIRNTMDB",
+     "SUIHLIRZLUKE",
+     "PSUWDIOESDRJ",
+     "NRPTCGWOIIIL"
+    ],
+    "secret": [
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "pos": {
+     "FOOTPRINT": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "FEATHER": [
+      1,
+      9,
+      1,
+      0
+     ],
+     "NEST": [
+      5,
+      8,
+      1,
+      0
+     ],
+     "BURROW": [
+      6,
+      6,
+      1,
+      0
+     ],
+     "SCRATCH": [
+      2,
+      0,
+      0,
+      1
+     ],
+     "TRAIL": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "ANTLER": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "MUD": [
+      8,
+      9,
+      1,
+      0
+     ],
+     "SNOW": [
+      4,
+      3,
+      0,
+      1
+     ],
+     "CLUES": [
+      3,
+      2,
+      0,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "easy"
+ },
+ {
+  "name": "African Savanna",
+  "puzzles": [
+   {
+    "title": "Big Cats",
+    "question": "From how far away can people hear a lion roar?",
+    "answer": "FIVE MILES",
+    "fact": "A lion's roar can carry about five miles. It tells other lions, \"This is my home.\"",
+    "words": [
+     "LION",
+     "LEOPARD",
+     "CHEETAH",
+     "MANE",
+     "PRIDE",
+     "SERVAL",
+     "CARACAL",
+     "POUNCE",
+     "ROAR",
+     "CLAWS",
+     "SPOTS",
+     "HUNTER"
+    ],
+    "n": 31,
+    "grid": [
+     "FMIPVCSERVALEM",
+     "IALROARHESCODO",
+     "FNBIHRRRUCLAWS",
+     "OEEDGAPGMNXINM",
+     "PEYEKCCWGDTZOO",
+     "RYOADAUHRCCEBN",
+     "TGIVTLEAEMNDRQ",
+     "YRCDEGPBBEELHI",
+     "BIDHSOLDSCTXBH",
+     "NYRTEWIONGNAYF",
+     "EJOLOCMUUWNLHS",
+     "SPSTDXOETESYOA",
+     "SRZIIPBSXSLGOW",
+     "NIANKUOABOVLYT"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      9
+     ]
+    ],
+    "pos": {
+     "LION": [
+      2,
+      10,
+      1,
+      1
+     ],
+     "LEOPARD": [
+      10,
+      3,
+      -1,
+      1
+     ],
+     "CHEETAH": [
+      4,
+      6,
+      1,
+      1
+     ],
+     "MANE": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "PRIDE": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "SERVAL": [
+      0,
+      6,
+      0,
+      1
+     ],
+     "CARACAL": [
+      0,
+      5,
+      1,
+      0
+     ],
+     "POUNCE": [
+      12,
+      5,
+      -1,
+      1
+     ],
+     "ROAR": [
+      1,
+      3,
+      0,
+      1
+     ],
+     "CLAWS": [
+      2,
+      9,
+      0,
+      1
+     ],
+     "SPOTS": [
+      12,
+      0,
+      -1,
+      1
+     ],
+     "HUNTER": [
+      1,
+      7,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Elephant Family",
+    "question": "Which tiny insects can scare elephants away?",
+    "answer": "BEES",
+    "fact": "Some farmers in Africa hang beehives on fences to keep elephants out of their fields.",
+    "words": [
+     "TRUNK",
+     "TUSKS",
+     "IVORY",
+     "HERD",
+     "MATRIARCH",
+     "CALF",
+     "EARS",
+     "WRINKLES",
+     "MUD BATH",
+     "GIANT",
+     "MEMORY",
+     "WATERHOLE"
+    ],
+    "n": 32,
+    "grid": [
+     "BMWMUDBATHEMEG",
+     "SAJAIVORYEFEQI",
+     "TTYATDREULSMNA",
+     "ERCRIEQPAPEOWN",
+     "WIUTGDRCSTRRRT",
+     "EANNHNAHIKSYUM",
+     "MRAOKASIOEWASC",
+     "LCUJDKMULLJNYQ",
+     "SHVYSVHKIOECZR",
+     "TGEUYHNEJYBMAY",
+     "UATAGIJNRGWOQY",
+     "OQNSRSLHQDAOMK",
+     "VVUWNEARSYQRIU",
+     "MBBLSEBGEEEZTC"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pos": {
+     "TRUNK": [
+      2,
+      0,
+      1,
+      1
+     ],
+     "TUSKS": [
+      10,
+      2,
+      -1,
+      1
+     ],
+     "IVORY": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "HERD": [
+      8,
+      6,
+      1,
+      1
+     ],
+     "MATRIARCH": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "CALF": [
+      4,
+      7,
+      -1,
+      1
+     ],
+     "EARS": [
+      12,
+      5,
+      0,
+      1
+     ],
+     "WRINKLES": [
+      12,
+      3,
+      -1,
+      1
+     ],
+     "MUD BATH": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "GIANT": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "MEMORY": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "WATERHOLE": [
+      0,
+      2,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Tall Giraffes",
+    "question": "How many bones are in a giraffe's neck, the same number as in yours?",
+    "answer": "SEVEN",
+    "fact": "Giraffes and people both have seven neck bones. Each giraffe neck bone is huge.",
+    "words": [
+     "TALL",
+     "ACACIA",
+     "LEAVES",
+     "PATCHES",
+     "TONGUE",
+     "OSSICONES",
+     "HOOVES",
+     "CALF",
+     "NECK",
+     "AFRICA",
+     "TOWER",
+     "BROWSE"
+    ],
+    "n": 33,
+    "grid": [
+     "SAEAVERNELSFCI",
+     "NBFHCEWUPEYNEL",
+     "URURWAGENADEZA",
+     "ZOYOINCOTVICIR",
+     "TWTOOCCIQEGKAI",
+     "JSITPIASASNGHP",
+     "LEFCSTALLYBKVT",
+     "HTUSAHOOVESGSS",
+     "PTOOLLBRMPNVPZ",
+     "MOITAZFCUPMNIL",
+     "IPHAYWPBEOTEQO",
+     "HFVPWVMGFDZRBU",
+     "AAHGHTDIUHDYPL",
+     "NHCUPATCHESFSL"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ]
+    ],
+    "pos": {
+     "TALL": [
+      6,
+      5,
+      0,
+      1
+     ],
+     "ACACIA": [
+      0,
+      3,
+      1,
+      1
+     ],
+     "LEAVES": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "PATCHES": [
+      13,
+      4,
+      0,
+      1
+     ],
+     "TONGUE": [
+      5,
+      3,
+      -1,
+      1
+     ],
+     "OSSICONES": [
+      8,
+      2,
+      -1,
+      1
+     ],
+     "HOOVES": [
+      7,
+      5,
+      0,
+      1
+     ],
+     "CALF": [
+      6,
+      3,
+      1,
+      1
+     ],
+     "NECK": [
+      1,
+      11,
+      1,
+      0
+     ],
+     "AFRICA": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "TOWER": [
+      4,
+      2,
+      -1,
+      1
+     ],
+     "BROWSE": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Zebra Crossing",
+    "question": "What is a group of zebras called?",
+    "answer": "A DAZZLE",
+    "fact": "A group can be called a dazzle or a herd. Every zebra has its own stripe pattern.",
+    "words": [
+     "STRIPES",
+     "HERD",
+     "MANE",
+     "GRASS",
+     "GALLOP",
+     "BARK",
+     "KICK",
+     "FOAL",
+     "PLAINS",
+     "MIGRATION",
+     "BLACK",
+     "WHITE"
+    ],
+    "n": 34,
+    "grid": [
+     "ABDASZKICKHNZL",
+     "ELQHTWRZKTOEHS",
+     "MAYKRFDCOIRLRV",
+     "NCFGISOVTKXFED",
+     "GKFRPOHAOOJOMI",
+     "EOOTELROLTGBUW",
+     "TCNLSGAGALLOPP",
+     "HNDGIWGIEIWELU",
+     "MLKMRSPBNLBLAT",
+     "TENVOENGISAPUS",
+     "HGNERCOGTARESR",
+     "DUNTGLRIEBKACV",
+     "HAAOSIZTRNRMNU",
+     "MWZMWHITEGEHCE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pos": {
+     "STRIPES": [
+      0,
+      4,
+      1,
+      0
+     ],
+     "HERD": [
+      0,
+      10,
+      1,
+      1
+     ],
+     "MANE": [
+      13,
+      0,
+      -1,
+      1
+     ],
+     "GRASS": [
+      13,
+      9,
+      -1,
+      1
+     ],
+     "GALLOP": [
+      6,
+      7,
+      0,
+      1
+     ],
+     "BARK": [
+      8,
+      10,
+      1,
+      0
+     ],
+     "KICK": [
+      0,
+      6,
+      0,
+      1
+     ],
+     "FOAL": [
+      2,
+      5,
+      1,
+      1
+     ],
+     "PLAINS": [
+      4,
+      4,
+      1,
+      1
+     ],
+     "MIGRATION": [
+      8,
+      3,
+      -1,
+      1
+     ],
+     "BLACK": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "WHITE": [
+      13,
+      4,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Rhinos and Hippos",
+    "question": "Rhino horn is made of the same thing as your nails. What is it?",
+    "answer": "KERATIN",
+    "fact": "Hair, hooves, claws and feathers are made of keratin too.",
+    "words": [
+     "HORN",
+     "HIPPO",
+     "RIVER",
+     "MUD",
+     "THICK SKIN",
+     "CHARGE",
+     "GRAZE",
+     "YAWN",
+     "TUSKS",
+     "HEAVY",
+     "OXPECKER",
+     "RESERVE"
+    ],
+    "n": 35,
+    "grid": [
+     "YKCHARGEERRATR",
+     "AINGTUSKSEJMEV",
+     "WECRGHOSKSBVTQ",
+     "NYHAHUICIOINML",
+     "OXIZGEECERMUDW",
+     "RFCEIPAOKVGSHF",
+     "YINNXKIVOSQHGG",
+     "IHROUALRYAKFBP",
+     "OOIIOFREZTIIWS",
+     "HCEPFQNSACXTNR",
+     "CIYSPLNESIIRDA",
+     "QABPDOKRBRHDNL",
+     "XUNSYSBVXETBCU",
+     "NLCAXEUECILNQA"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "pos": {
+     "HORN": [
+      9,
+      0,
+      -1,
+      1
+     ],
+     "HIPPO": [
+      7,
+      1,
+      1,
+      1
+     ],
+     "RIVER": [
+      4,
+      9,
+      -1,
+      1
+     ],
+     "MUD": [
+      4,
+      10,
+      0,
+      1
+     ],
+     "THICK SKIN": [
+      1,
+      4,
+      1,
+      1
+     ],
+     "CHARGE": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "GRAZE": [
+      1,
+      3,
+      1,
+      0
+     ],
+     "YAWN": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "TUSKS": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "HEAVY": [
+      3,
+      4,
+      1,
+      1
+     ],
+     "OXPECKER": [
+      7,
+      3,
+      -1,
+      1
+     ],
+     "RESERVE": [
+      7,
+      7,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Cheetah Chase",
+    "question": "Which body part helps a cheetah balance in fast, sharp turns?",
+    "answer": "TAIL",
+    "fact": "A cheetah swings its long tail to keep its balance when it turns.",
+    "words": [
+     "SPRINT",
+     "SPEED",
+     "FASTEST",
+     "CHASE",
+     "GAZELLE",
+     "TEAR MARKS",
+     "CUBS",
+     "SLENDER",
+     "PAWS",
+     "PURR",
+     "CLAWS",
+     "SPOTS"
+    ],
+    "n": 36,
+    "grid": [
+     "TATGISLENDERLR",
+     "SPECAYRKFKSUOL",
+     "PTAIHZAWVUPITG",
+     "RARWFAETHUOULT",
+     "IQMWSASLZRTESA",
+     "NLAILPLELSSERC",
+     "TMRBJFPPBETTEG",
+     "NSKINGEUCSXRGH",
+     "YNSAIUCEADCICM",
+     "POHCSSOFMDLDUS",
+     "PALPURRYEGRPTH",
+     "SPSICICEDCBIXE",
+     "HHJUBSPRFCLAWS",
+     "ZEPRDSYDOYQYFH"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      12
+     ]
+    ],
+    "pos": {
+     "SPRINT": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "SPEED": [
+      13,
+      5,
+      -1,
+      1
+     ],
+     "FASTEST": [
+      9,
+      7,
+      -1,
+      1
+     ],
+     "CHASE": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "GAZELLE": [
+      0,
+      3,
+      1,
+      1
+     ],
+     "TEAR MARKS": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "CUBS": [
+      8,
+      6,
+      -1,
+      1
+     ],
+     "SLENDER": [
+      0,
+      5,
+      0,
+      1
+     ],
+     "PAWS": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "PURR": [
+      10,
+      3,
+      0,
+      1
+     ],
+     "CLAWS": [
+      12,
+      9,
+      0,
+      1
+     ],
+     "SPOTS": [
+      1,
+      10,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Super Ostrich",
+    "question": "What is bigger than an ostrich's brain?",
+    "answer": "ITS EYE",
+    "fact": "An ostrich eye is about two inches across. No other land animal has bigger eyes.",
+    "words": [
+     "FEATHERS",
+     "FLIGHTLESS",
+     "EGGS",
+     "RUNNER",
+     "LONG LEGS",
+     "NECK",
+     "BIRD",
+     "SAND",
+     "TOES",
+     "DESERT",
+     "WINGS",
+     "FLOCK"
+    ],
+    "n": 37,
+    "grid": [
+     "FIFEATHERSTLSE",
+     "LYETLTERTSSOTK",
+     "OMXTRDBGEFANIS",
+     "CHCEBIRDGKNGLE",
+     "KUSFYWIVCSDLOC",
+     "TECNDOUESTRELY",
+     "DONURENELPIGES",
+     "EPEBBYLFSZYSPG",
+     "VGRSWTCIXLOYLQ",
+     "QSYUHGITPUTZEY",
+     "UIDGNWINGSBUTA",
+     "LPISTNAFNCBOES",
+     "ELPDHFETEATNMY",
+     "FAIEUCNRERRICU"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "pos": {
+     "FEATHERS": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "FLIGHTLESS": [
+      13,
+      0,
+      -1,
+      1
+     ],
+     "EGGS": [
+      1,
+      6,
+      1,
+      1
+     ],
+     "RUNNER": [
+      8,
+      2,
+      1,
+      1
+     ],
+     "LONG LEGS": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "NECK": [
+      6,
+      6,
+      -1,
+      1
+     ],
+     "BIRD": [
+      3,
+      4,
+      0,
+      1
+     ],
+     "SAND": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "TOES": [
+      5,
+      0,
+      1,
+      1
+     ],
+     "DESERT": [
+      6,
+      0,
+      -1,
+      1
+     ],
+     "WINGS": [
+      10,
+      5,
+      0,
+      1
+     ],
+     "FLOCK": [
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Amazing Antelopes",
+    "question": "What is a springbok's high, bouncing jump called?",
+    "answer": "PRONKING",
+    "fact": "A springbok can bounce more than six feet high with its legs straight.",
+    "words": [
+     "IMPALA",
+     "GAZELLE",
+     "KUDU",
+     "ELAND",
+     "ORYX",
+     "WILDEBEEST",
+     "SPRINGBOK",
+     "DIKDIK",
+     "HARTEBEEST",
+     "NYALA",
+     "BUSHBUCK",
+     "DUIKER"
+    ],
+    "n": 38,
+    "grid": [
+     "PGAZELLEROHNKI",
+     "INKGIDAHGDABGM",
+     "TSDUHELANDRVWP",
+     "VWILDEBEESTSFA",
+     "IDDLYUXURNELLL",
+     "NWIBSYPEAKBHZA",
+     "TTDKRPKTCTENBI",
+     "DYDODIRUKLEYZD",
+     "ZINLUIBIYRSALE",
+     "NANDLHKONATLAT",
+     "EMGESTAONGYAMM",
+     "SIUUMNDIHUBABM",
+     "OEBHWOHGDOJOZL",
+     "TIBQBJEMBJLZKG"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "pos": {
+     "IMPALA": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "GAZELLE": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "KUDU": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "ELAND": [
+      2,
+      5,
+      0,
+      1
+     ],
+     "ORYX": [
+      7,
+      3,
+      -1,
+      1
+     ],
+     "WILDEBEEST": [
+      3,
+      1,
+      0,
+      1
+     ],
+     "SPRINGBOK": [
+      5,
+      4,
+      1,
+      1
+     ],
+     "DIKDIK": [
+      4,
+      1,
+      1,
+      1
+     ],
+     "HARTEBEEST": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "NYALA": [
+      6,
+      11,
+      1,
+      0
+     ],
+     "BUSHBUCK": [
+      12,
+      2,
+      -1,
+      1
+     ],
+     "DUIKER": [
+      9,
+      3,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "The Cleanup Crew",
+    "question": "What in the night sky helps a dung beetle roll its ball in a straight line?",
+    "answer": "MILKY WAY",
+    "fact": "Scientists tested beetles in a planetarium. They kept straight by the glow of the Milky Way.",
+    "words": [
+     "VULTURE",
+     "HYENA",
+     "JACKAL",
+     "SCAVENGER",
+     "BONES",
+     "CARCASS",
+     "BEETLE",
+     "CLAN",
+     "MARABOU",
+     "WILD DOG",
+     "CIRCLE",
+     "LEFTOVERS"
+    ],
+    "n": 39,
+    "grid": [
+     "MSCAVENGERILSK",
+     "YWVAYUCARSCROR",
+     "VLUCABNAGOETBN",
+     "NELYLEEORVCIPE",
+     "HLTAYADEOCQINO",
+     "NBUHNDNTTYAAHX",
+     "CIRCLEFJFLZSOU",
+     "MPEISETABGETSN",
+     "ZWWNLESCBEELDO",
+     "NASGATFKHEATBR",
+     "LDINERWAPEEUOJ",
+     "AWWFHBYLXUESNW",
+     "LHTEQGNKFTEPEV",
+     "VONMARABOURHSH"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "pos": {
+     "VULTURE": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "HYENA": [
+      5,
+      3,
+      -1,
+      1
+     ],
+     "JACKAL": [
+      6,
+      7,
+      1,
+      0
+     ],
+     "SCAVENGER": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "BONES": [
+      9,
+      12,
+      1,
+      0
+     ],
+     "CARCASS": [
+      1,
+      6,
+      1,
+      1
+     ],
+     "BEETLE": [
+      2,
+      5,
+      1,
+      1
+     ],
+     "CLAN": [
+      2,
+      3,
+      1,
+      1
+     ],
+     "MARABOU": [
+      13,
+      3,
+      0,
+      1
+     ],
+     "WILD DOG": [
+      8,
+      2,
+      -1,
+      1
+     ],
+     "CIRCLE": [
+      6,
+      0,
+      0,
+      1
+     ],
+     "LEFTOVERS": [
+      8,
+      4,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Savanna Neighbors",
+    "question": "What is a meerkat that stands guard called?",
+    "answer": "SENTINEL",
+    "fact": "The sentinel climbs to a high spot and calls out when it sees danger.",
+    "words": [
+     "MEERKAT",
+     "MONGOOSE",
+     "WARTHOG",
+     "AARDVARK",
+     "BABOON",
+     "PANGOLIN",
+     "HONEY BADGER",
+     "PORCUPINE",
+     "HYRAX",
+     "TORTOISE",
+     "TERMITE",
+     "BURROW"
+    ],
+    "n": 40,
+    "grid": [
+     "SEPHONEYBADGER",
+     "NHAOTTPANGOLIN",
+     "IYANREOLBATEME",
+     "WRRAECVRWASEJH",
+     "AADVIRUOTOBXHW",
+     "RXVTORRPOOCOTD",
+     "TLANYRPGIQIAOJ",
+     "HIRXUPNGXNKSNN",
+     "OQKBROARSREWET",
+     "GTBFMOEIEELBSC",
+     "NQLRHHEESQIGPX",
+     "ABDFWUMTERMITE",
+     "SUDFBJCRYBAGWO",
+     "BAUFLEOTXTXECG"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "pos": {
+     "MEERKAT": [
+      11,
+      6,
+      -1,
+      1
+     ],
+     "MONGOOSE": [
+      9,
+      4,
+      -1,
+      1
+     ],
+     "WARTHOG": [
+      3,
+      0,
+      1,
+      0
+     ],
+     "AARDVARK": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "BABOON": [
+      2,
+      8,
+      1,
+      1
+     ],
+     "PANGOLIN": [
+      1,
+      6,
+      0,
+      1
+     ],
+     "HONEY BADGER": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "PORCUPINE": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "HYRAX": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "TORTOISE": [
+      1,
+      5,
+      1,
+      1
+     ],
+     "TERMITE": [
+      11,
+      7,
+      0,
+      1
+     ],
+     "BURROW": [
+      8,
+      3,
+      -1,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "medium"
+ },
+ {
+  "name": "Ocean",
+  "puzzles": [
+   {
+    "title": "Octopus Tricks",
+    "question": "How many hearts does an octopus have?",
+    "answer": "THREE",
+    "fact": "Two hearts pump blood through the gills. The third pumps blood to the rest of the body.",
+    "words": [
+     "ARMS",
+     "SUCKERS",
+     "INK",
+     "CAMOUFLAGE",
+     "DEN",
+     "CRAB",
+     "MOLLUSK",
+     "BEAK",
+     "CLEVER",
+     "BLUE BLOOD",
+     "REEF",
+     "JET"
+    ],
+    "n": 41,
+    "grid": [
+     "TARMSHRJEEECRN",
+     "ICTUMMEYEGNOID",
+     "YRFREIOUATTXLE",
+     "DABLUEBLOODKSN",
+     "JBWOAWFELELYFC",
+     "VIOZNUDAAUBRPY",
+     "EONAOSGYLKSTSN",
+     "QAEMHUASRNWKHR",
+     "TRANWCNJPEICRR",
+     "UCPRFKNYITGOEL",
+     "ZTYEOEHNWEAVCY",
+     "BUEEHROWEOERWT",
+     "DRSQDSSTILACPF",
+     "IAFYLMAYCIQINK"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "pos": {
+     "ARMS": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "SUCKERS": [
+      6,
+      5,
+      1,
+      0
+     ],
+     "INK": [
+      13,
+      11,
+      0,
+      1
+     ],
+     "CAMOUFLAGE": [
+      9,
+      1,
+      -1,
+      1
+     ],
+     "DEN": [
+      1,
+      13,
+      1,
+      0
+     ],
+     "CRAB": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "MOLLUSK": [
+      1,
+      5,
+      1,
+      1
+     ],
+     "BEAK": [
+      3,
+      6,
+      1,
+      1
+     ],
+     "CLEVER": [
+      13,
+      8,
+      -1,
+      1
+     ],
+     "BLUE BLOOD": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "REEF": [
+      12,
+      1,
+      -1,
+      1
+     ],
+     "JET": [
+      0,
+      7,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Shark Parade",
+    "question": "Sharks have no bones. What is their skeleton made of?",
+    "answer": "CARTILAGE",
+    "fact": "Cartilage is light and bendy. You have it in your ears and the tip of your nose.",
+    "words": [
+     "GREAT WHITE",
+     "HAMMERHEAD",
+     "FINS",
+     "GILLS",
+     "TEETH",
+     "WHALE SHARK",
+     "MAKO",
+     "NURSE",
+     "JAWS",
+     "PREDATOR",
+     "REMORA",
+     "TIGER"
+    ],
+    "n": 42,
+    "grid": [
+     "WCAJAWSGRTEITL",
+     "HNURSEAGITENES",
+     "AMEOLSJAILWSEL",
+     "LAHCCYRHPALNTS",
+     "EKLATOWFUOLSHY",
+     "SOSCMTLJIBYETZ",
+     "HPLEAMRQRNEAYJ",
+     "ATREAEENLPSXAF",
+     "RARHGPSRSKVKWB",
+     "KGZIBCWDHOLLFT",
+     "YTTTEITEIEDMEG",
+     "LKPREDATORAPIT",
+     "LQEVTEZTTNPDIY",
+     "ZXBRNYXAYJGPPT"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    "pos": {
+     "GREAT WHITE": [
+      9,
+      1,
+      -1,
+      1
+     ],
+     "HAMMERHEAD": [
+      3,
+      2,
+      1,
+      1
+     ],
+     "FINS": [
+      4,
+      7,
+      1,
+      1
+     ],
+     "GILLS": [
+      0,
+      7,
+      1,
+      1
+     ],
+     "TEETH": [
+      0,
+      12,
+      1,
+      0
+     ],
+     "WHALE SHARK": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "MAKO": [
+      2,
+      1,
+      1,
+      0
+     ],
+     "NURSE": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "JAWS": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "PREDATOR": [
+      11,
+      2,
+      0,
+      1
+     ],
+     "REMORA": [
+      7,
+      2,
+      -1,
+      1
+     ],
+     "TIGER": [
+      10,
+      2,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Giant Whales",
+    "question": "What tiny animals does the huge blue whale eat?",
+    "answer": "KRILL",
+    "fact": "A blue whale can eat several tons of krill in one day.",
+    "words": [
+     "HUMPBACK",
+     "ORCA",
+     "BELUGA",
+     "BALEEN",
+     "BLOWHOLE",
+     "POD",
+     "FLUKE",
+     "BREACH",
+     "BLUBBER",
+     "SONG",
+     "CALF",
+     "NARWHAL"
+    ],
+    "n": 43,
+    "grid": [
+     "KHRBLOWHOLELBI",
+     "LLUBALEENYACLS",
+     "LKTMESWPWHYAUC",
+     "JODKPANUWNPLBE",
+     "OOUTBBLRTNLFBG",
+     "PLDERLASONGLEL",
+     "FSXLENZCMUKTRI",
+     "FNNRABFWKRXLOI",
+     "CLLOCYEEHCSLWN",
+     "JDOQHSHLNLENPO",
+     "TUXWWBOSUBNWPP",
+     "QENECRKRTGCWSV",
+     "HSLEAADDCGATGO",
+     "SIRHUFYVMANTBU"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "pos": {
+     "HUMPBACK": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "ORCA": [
+      10,
+      6,
+      1,
+      1
+     ],
+     "BELUGA": [
+      7,
+      5,
+      1,
+      1
+     ],
+     "BALEEN": [
+      1,
+      3,
+      0,
+      1
+     ],
+     "BLOWHOLE": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "POD": [
+      5,
+      0,
+      -1,
+      1
+     ],
+     "FLUKE": [
+      6,
+      0,
+      -1,
+      1
+     ],
+     "BREACH": [
+      4,
+      4,
+      1,
+      0
+     ],
+     "BLUBBER": [
+      0,
+      12,
+      1,
+      0
+     ],
+     "SONG": [
+      5,
+      7,
+      0,
+      1
+     ],
+     "CALF": [
+      1,
+      11,
+      1,
+      0
+     ],
+     "NARWHAL": [
+      6,
+      5,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Dolphin Friends",
+    "question": "Each bottlenose dolphin has its own special sound, like a name. What kind of sound?",
+    "answer": "WHISTLE",
+    "fact": "Dolphins copy a friend's signature whistle to call that friend.",
+    "words": [
+     "POD",
+     "FLIPPER",
+     "ECHO",
+     "SONAR",
+     "LEAP",
+     "BOTTLENOSE",
+     "CLICKS",
+     "FRIENDLY",
+     "SURF",
+     "SNOUT",
+     "MAMMAL",
+     "SWIM"
+    ],
+    "n": 44,
+    "grid": [
+     "CWBOTTLENOSERH",
+     "ILSTFLECYLEAPL",
+     "EHIRVETLWQNPOM",
+     "PCUCLWDUROHHOF",
+     "NSHNKNRGSAEUII",
+     "COIOESSIGFTEDS",
+     "NWRINZOXZLNSNN",
+     "SERRLUNYBIOUIO",
+     "EFNULPROIPFJLU",
+     "LCPIMROATPESET",
+     "IIRAORBDEEJWLB",
+     "IIIUFXPDRRMILB",
+     "WUYNNOPXFDEMLM",
+     "UAEMAMMALCNLOA"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    "pos": {
+     "POD": [
+      8,
+      5,
+      1,
+      1
+     ],
+     "FLIPPER": [
+      5,
+      9,
+      1,
+      0
+     ],
+     "ECHO": [
+      2,
+      0,
+      1,
+      1
+     ],
+     "SONAR": [
+      4,
+      8,
+      -1,
+      1
+     ],
+     "LEAP": [
+      1,
+      9,
+      0,
+      1
+     ],
+     "BOTTLENOSE": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "CLICKS": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "FRIENDLY": [
+      8,
+      1,
+      -1,
+      1
+     ],
+     "SURF": [
+      4,
+      1,
+      -1,
+      1
+     ],
+     "SNOUT": [
+      5,
+      13,
+      1,
+      0
+     ],
+     "MAMMAL": [
+      13,
+      3,
+      0,
+      1
+     ],
+     "SWIM": [
+      9,
+      11,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Sea Turtles",
+    "question": "What about the sand decides if sea turtle eggs become boys or girls?",
+    "answer": "ITS HEAT",
+    "fact": "Warmer sand makes more girls, and cooler sand makes more boys.",
+    "words": [
+     "SHELL",
+     "FLIPPERS",
+     "BEACH",
+     "HATCHLING",
+     "NEST",
+     "LEATHERBACK",
+     "LOGGERHEAD",
+     "SEAGRASS",
+     "EGGS",
+     "JELLYFISH",
+     "HAWKSBILL",
+     "CURRENT"
+    ],
+    "n": 45,
+    "grid": [
+     "ISTLEATHERBACK",
+     "SEJHHAWKSBILLS",
+     "EAAETCAEWXNQRN",
+     "OGHHLHUDGCCEPI",
+     "RRPATLTROGPHDM",
+     "NAETWOYWRPSAJQ",
+     "ESPCOHPFIEEDVI",
+     "SSSHELLLIHNNOH",
+     "TIRLOGFNRSSTHF",
+     "YATIAZOEWQHCRF",
+     "EZTNEEGNTLAYIN",
+     "TSZGOGFNAEZMCA",
+     "DTLBOOIPBGEDYH",
+     "QENLDBNWOEOLPS"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "pos": {
+     "SHELL": [
+      7,
+      2,
+      0,
+      1
+     ],
+     "FLIPPERS": [
+      8,
+      6,
+      -1,
+      1
+     ],
+     "BEACH": [
+      12,
+      8,
+      -1,
+      1
+     ],
+     "HATCHLING": [
+      3,
+      3,
+      1,
+      0
+     ],
+     "NEST": [
+      5,
+      0,
+      1,
+      0
+     ],
+     "LEATHERBACK": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "LOGGERHEAD": [
+      13,
+      3,
+      -1,
+      1
+     ],
+     "SEAGRASS": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "EGGS": [
+      2,
+      7,
+      1,
+      1
+     ],
+     "JELLYFISH": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "HAWKSBILL": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "CURRENT": [
+      2,
+      5,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Coral Reef",
+    "question": "Corals look like plants or rocks. What are they really?",
+    "answer": "ANIMALS",
+    "fact": "A coral is a colony of tiny animals called polyps.",
+    "words": [
+     "POLYP",
+     "CLOWNFISH",
+     "ANEMONE",
+     "PARROTFISH",
+     "ANGELFISH",
+     "SPONGE",
+     "LAGOON",
+     "REEF",
+     "STARFISH",
+     "MORAY EEL",
+     "TROPICAL",
+     "BLUE TANG"
+    ],
+    "n": 46,
+    "grid": [
+     "RACNLIMEAHLSSN",
+     "EROLDAGRSMCTAR",
+     "EYESONGITHOANT",
+     "FVQYOWFOXOZREI",
+     "USMPTTNAOIOFMO",
+     "MNSSORDFSNFIOR",
+     "TIPRDIOMIUTSNL",
+     "RFRHYWRPFSPHEG",
+     "UAANGELFISHERH",
+     "POLYPECDJCYSYY",
+     "BLUETANGEAABSE",
+     "CEVFPLMBRAMLXK",
+     "DUWRAZIOWBZVRC",
+     "VPOOBIMCECSSSH"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ]
+    ],
+    "pos": {
+     "POLYP": [
+      9,
+      0,
+      0,
+      1
+     ],
+     "CLOWNFISH": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "ANEMONE": [
+      1,
+      12,
+      1,
+      0
+     ],
+     "PARROTFISH": [
+      9,
+      0,
+      -1,
+      1
+     ],
+     "ANGELFISH": [
+      8,
+      2,
+      0,
+      1
+     ],
+     "SPONGE": [
+      5,
+      2,
+      -1,
+      1
+     ],
+     "LAGOON": [
+      0,
+      4,
+      1,
+      1
+     ],
+     "REEF": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "STARFISH": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "MORAY EEL": [
+      13,
+      6,
+      -1,
+      1
+     ],
+     "TROPICAL": [
+      4,
+      4,
+      1,
+      1
+     ],
+     "BLUE TANG": [
+      10,
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Seahorse Dance",
+    "question": "Which seahorse parent carries the babies in a pouch?",
+    "answer": "THE FATHER",
+    "fact": "The mother puts her eggs in the father's pouch, and he gives birth to the babies.",
+    "words": [
+     "SNOUT",
+     "CURLY TAIL",
+     "SEAGRASS",
+     "TINY FIN",
+     "PIPEFISH",
+     "CORAL",
+     "DRIFT",
+     "BONY PLATES",
+     "DANCE",
+     "CAMOUFLAGE",
+     "ARMOR",
+     "UPRIGHT"
+    ],
+    "n": 47,
+    "grid": [
+     "THTINYFINESFCA",
+     "CAMOUFLAGEUTUH",
+     "ERDMLHXHTIPORQ",
+     "OYTMSTIAEHRTLK",
+     "TANTLNLTSKICYT",
+     "LERASPOIEEGETA",
+     "GZRMYEFUTQHNAD",
+     "SOANOEAWTOTNIA",
+     "CWOPPRHGJEFLLN",
+     "HBRIIPHDRIFTTC",
+     "FWPPHNVNUAUEAE",
+     "EYEDNADGSPSPFR",
+     "IRPRWIIKSRDSGL",
+     "HTYSUOUEWRHXPL"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      13
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pos": {
+     "SNOUT": [
+      3,
+      4,
+      1,
+      1
+     ],
+     "CURLY TAIL": [
+      0,
+      12,
+      1,
+      0
+     ],
+     "SEAGRASS": [
+      5,
+      4,
+      1,
+      1
+     ],
+     "TINY FIN": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "PIPEFISH": [
+      10,
+      2,
+      -1,
+      1
+     ],
+     "CORAL": [
+      8,
+      0,
+      -1,
+      1
+     ],
+     "DRIFT": [
+      9,
+      7,
+      0,
+      1
+     ],
+     "BONY PLATES": [
+      9,
+      1,
+      -1,
+      1
+     ],
+     "DANCE": [
+      6,
+      13,
+      1,
+      0
+     ],
+     "CAMOUFLAGE": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "ARMOR": [
+      4,
+      1,
+      1,
+      1
+     ],
+     "UPRIGHT": [
+      1,
+      10,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Deep, Dark Sea",
+    "question": "What does an anglerfish use to bring its prey closer in the dark?",
+    "answer": "A LURE",
+    "fact": "Tiny glowing bacteria live in the lure and make it shine.",
+    "words": [
+     "ANGLERFISH",
+     "GIANT SQUID",
+     "DARKNESS",
+     "PRESSURE",
+     "TRENCH",
+     "GULPER EEL",
+     "VIPERFISH",
+     "SUBMARINE",
+     "GLOW",
+     "BLOBFISH",
+     "COLD",
+     "SEAFLOOR"
+    ],
+    "n": 48,
+    "grid": [
+     "ALGULPEREELURG",
+     "EAPRESSUREFDYI",
+     "LDNSRBLDFUHAWA",
+     "SBGGBSLJJSQRTN",
+     "YEFGLOPRIMHKRT",
+     "SYANCEEFQSLNES",
+     "NUAFAQRAIBPENQ",
+     "UEBSLEEFMELSCU",
+     "YROMPOBJIUESHI",
+     "GGLIAOOPFSRYAD",
+     "IIVULRLRHNHLOS",
+     "EYABUPIEMILSFL",
+     "TGLOWONNCDSNTD",
+     "LZOHHNBCEIMGMO"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pos": {
+     "ANGLERFISH": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "GIANT SQUID": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "DARKNESS": [
+      1,
+      11,
+      1,
+      0
+     ],
+     "PRESSURE": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "TRENCH": [
+      3,
+      12,
+      1,
+      0
+     ],
+     "GULPER EEL": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "VIPERFISH": [
+      10,
+      2,
+      -1,
+      1
+     ],
+     "SUBMARINE": [
+      5,
+      0,
+      1,
+      1
+     ],
+     "GLOW": [
+      12,
+      1,
+      0,
+      1
+     ],
+     "BLOBFISH": [
+      11,
+      3,
+      -1,
+      1
+     ],
+     "COLD": [
+      5,
+      4,
+      -1,
+      1
+     ],
+     "SEAFLOOR": [
+      3,
+      0,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Jellyfish Bloom",
+    "question": "A jellyfish has no bones, no heart and no... what?",
+    "answer": "BRAIN",
+    "fact": "A simple net of nerves lets a jellyfish feel and move without a brain.",
+    "words": [
+     "BELL",
+     "STING",
+     "TENTACLES",
+     "DRIFT",
+     "MOON JELLY",
+     "PLANKTON",
+     "BLOOM",
+     "TIDE",
+     "GLOW",
+     "POLYP",
+     "OCEAN",
+     "GOOEY"
+    ],
+    "n": 49,
+    "grid": [
+     "BRTBELLPSAINEN",
+     "IGESGWYEETODCU",
+     "KONSGLBGGTIIGI",
+     "WOTNOLZLKTANIF",
+     "QEAPYNONOMOYGT",
+     "HYCYPTAWOCHLQN",
+     "FILSHLBIYNEYLG",
+     "CBENPCLWJVWAHX",
+     "RQSMOONJELLYNF",
+     "KLHDSEDFHPUSSE",
+     "NGORDNMXSTXLRC",
+     "ORTIOLYIUCOLFC",
+     "NZAFOIBLOOMNSN",
+     "CLSTVRTTWLCLTH"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      13
+     ]
+    ],
+    "pos": {
+     "BELL": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "STING": [
+      0,
+      8,
+      1,
+      1
+     ],
+     "TENTACLES": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "DRIFT": [
+      9,
+      3,
+      1,
+      0
+     ],
+     "MOON JELLY": [
+      8,
+      3,
+      0,
+      1
+     ],
+     "PLANKTON": [
+      7,
+      4,
+      -1,
+      1
+     ],
+     "BLOOM": [
+      12,
+      6,
+      0,
+      1
+     ],
+     "TIDE": [
+      3,
+      9,
+      -1,
+      1
+     ],
+     "GLOW": [
+      2,
+      4,
+      1,
+      1
+     ],
+     "POLYP": [
+      4,
+      3,
+      -1,
+      1
+     ],
+     "OCEAN": [
+      4,
+      8,
+      1,
+      1
+     ],
+     "GOOEY": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Crabs and Shells",
+    "question": "What does a hermit crab borrow to use as a home?",
+    "answer": "AN EMPTY SHELL",
+    "fact": "When a hermit crab grows, it must find a bigger shell and move in.",
+    "words": [
+     "LOBSTER",
+     "SHRIMP",
+     "BARNACLE",
+     "CLAM",
+     "OYSTER",
+     "MUSSEL",
+     "PINCERS",
+     "SCALLOP",
+     "TIDEPOOL",
+     "SEA URCHIN",
+     "PEARL",
+     "KELP"
+    ],
+    "n": 50,
+    "grid": [
+     "SASNBARNACLEEM",
+     "HMPETPYPEARLSH",
+     "REULALITNIBDDR",
+     "IEISIUUNAIPEEL",
+     "MTYLSHRSCLQTHI",
+     "PIIILECCEESAPW",
+     "RDFPLNLKHBRZWR",
+     "PENXWFWGOICSES",
+     "SPLBUHBLBENTUR",
+     "EOSCALLOPRSGYI",
+     "FOQTUUSCHYBRFN",
+     "ILTUFOLLORHVQC",
+     "GSRADRAAMOCERD",
+     "IYEYAHBMNLHEBY"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      13
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "pos": {
+     "LOBSTER": [
+      8,
+      7,
+      -1,
+      1
+     ],
+     "SHRIMP": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "BARNACLE": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "CLAM": [
+      10,
+      7,
+      1,
+      0
+     ],
+     "OYSTER": [
+      11,
+      8,
+      -1,
+      1
+     ],
+     "MUSSEL": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "PINCERS": [
+      1,
+      5,
+      1,
+      1
+     ],
+     "SCALLOP": [
+      9,
+      2,
+      0,
+      1
+     ],
+     "TIDEPOOL": [
+      4,
+      1,
+      1,
+      0
+     ],
+     "SEA URCHIN": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "PEARL": [
+      1,
+      7,
+      0,
+      1
+     ],
+     "KELP": [
+      6,
+      7,
+      -1,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "medium"
+ },
+ {
+  "name": "Rainforest",
+  "puzzles": [
+   {
+    "title": "Monkey Business",
+    "question": "Which monkey is one of the loudest land animals?",
+    "answer": "HOWLER",
+    "fact": "A howler monkey's call can be heard up to three miles away through the forest.",
+    "words": [
+     "SPIDER MONKEY",
+     "CAPUCHIN",
+     "TAMARIN",
+     "MARMOSET",
+     "SWING",
+     "BRANCH",
+     "TROOP",
+     "BANANA",
+     "CANOPY",
+     "VINES",
+     "TAIL",
+     "MACAQUE"
+    ],
+    "n": 51,
+    "grid": [
+     "HMCAPUCHINOWYG",
+     "LTAERMMHCRIENF",
+     "CATROOPEAQKIZY",
+     "LMTRMDWPNNWTOL",
+     "AAAVTOKVOSNZDE",
+     "KRIIIMSMPJRDUB",
+     "JILNLNREYREQPC",
+     "ANTOFEEETAADAZ",
+     "ARENDZYSBCSHIE",
+     "FIHIXTLNAABNYX",
+     "LAPBRABMIUNMAR",
+     "USBTJTCFAEWAWG",
+     "URBRANCHIGIYND",
+     "NGALFGNFUCYRGA"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "pos": {
+     "SPIDER MONKEY": [
+      11,
+      1,
+      -1,
+      1
+     ],
+     "CAPUCHIN": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "TAMARIN": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "MARMOSET": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "SWING": [
+      4,
+      9,
+      -1,
+      1
+     ],
+     "BRANCH": [
+      12,
+      2,
+      0,
+      1
+     ],
+     "TROOP": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "BANANA": [
+      8,
+      8,
+      1,
+      1
+     ],
+     "CANOPY": [
+      1,
+      8,
+      1,
+      0
+     ],
+     "VINES": [
+      4,
+      3,
+      1,
+      1
+     ],
+     "TAIL": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "MACAQUE": [
+      10,
+      7,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Slow Sloths",
+    "question": "What tiny green plant-like things grow in a sloth's fur?",
+    "answer": "ALGAE",
+    "fact": "The algae give the fur a green color that helps the sloth hide in the trees.",
+    "words": [
+     "SLOW",
+     "HANG",
+     "CLAWS",
+     "LEAVES",
+     "SLEEPY",
+     "THREE TOED",
+     "TREETOP",
+     "GREEN",
+     "MOTH",
+     "CANOPY",
+     "SMILE",
+     "UPSIDE DOWN"
+    ],
+    "n": 52,
+    "grid": [
+     "ALSGUAEWLDMSPV",
+     "HJMOPKFDEEKOUX",
+     "SLICSJDOJSAETU",
+     "KYLKIOTETLTVGH",
+     "RHEXDEINUEBOET",
+     "NTREETOPCEYGWS",
+     "QHSRDNPYKPIOIX",
+     "JEHEOMWIOYLPBV",
+     "FTNTWLNNNSAMEI",
+     "GASMNFAUCLAWSM",
+     "GRNBZCEHSTCYFP",
+     "ILEHANGPQKEWYB",
+     "DOEEDANTWLEMLN",
+     "UXQGNNENTIGAIO"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "pos": {
+     "SLOW": [
+      8,
+      9,
+      -1,
+      1
+     ],
+     "HANG": [
+      11,
+      3,
+      0,
+      1
+     ],
+     "CLAWS": [
+      9,
+      8,
+      0,
+      1
+     ],
+     "LEAVES": [
+      0,
+      8,
+      1,
+      1
+     ],
+     "SLEEPY": [
+      2,
+      9,
+      1,
+      0
+     ],
+     "THREE TOED": [
+      8,
+      1,
+      -1,
+      1
+     ],
+     "TREETOP": [
+      5,
+      1,
+      0,
+      1
+     ],
+     "GREEN": [
+      9,
+      0,
+      1,
+      1
+     ],
+     "MOTH": [
+      0,
+      10,
+      1,
+      1
+     ],
+     "CANOPY": [
+      10,
+      5,
+      -1,
+      1
+     ],
+     "SMILE": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "UPSIDE DOWN": [
+      0,
+      4,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Colorful Frogs",
+    "question": "Where does a poison dart frog carry its tadpoles?",
+    "answer": "ON ITS BACK",
+    "fact": "The parent carries the tadpoles to small pools of water, often high up in plants.",
+    "words": [
+     "POISON",
+     "DART",
+     "BRIGHT",
+     "COLORS",
+     "TADPOLE",
+     "TREE FROG",
+     "STICKY",
+     "TOES",
+     "WARNING",
+     "RAIN",
+     "BROMELIAD",
+     "SKIN"
+    ],
+    "n": 53,
+    "grid": [
+     "WARNINGOBNIPGT",
+     "SSTICKYBRACOKQ",
+     "DTMASOTAOCRIOR",
+     "AUAEWHEFMFYSJO",
+     "RRODGOPLEEFOZR",
+     "TTAIPDYELPRNLF",
+     "NNRIJOROIJCETZ",
+     "QBJUNTLWAHSAYI",
+     "AGYUCFLEDIGTOO",
+     "WIYLWOOTXIZCEF",
+     "SOSTOALTSKINST",
+     "RDUONNDOYJBHWK",
+     "IQTPMEBCRWTLNT",
+     "FZBFOQIFYSVLCD"
+    ],
+    "secret": [
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    "pos": {
+     "POISON": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "DART": [
+      2,
+      0,
+      1,
+      0
+     ],
+     "BRIGHT": [
+      7,
+      1,
+      -1,
+      1
+     ],
+     "COLORS": [
+      8,
+      4,
+      1,
+      1
+     ],
+     "TADPOLE": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "TREE FROG": [
+      7,
+      5,
+      -1,
+      1
+     ],
+     "STICKY": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "TOES": [
+      5,
+      1,
+      -1,
+      1
+     ],
+     "WARNING": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "RAIN": [
+      4,
+      1,
+      1,
+      1
+     ],
+     "BROMELIAD": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "SKIN": [
+      10,
+      8,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Beautiful Birds",
+    "question": "What does a toucan's big beak help it lose on a hot day?",
+    "answer": "HEAT",
+    "fact": "More blood flows to the beak when a toucan is hot, and the heat escapes into the air.",
+    "words": [
+     "TOUCAN",
+     "MACAW",
+     "PARROT",
+     "COCKATOO",
+     "BEAK",
+     "PLUMAGE",
+     "SCARLET",
+     "SQUAWK",
+     "NUTS",
+     "TALK",
+     "FRUIT",
+     "HOATZIN"
+    ],
+    "n": 54,
+    "grid": [
+     "HHEATPTPTEEUUW",
+     "TOUCANLEAFRUIT",
+     "SAOTLGLUERRNJM",
+     "TTBPKRVAMXRZDA",
+     "BZTEAGPUMAHOSC",
+     "AIICAFRQPYGATA",
+     "ENSAIKSSFIDEIW",
+     "PGGLMUTMHNFZNP",
+     "KGSHPUAJRMYXKO",
+     "PLOLNRNLJTIWZQ",
+     "NTDEKECOCKATOO",
+     "CHCEEANPCUEOCB",
+     "VWWKLNBWQROSOK",
+     "LNFICDMSDSCTLM"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "pos": {
+     "TOUCAN": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "MACAW": [
+      2,
+      13,
+      1,
+      0
+     ],
+     "PARROT": [
+      0,
+      7,
+      1,
+      1
+     ],
+     "COCKATOO": [
+      10,
+      6,
+      0,
+      1
+     ],
+     "BEAK": [
+      3,
+      2,
+      1,
+      1
+     ],
+     "PLUMAGE": [
+      0,
+      5,
+      1,
+      1
+     ],
+     "SCARLET": [
+      6,
+      2,
+      -1,
+      1
+     ],
+     "SQUAWK": [
+      13,
+      7,
+      -1,
+      1
+     ],
+     "NUTS": [
+      9,
+      4,
+      -1,
+      1
+     ],
+     "TALK": [
+      0,
+      4,
+      1,
+      0
+     ],
+     "FRUIT": [
+      1,
+      9,
+      0,
+      1
+     ],
+     "HOATZIN": [
+      0,
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Slithering Snakes",
+    "question": "What does a snake flick in and out to pick up smells?",
+    "answer": "ITS TONGUE",
+    "fact": "The tongue carries smells to a special sensor in the roof of the snake's mouth.",
+    "words": [
+     "ANACONDA",
+     "BOA",
+     "PYTHON",
+     "VIPER",
+     "COIL",
+     "SCALES",
+     "FANGS",
+     "SQUEEZE",
+     "VENOM",
+     "SLITHER",
+     "MOLT",
+     "EMERALD"
+    ],
+    "n": 55,
+    "grid": [
+     "BIANACONDARTST",
+     "TOOSVENOMERNLG",
+     "UEAQPGIZPEDOGH",
+     "RKEURQSIHUMLEM",
+     "ESLEELVTGUXMIE",
+     "SADEKMIPPYTHON",
+     "YDUZNLEYTOSEOE",
+     "FPHESCERQLLITO",
+     "OCTZPWSMAMKGCT",
+     "SONMAPCZFLIBOP",
+     "BJAEIOAWHADEIN",
+     "EHMDMHLHRTNLLI",
+     "YELVTNECJOUGDO",
+     "PNWOSNSIRUWNSO"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      13
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pos": {
+     "ANACONDA": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "BOA": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "PYTHON": [
+      5,
+      8,
+      0,
+      1
+     ],
+     "VIPER": [
+      4,
+      6,
+      -1,
+      1
+     ],
+     "COIL": [
+      8,
+      12,
+      1,
+      0
+     ],
+     "SCALES": [
+      8,
+      6,
+      1,
+      0
+     ],
+     "FANGS": [
+      9,
+      8,
+      1,
+      1
+     ],
+     "SQUEEZE": [
+      1,
+      3,
+      1,
+      0
+     ],
+     "VENOM": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "SLITHER": [
+      7,
+      4,
+      -1,
+      1
+     ],
+     "MOLT": [
+      3,
+      10,
+      -1,
+      1
+     ],
+     "EMERALD": [
+      4,
+      4,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Jungle Cats",
+    "question": "What is a jaguar with black fur often called?",
+    "answer": "BLACK PANTHER",
+    "fact": "A black panther is a jaguar or a leopard with very dark fur. Its spots are still there!",
+    "words": [
+     "JAGUAR",
+     "OCELOT",
+     "MARGAY",
+     "ROSETTES",
+     "SWIMMER",
+     "STEALTH",
+     "NIGHT",
+     "JAWS",
+     "PROWL",
+     "CLIMB",
+     "WHISKERS",
+     "AMAZON"
+    ],
+    "n": 56,
+    "grid": [
+     "BLCLIMBASCTPKP",
+     "ANATSHEERHERUR",
+     "GFGMLTTYGFQOJC",
+     "GDCIATEICUPWUW",
+     "IETKEZNARAGLOH",
+     "DTSSLIOALACHCI",
+     "ILOEBSUNWTRRES",
+     "PRIURGTEXGHALK",
+     "JTWIAALDFTDKOE",
+     "RACJIOGIHRZYTR",
+     "SDWZBBMARGAYLS",
+     "OAQSANNUVNUQCD",
+     "TFJCOBEUNRXFUR",
+     "PIOHIOVSWIMMER"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    "pos": {
+     "JAGUAR": [
+      9,
+      3,
+      -1,
+      1
+     ],
+     "OCELOT": [
+      4,
+      12,
+      1,
+      0
+     ],
+     "MARGAY": [
+      10,
+      6,
+      0,
+      1
+     ],
+     "ROSETTES": [
+      7,
+      1,
+      -1,
+      1
+     ],
+     "SWIMMER": [
+      13,
+      7,
+      0,
+      1
+     ],
+     "STEALTH": [
+      1,
+      4,
+      1,
+      1
+     ],
+     "NIGHT": [
+      4,
+      6,
+      -1,
+      1
+     ],
+     "JAWS": [
+      8,
+      0,
+      1,
+      1
+     ],
+     "PROWL": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "CLIMB": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "WHISKERS": [
+      3,
+      13,
+      1,
+      0
+     ],
+     "AMAZON": [
+      1,
+      2,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Great Apes and Gibbons",
+    "question": "The word orangutan means \"person of the...\" what?",
+    "answer": "FOREST",
+    "fact": "The name comes from the Malay words orang (person) and hutan (forest).",
+    "words": [
+     "GORILLA",
+     "CHIMPANZEE",
+     "ORANGUTAN",
+     "BONOBO",
+     "GIBBON",
+     "SILVERBACK",
+     "TOOLS",
+     "NEST",
+     "KNUCKLES",
+     "INFANT",
+     "CLEVER",
+     "GROOM"
+    ],
+    "n": 57,
+    "grid": [
+     "CFOKNUCKLESORE",
+     "SHINFANTTOBSKO",
+     "GPICNESTSOLCQR",
+     "RCIMEDQNNOAMVA",
+     "OULOPWPOOBNHSN",
+     "OYAEOABTRBDWBG",
+     "MWGOVHNEGBTTSU",
+     "LGWOQEVZLLTNRT",
+     "LIRSRLRDEKYGIA",
+     "WHJWIIEGDEPIDN",
+     "HXASEKLRLGVBIS",
+     "DLNWHBELBKLBTP",
+     "OLRURDOTAJWONL",
+     "YMSUKSCPSBUNXM"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    "pos": {
+     "GORILLA": [
+      6,
+      2,
+      1,
+      1
+     ],
+     "CHIMPANZEE": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "ORANGUTAN": [
+      1,
+      13,
+      1,
+      0
+     ],
+     "BONOBO": [
+      5,
+      6,
+      -1,
+      1
+     ],
+     "GIBBON": [
+      8,
+      11,
+      1,
+      0
+     ],
+     "SILVERBACK": [
+      10,
+      3,
+      -1,
+      1
+     ],
+     "TOOLS": [
+      5,
+      7,
+      -1,
+      1
+     ],
+     "NEST": [
+      2,
+      4,
+      0,
+      1
+     ],
+     "KNUCKLES": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "INFANT": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "CLEVER": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "GROOM": [
+      2,
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Jungle Bugs",
+    "question": "Leafcutter ants use leaves to grow their food. What do they grow?",
+    "answer": "FUNGUS",
+    "fact": "The ants chew the leaves into a paste and grow a fungus garden on it.",
+    "words": [
+     "LEAFCUTTER",
+     "ARMY ANT",
+     "MANTIS",
+     "STICK INSECT",
+     "KATYDID",
+     "HERCULES",
+     "BEETLE",
+     "BLUE MORPHO",
+     "CICADA",
+     "TERMITE",
+     "WASP",
+     "MOSQUITO"
+    ],
+    "n": 58,
+    "grid": [
+     "BFUSTICKINSECT",
+     "LNMANTISGECUKS",
+     "UEYJUBZSTNIPAF",
+     "EIAPIAEITACFTO",
+     "MTTFWSMEOOASYI",
+     "OCAXCRACTSDLDN",
+     "RHSCEUERELAHIS",
+     "PGCTFNTLMPEODZ",
+     "HMBRMEUTSYUSEP",
+     "OMOGKCPAEBASHS",
+     "PEEIRNWUJRTNSR",
+     "LIVERQHKNSUSTM",
+     "MFHYMOSQUITOSE",
+     "RMUOAYPEIUTOSN"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    "pos": {
+     "LEAFCUTTER": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "ARMY ANT": [
+      5,
+      6,
+      1,
+      1
+     ],
+     "MANTIS": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "STICK INSECT": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "KATYDID": [
+      1,
+      12,
+      1,
+      0
+     ],
+     "HERCULES": [
+      12,
+      2,
+      -1,
+      1
+     ],
+     "BEETLE": [
+      2,
+      5,
+      1,
+      1
+     ],
+     "BLUE MORPHO": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "CICADA": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "TERMITE": [
+      7,
+      3,
+      -1,
+      1
+     ],
+     "WASP": [
+      10,
+      6,
+      -1,
+      1
+     ],
+     "MOSQUITO": [
+      12,
+      4,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "On the Forest Floor",
+    "question": "Which animal is the largest rodent in the world?",
+    "answer": "CAPYBARA",
+    "fact": "An adult capybara can weigh more than 100 pounds, and it is a great swimmer.",
+    "words": [
+     "TAPIR",
+     "ANTEATER",
+     "ARMADILLO",
+     "PECCARY",
+     "AGOUTI",
+     "OKAPI",
+     "COATI",
+     "CASSOWARY",
+     "TERMITES",
+     "LEAF LITTER",
+     "ROOTS",
+     "MUSHROOM"
+    ],
+    "n": 59,
+    "grid": [
+     "CCASSOWARYRAPM",
+     "AYPECCARYEABAU",
+     "RNCOATIATYRANS",
+     "WSTEIMITISMAZH",
+     "QAOEEIIFEGAPNR",
+     "GNGSALCTKFDSSO",
+     "JLSOFTIIWNIOIO",
+     "FFQAUMEYIWLIOM",
+     "OLETRTERLRLAWT",
+     "KLREDIIRICOBXU",
+     "AFTOWLIPTRYMQO",
+     "PODJOYAHFMTOIG",
+     "IPIENTDARYIILE",
+     "DOACIOSBFTRTVE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    "pos": {
+     "TAPIR": [
+      12,
+      5,
+      -1,
+      1
+     ],
+     "ANTEATER": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "ARMADILLO": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "PECCARY": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "AGOUTI": [
+      4,
+      1,
+      1,
+      1
+     ],
+     "OKAPI": [
+      8,
+      0,
+      1,
+      0
+     ],
+     "COATI": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "CASSOWARY": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "TERMITES": [
+      10,
+      2,
+      -1,
+      1
+     ],
+     "LEAF LITTER": [
+      9,
+      1,
+      -1,
+      1
+     ],
+     "ROOTS": [
+      9,
+      2,
+      1,
+      1
+     ],
+     "MUSHROOM": [
+      0,
+      13,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Lizard Land",
+    "question": "How can a chameleon move its two eyes?",
+    "answer": "SEPARATELY",
+    "fact": "One eye can look forward while the other looks behind.",
+    "words": [
+     "IGUANA",
+     "GECKO",
+     "CHAMELEON",
+     "TONGUE",
+     "BASILISK",
+     "ANOLE",
+     "SKINK",
+     "SCALES",
+     "CRESTED",
+     "COLORS",
+     "BRANCH",
+     "TAIL"
+    ],
+    "n": 60,
+    "grid": [
+     "SECRESTEDBPSAR",
+     "ATGELAYLXAMCUA",
+     "ESTENAILDSIANP",
+     "REWACAAIRIELJT",
+     "YEUNTKDYRLBEVA",
+     "CGQQANOICISSTN",
+     "IHTTGTHSPSCSAO",
+     "DLAOMCHILKPPTL",
+     "IYLMNRSKINKWCE",
+     "BIGAEGSCOLORSR",
+     "YGRHULUNCXNFQM",
+     "OBHTTEEEFVKWLI",
+     "LKREERTOEDNCOA",
+     "ASLVZUXLNRNTOD"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    "pos": {
+     "IGUANA": [
+      6,
+      0,
+      -1,
+      1
+     ],
+     "GECKO": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "CHAMELEON": [
+      5,
+      0,
+      1,
+      1
+     ],
+     "TONGUE": [
+      6,
+      2,
+      1,
+      1
+     ],
+     "BASILISK": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "ANOLE": [
+      4,
+      13,
+      1,
+      0
+     ],
+     "SKINK": [
+      8,
+      6,
+      0,
+      1
+     ],
+     "SCALES": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "CRESTED": [
+      0,
+      2,
+      0,
+      1
+     ],
+     "COLORS": [
+      9,
+      7,
+      0,
+      1
+     ],
+     "BRANCH": [
+      11,
+      1,
+      -1,
+      1
+     ],
+     "TAIL": [
+      4,
+      4,
+      -1,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "medium"
+ },
+ {
+  "name": "Desert",
+  "puzzles": [
+   {
+    "title": "Camel Caravan",
+    "question": "What does a camel store in its hump?",
+    "answer": "FAT",
+    "fact": "The hump holds fat, not water. The camel uses the fat when there is little food.",
+    "words": [
+     "HUMP",
+     "DROMEDARY",
+     "BACTRIAN",
+     "CARAVAN",
+     "SAND",
+     "DUNE",
+     "EYELASHES",
+     "THIRSTY",
+     "OASIS",
+     "SPIT",
+     "NOMAD",
+     "SADDLE"
+    ],
+    "n": 61,
+    "grid": [
+     "FHUMPATXSNKHZE",
+     "THIRSTYRTADONT",
+     "RPTELGAILCDUCS",
+     "DDBNSOLZIODDNN",
+     "SDROMEDARYVALR",
+     "ETOMPEPHFTIRAE",
+     "TPEAENYURRYWMC",
+     "NVEDBWSETEAFZA",
+     "OAMUSIVCLMUMPR",
+     "IAAESAAFSAUSPA",
+     "QMLASBNRMASWGV",
+     "GIOBPFGDTXFHWA",
+     "SWRLISTHFFFIEN",
+     "GTFETEXEWELTPS"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "pos": {
+     "HUMP": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "DROMEDARY": [
+      4,
+      1,
+      0,
+      1
+     ],
+     "BACTRIAN": [
+      10,
+      5,
+      -1,
+      1
+     ],
+     "CARAVAN": [
+      6,
+      13,
+      1,
+      0
+     ],
+     "SAND": [
+      8,
+      4,
+      1,
+      1
+     ],
+     "DUNE": [
+      3,
+      10,
+      -1,
+      1
+     ],
+     "EYELASHES": [
+      5,
+      5,
+      1,
+      1
+     ],
+     "THIRSTY": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "OASIS": [
+      11,
+      2,
+      -1,
+      1
+     ],
+     "SPIT": [
+      10,
+      4,
+      1,
+      0
+     ],
+     "NOMAD": [
+      3,
+      3,
+      1,
+      0
+     ],
+     "SADDLE": [
+      0,
+      8,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Scorpion Secrets",
+    "question": "What do scorpions do under ultraviolet light?",
+    "answer": "THEY GLOW",
+    "fact": "Scorpions shine blue-green under ultraviolet light. Scientists are still studying why.",
+    "words": [
+     "PINCERS",
+     "STINGER",
+     "VENOM",
+     "TAIL",
+     "ARACHNID",
+     "EIGHT LEGS",
+     "NIGHT",
+     "BURROW",
+     "CRICKET",
+     "ARMOR",
+     "SAND",
+     "ROCKS"
+    ],
+    "n": 62,
+    "grid": [
+     "RTHEEVENOMRYGA",
+     "OLCDITAILEOWBR",
+     "CYNRNGMWGXSRTA",
+     "KAFBISHNSHOLIC",
+     "SBAFDCITWBRHRH",
+     "JUMLBTKPLTVSON",
+     "DRAYSNTEOEPSRI",
+     "NRWXAYRBTDGSAD",
+     "EOODSRSCWLTSER",
+     "CWFYTEMVDLHRLA",
+     "VYUHRBKOTAAIHO",
+     "DTGEWGNGROCWFL",
+     "NISEBUGHTFOAPO",
+     "NCFEBKFPINCERS"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    "pos": {
+     "PINCERS": [
+      13,
+      7,
+      0,
+      1
+     ],
+     "STINGER": [
+      6,
+      4,
+      -1,
+      1
+     ],
+     "VENOM": [
+      0,
+      5,
+      0,
+      1
+     ],
+     "TAIL": [
+      1,
+      5,
+      0,
+      1
+     ],
+     "ARACHNID": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "EIGHT LEGS": [
+      0,
+      3,
+      1,
+      1
+     ],
+     "NIGHT": [
+      13,
+      0,
+      -1,
+      1
+     ],
+     "BURROW": [
+      4,
+      1,
+      1,
+      0
+     ],
+     "CRICKET": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "ARMOR": [
+      7,
+      4,
+      1,
+      1
+     ],
+     "SAND": [
+      4,
+      0,
+      -1,
+      1
+     ],
+     "ROCKS": [
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Rattlesnakes",
+    "question": "What helps a rattlesnake sense warm animals in the dark?",
+    "answer": "HEAT PITS",
+    "fact": "Two small pits between the eyes and nostrils sense the heat of a warm body.",
+    "words": [
+     "DIAMONDBACK",
+     "SIDEWINDER",
+     "RATTLE",
+     "FANGS",
+     "COIL",
+     "STRIKE",
+     "HISS",
+     "SCALES",
+     "DESERT",
+     "VENOM",
+     "BUZZ",
+     "CACTUS"
+    ],
+    "n": 63,
+    "grid": [
+     "HEHASIDEWINDER",
+     "STPIITISGGZFEN",
+     "CPILSLACZZQKTD",
+     "APDNVSMIUAIANH",
+     "LGRTELOBRRCFFH",
+     "ETYRNNNWTALOAS",
+     "SMUGONDSCQTSIM",
+     "XCDSMSBEWAGTYG",
+     "WSZIHIAHONCYLI",
+     "DESERTCRAVRTME",
+     "DSUCQAKFVFGEUW",
+     "RLBGMOLHVEOIGS",
+     "EQGIAFSSREPFOO",
+     "COILHKRINUEWRE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pos": {
+     "DIAMONDBACK": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "SIDEWINDER": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "RATTLE": [
+      4,
+      8,
+      1,
+      1
+     ],
+     "FANGS": [
+      10,
+      7,
+      -1,
+      1
+     ],
+     "COIL": [
+      13,
+      0,
+      0,
+      1
+     ],
+     "STRIKE": [
+      6,
+      7,
+      -1,
+      1
+     ],
+     "HISS": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "SCALES": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "DESERT": [
+      9,
+      0,
+      0,
+      1
+     ],
+     "VENOM": [
+      3,
+      4,
+      1,
+      0
+     ],
+     "BUZZ": [
+      4,
+      7,
+      -1,
+      1
+     ],
+     "CACTUS": [
+      6,
+      8,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Fennec Foxes",
+    "question": "Which big body parts help a fennec fox cool off?",
+    "answer": "ITS EARS",
+    "fact": "Heat leaves the body through the huge ears. They also help the fox hear bugs under the sand.",
+    "words": [
+     "FENNEC",
+     "CREAM",
+     "FUR",
+     "DEN",
+     "SAND",
+     "PAWS",
+     "TINY",
+     "NIGHT",
+     "SAHARA",
+     "LEAP",
+     "INSECTS",
+     "SMALLEST"
+    ],
+    "n": 64,
+    "grid": [
+     "IITSMNEADPRSSU",
+     "NKNALGIEEASAEA",
+     "MLESYJOGNWJHTU",
+     "ERENEISLHSLASL",
+     "CTIAACYNATDRTA",
+     "ETAIPBTATIGABR",
+     "YEOLHTDSOURQOU",
+     "GVGYMYEEFXSAND",
+     "AEEAHLULEGIFUR",
+     "IWITLXSZLFNETP",
+     "FWWALPUPFENNEC",
+     "FWMATLSLNNWUEZ",
+     "ESDUOENRUPOWER",
+     "SQFGILBCRVFEFS"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ]
+    ],
+    "pos": {
+     "FENNEC": [
+      10,
+      8,
+      0,
+      1
+     ],
+     "CREAM": [
+      4,
+      0,
+      -1,
+      1
+     ],
+     "FUR": [
+      8,
+      11,
+      0,
+      1
+     ],
+     "DEN": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "SAND": [
+      7,
+      10,
+      0,
+      1
+     ],
+     "PAWS": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "TINY": [
+      5,
+      1,
+      -1,
+      1
+     ],
+     "NIGHT": [
+      0,
+      5,
+      1,
+      1
+     ],
+     "SAHARA": [
+      0,
+      11,
+      1,
+      0
+     ],
+     "LEAP": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "INSECTS": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "SMALLEST": [
+      12,
+      1,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Desert Birds",
+    "question": "The speedy roadrunner belongs to which bird family?",
+    "answer": "CUCKOO",
+    "fact": "Roadrunners are ground cuckoos. They can run about 20 miles per hour.",
+    "words": [
+     "ROADRUNNER",
+     "CACTUS WREN",
+     "ELF OWL",
+     "HAWK",
+     "QUAIL",
+     "VULTURE",
+     "FALCON",
+     "SANDGROUSE",
+     "NEST",
+     "THORNS",
+     "SWOOP",
+     "SONG"
+    ],
+    "n": 65,
+    "grid": [
+     "CROADRUNNERUCF",
+     "KOCOELFOWLELHA",
+     "KOAEPMMGERIDAL",
+     "BNCSMRNYUAAEWC",
+     "MUTNAODTUIZTKO",
+     "CPUESNLQSWOOPN",
+     "TFSECUDTTKXWPS",
+     "ROWUVRUGHZYMEN",
+     "RERMETNGRORSYQ",
+     "XJEUOHUENORWRQ",
+     "IDNYNETNSIUNRD",
+     "ISCDDRIOWTPSSB",
+     "LHBNUSZHOTWHEJ",
+     "GVALNSOIMDLEFO"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "pos": {
+     "ROADRUNNER": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "CACTUS WREN": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "ELF OWL": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "HAWK": [
+      1,
+      12,
+      1,
+      0
+     ],
+     "QUAIL": [
+      5,
+      7,
+      -1,
+      1
+     ],
+     "VULTURE": [
+      7,
+      4,
+      -1,
+      1
+     ],
+     "FALCON": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "SANDGROUSE": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "NEST": [
+      8,
+      6,
+      1,
+      1
+     ],
+     "THORNS": [
+      6,
+      7,
+      1,
+      1
+     ],
+     "SWOOP": [
+      5,
+      8,
+      0,
+      1
+     ],
+     "SONG": [
+      5,
+      4,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Desert Reptiles",
+    "question": "What can some horned lizards squirt from their eyes to scare enemies?",
+    "answer": "BLOOD",
+    "fact": "The blood tastes bad to coyotes and dogs, so they often leave the lizard alone.",
+    "words": [
+     "GILA MONSTER",
+     "THORNY DEVIL",
+     "HORNED LIZARD",
+     "TORTOISE",
+     "GECKO",
+     "MONITOR",
+     "CHUCKWALLA",
+     "SPIKES",
+     "BASK",
+     "SKINK",
+     "SHADE",
+     "CREVICE"
+    ],
+    "n": 66,
+    "grid": [
+     "BTHORNYDEVILLM",
+     "OOGDCBSSTSIOMO",
+     "WYILUHIPIBMODN",
+     "VHLCFOUSIOARCI",
+     "SQAYTRRCKKASWT",
+     "KTMRTLDCKZESKO",
+     "IWOGDZEFIWHSBR",
+     "NTNEUGDLSHADEI",
+     "KGSSFODOZZOLFE",
+     "EETEREOZTLDWLP",
+     "ANEGNEFWDFLYNA",
+     "OSRRGTUHDENOEE",
+     "FEOIHYGUEECLIZ",
+     "RHWKTBKCREVICE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "pos": {
+     "GILA MONSTER": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "THORNY DEVIL": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "HORNED LIZARD": [
+      13,
+      1,
+      -1,
+      1
+     ],
+     "TORTOISE": [
+      7,
+      1,
+      -1,
+      1
+     ],
+     "GECKO": [
+      7,
+      5,
+      -1,
+      1
+     ],
+     "MONITOR": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "CHUCKWALLA": [
+      1,
+      4,
+      1,
+      1
+     ],
+     "SPIKES": [
+      1,
+      6,
+      1,
+      1
+     ],
+     "BASK": [
+      2,
+      9,
+      1,
+      1
+     ],
+     "SKINK": [
+      4,
+      0,
+      1,
+      0
+     ],
+     "SHADE": [
+      7,
+      8,
+      0,
+      1
+     ],
+     "CREVICE": [
+      13,
+      7,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Outback Animals",
+    "question": "What is a baby kangaroo called?",
+    "answer": "JOEY",
+    "fact": "A newborn joey is about as big as a jelly bean. It grows inside its mother's pouch.",
+    "words": [
+     "KANGAROO",
+     "WALLABY",
+     "POUCH",
+     "EMU",
+     "DINGO",
+     "BILBY",
+     "OUTBACK",
+     "HOP",
+     "WOMBAT",
+     "KALUTA",
+     "BOOMER",
+     "ECHIDNA"
+    ],
+    "n": 67,
+    "grid": [
+     "JOEOKANGAROOPE",
+     "HYUMTFVAAYEDON",
+     "OASTUDRDBCCMUL",
+     "PBCMBWIAGYHLCT",
+     "DINGOALKBLIBHA",
+     "RRIFTLCLECDDQA",
+     "BTIUALIKEDNULM",
+     "IYLWOBBFWRADAT",
+     "BASYJEOGIONTIA",
+     "KOTEEFILRNFFSS",
+     "ECOFSWLKUMVGUY",
+     "NFNMKFIWOMBATS",
+     "NIYGEYOWEPHZTA",
+     "YBOYERTHMHPQIR"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "pos": {
+     "KANGAROO": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "WALLABY": [
+      7,
+      3,
+      -1,
+      1
+     ],
+     "POUCH": [
+      0,
+      12,
+      1,
+      0
+     ],
+     "EMU": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "DINGO": [
+      4,
+      0,
+      0,
+      1
+     ],
+     "BILBY": [
+      7,
+      5,
+      -1,
+      1
+     ],
+     "OUTBACK": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "HOP": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "WOMBAT": [
+      11,
+      7,
+      0,
+      1
+     ],
+     "KALUTA": [
+      9,
+      0,
+      -1,
+      1
+     ],
+     "BOOMER": [
+      8,
+      0,
+      1,
+      1
+     ],
+     "ECHIDNA": [
+      1,
+      10,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Desert Hoppers",
+    "question": "What may a kangaroo rat never need to drink?",
+    "answer": "WATER",
+    "fact": "It gets nearly all its water from the seeds it eats.",
+    "words": [
+     "JERBOA",
+     "KANGAROO RAT",
+     "GERBIL",
+     "SEEDS",
+     "BURROW",
+     "HOP",
+     "WHISKERS",
+     "PRAIRIE DOG",
+     "TUNNEL",
+     "PACKRAT",
+     "CHEEKS",
+     "NIGHT"
+    ],
+    "n": 68,
+    "grid": [
+     "PWKATUNNELTWER",
+     "RSRATARPNNORMT",
+     "AECQNPERLRLSHG",
+     "IENHHGENRLRGEE",
+     "RDJAEDAUVEIMMR",
+     "ISPEUEBRKNJPHB",
+     "EVEARTKSONYYLI",
+     "DGCOPBISEOSDYL",
+     "OUFNLHOZULRHOP",
+     "GJTTWCDALSJALH",
+     "NBGCBEMAAEGBTR",
+     "TMUKCOKJFUSQAT",
+     "ARPACKRATYSUST",
+     "OSNMXRFRQTMTVS"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ]
+    ],
+    "pos": {
+     "JERBOA": [
+      4,
+      2,
+      1,
+      1
+     ],
+     "KANGAROO RAT": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "GERBIL": [
+      2,
+      13,
+      1,
+      0
+     ],
+     "SEEDS": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "BURROW": [
+      5,
+      6,
+      -1,
+      1
+     ],
+     "HOP": [
+      8,
+      11,
+      0,
+      1
+     ],
+     "WHISKERS": [
+      9,
+      4,
+      -1,
+      1
+     ],
+     "PRAIRIE DOG": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "TUNNEL": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "PACKRAT": [
+      12,
+      2,
+      0,
+      1
+     ],
+     "CHEEKS": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "NIGHT": [
+      5,
+      9,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Cactus Visitors",
+    "question": "What does a cactus have that are really changed leaves?",
+    "answer": "SPINES",
+    "fact": "Spines protect the cactus, give a little shade and help it save water.",
+    "words": [
+     "SAGUARO",
+     "FLOWER",
+     "BAT",
+     "NECTAR",
+     "WOODPECKER",
+     "PRICKLY PEAR",
+     "JAVELINA",
+     "BEES",
+     "FRUIT",
+     "ROOTS",
+     "RAIN",
+     "STEM"
+    ],
+    "n": 69,
+    "grid": [
+     "SPJWSAGUAROIRS",
+     "FNAROESVIAQAEO",
+     "RNVGAOHFKIEEAX",
+     "UTEIGIDPDPBTMA",
+     "IILCZFNPYOXDSL",
+     "TWIZTLMLEOSYEL",
+     "CLNTLAKFOCRQHR",
+     "EKALGCRDLEKOIO",
+     "OXGHITYAWNNEOA",
+     "QATRYOROMSPERF",
+     "SEPFALLVCTSONB",
+     "WNMREFIOMEIRNW",
+     "IOCIIBATVMELLX",
+     "ROOTSRNMEHBQAR"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      6
+     ]
+    ],
+    "pos": {
+     "SAGUARO": [
+      0,
+      4,
+      0,
+      1
+     ],
+     "FLOWER": [
+      11,
+      5,
+      -1,
+      1
+     ],
+     "BAT": [
+      12,
+      5,
+      0,
+      1
+     ],
+     "NECTAR": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "WOODPECKER": [
+      0,
+      3,
+      1,
+      1
+     ],
+     "PRICKLY PEAR": [
+      10,
+      2,
+      -1,
+      1
+     ],
+     "JAVELINA": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "BEES": [
+      3,
+      10,
+      -1,
+      1
+     ],
+     "FRUIT": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "ROOTS": [
+      13,
+      0,
+      0,
+      1
+     ],
+     "RAIN": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "STEM": [
+      9,
+      9,
+      1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Beat the Heat",
+    "question": "Many desert animals sleep all day. What is an animal that is active at night?",
+    "answer": "NOCTURNAL",
+    "fact": "Nights in the desert are much cooler, so it is a good time to look for food.",
+    "words": [
+     "SHADE",
+     "PANT",
+     "BURROW",
+     "DAWN",
+     "DUSK",
+     "SLEEP",
+     "BIG EARS",
+     "TUNNEL",
+     "WATER",
+     "EVENING",
+     "ESTIVATE",
+     "HIDE"
+    ],
+    "n": 70,
+    "grid": [
+     "NEOWATERCDBTUS",
+     "RNSALPFRMAIPEH",
+     "RCCTEHIDEWGNSA",
+     "BRJEIFREVNEPUD",
+     "HLLSWVGZJYAILE",
+     "GSEONTAPAPREBE",
+     "CSNZOBUTAPSGGS",
+     "BDBKMHRNENNSRC",
+     "YOSOYNNINITEFJ",
+     "SUDTNELUNENIXS",
+     "DTWFBXAEBCLYDN",
+     "AYOABYVZORHIAF",
+     "GOZEUEUMDAYLTY",
+     "BURROWWENINHEB"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ]
+    ],
+    "pos": {
+     "SHADE": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "PANT": [
+      5,
+      7,
+      1,
+      1
+     ],
+     "BURROW": [
+      13,
+      0,
+      0,
+      1
+     ],
+     "DAWN": [
+      0,
+      9,
+      1,
+      0
+     ],
+     "DUSK": [
+      10,
+      0,
+      -1,
+      1
+     ],
+     "SLEEP": [
+      5,
+      1,
+      -1,
+      1
+     ],
+     "BIG EARS": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "TUNNEL": [
+      5,
+      5,
+      1,
+      1
+     ],
+     "WATER": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "EVENING": [
+      12,
+      5,
+      -1,
+      1
+     ],
+     "ESTIVATE": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "HIDE": [
+      2,
+      5,
+      0,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "medium"
+ },
+ {
+  "name": "Ice and Snow",
+  "puzzles": [
+   {
+    "title": "Polar Bears",
+    "question": "What color is a polar bear's skin under its fur?",
+    "answer": "BLACK",
+    "fact": "The skin is black, and each hair is see-through. Together they look white.",
+    "words": [
+     "ARCTIC",
+     "SEA ICE",
+     "SEAL",
+     "CUBS",
+     "WHITE",
+     "FUR",
+     "PAWS",
+     "SWIMMER",
+     "BLIZZARD",
+     "DEN",
+     "HUNTER",
+     "BLUBBER",
+     "SNOW",
+     "FREEZING"
+    ],
+    "n": 71,
+    "grid": [
+     "BNEDLECIAESEALA",
+     "WBLIZZARDCSKYRP",
+     "SORSRKBJXFWBXYA",
+     "HANEBERTTRIBRGW",
+     "FMRSQEBPGMMUIVS",
+     "HECCTYQBILMUNEP",
+     "HPENTNUFUNEBNTB",
+     "TEUMJIRJQLRZLIR",
+     "NHOKDECBUNBAHHT",
+     "LRDGESNACYDVGWU",
+     "JJPZOEIGTWVVCXV",
+     "MFISENMNFLWUOPI",
+     "FNURRIIISEBDBSD",
+     "GURRHXKILSCRUNH",
+     "DOUAMIEUHUFMOLE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      11
+     ]
+    ],
+    "pos": {
+     "ARCTIC": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "SEA ICE": [
+      0,
+      10,
+      0,
+      -1
+     ],
+     "SEAL": [
+      0,
+      10,
+      0,
+      1
+     ],
+     "CUBS": [
+      10,
+      12,
+      1,
+      -1
+     ],
+     "WHITE": [
+      9,
+      13,
+      -1,
+      0
+     ],
+     "FUR": [
+      11,
+      1,
+      1,
+      1
+     ],
+     "PAWS": [
+      1,
+      14,
+      1,
+      0
+     ],
+     "SWIMMER": [
+      1,
+      10,
+      1,
+      0
+     ],
+     "BLIZZARD": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "DEN": [
+      0,
+      3,
+      0,
+      -1
+     ],
+     "HUNTER": [
+      8,
+      1,
+      -1,
+      1
+     ],
+     "BLUBBER": [
+      8,
+      10,
+      -1,
+      -1
+     ],
+     "SNOW": [
+      4,
+      3,
+      -1,
+      -1
+     ],
+     "FREEZING": [
+      6,
+      7,
+      1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Penguin Party",
+    "question": "Where does an emperor penguin father keep the egg warm?",
+    "answer": "ON HIS FEET",
+    "fact": "He balances the egg on his feet under a warm fold of skin for about two months.",
+    "words": [
+     "EMPEROR",
+     "KING",
+     "ADELIE",
+     "CHINSTRAP",
+     "GENTOO",
+     "MACARONI",
+     "ROCKHOPPER",
+     "HUDDLE",
+     "WADDLE",
+     "CHICK",
+     "FLIPPERS",
+     "COLONY",
+     "ANTARCTICA",
+     "DIVE"
+    ],
+    "n": 72,
+    "grid": [
+     "ONSREPPILFHIRSM",
+     "ROCKHOPPERFOEAE",
+     "ETWWDOUNLHRACVA",
+     "OAOSATUNYEHAIFD",
+     "OXNPCDPNPNRDCFE",
+     "TBGTAMDMFOOHPAL",
+     "NHWQARELNTILNHI",
+     "EYTWKRTIECFGOYE",
+     "GRTNQRCSKOJIECJ",
+     "CWNGWTOTNCFROYR",
+     "WTSUWTWBIIWEQNS",
+     "IDELPLSEOCHYNTN",
+     "KHUDDLEZDAACDOH",
+     "KNNGNIKPTDYEUBT",
+     "EMAFZGCJHEGMEAT"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pos": {
+     "EMPEROR": [
+      6,
+      6,
+      -1,
+      1
+     ],
+     "KING": [
+      13,
+      6,
+      0,
+      -1
+     ],
+     "ADELIE": [
+      2,
+      14,
+      1,
+      0
+     ],
+     "CHINSTRAP": [
+      12,
+      11,
+      -1,
+      -1
+     ],
+     "GENTOO": [
+      8,
+      0,
+      -1,
+      0
+     ],
+     "MACARONI": [
+      0,
+      14,
+      1,
+      -1
+     ],
+     "ROCKHOPPER": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "HUDDLE": [
+      12,
+      1,
+      0,
+      1
+     ],
+     "WADDLE": [
+      2,
+      3,
+      1,
+      1
+     ],
+     "CHICK": [
+      4,
+      12,
+      1,
+      -1
+     ],
+     "FLIPPERS": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "COLONY": [
+      8,
+      13,
+      -1,
+      -1
+     ],
+     "ANTARCTICA": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "DIVE": [
+      4,
+      11,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Seals and Walruses",
+    "question": "What does a walrus use to feel for food on the dark sea floor?",
+    "answer": "WHISKERS",
+    "fact": "A walrus has hundreds of stiff whiskers that can find clams buried in the mud.",
+    "words": [
+     "LEOPARD SEAL",
+     "HARP SEAL",
+     "ELEPHANT SEAL",
+     "WALRUS",
+     "SEA LION",
+     "TUSKS",
+     "FLIPPERS",
+     "BLUBBER",
+     "MOLT",
+     "BARK",
+     "ICEBERG",
+     "CLAMS",
+     "DIVING",
+     "FUR SEAL"
+    ],
+    "n": 73,
+    "grid": [
+     "WBHLINOILAESLSF",
+     "SLKEARITLOMASLO",
+     "OURURESCADEEIBG",
+     "LBRHYKSIESUPTAN",
+     "ABRLSNITPBPQIRI",
+     "EETUANSRNEESEKV",
+     "SRTSTWAFRATRGCI",
+     "DCIURHPSJGHNGSD",
+     "RTOERNEHJCRPRLI",
+     "ABFHBBPULAFYEEI",
+     "PSFLTQXAANNJLLM",
+     "OABEOEMSGAHLPRE",
+     "EEUPOSXBGERAWRY",
+     "LMRMEECFURSEALR",
+     "TPEVHJADOCEGULR"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      12
+     ]
+    ],
+    "pos": {
+     "LEOPARD SEAL": [
+      13,
+      0,
+      -1,
+      0
+     ],
+     "HARP SEAL": [
+      7,
+      5,
+      -1,
+      1
+     ],
+     "ELEPHANT SEAL": [
+      11,
+      14,
+      -1,
+      -1
+     ],
+     "WALRUS": [
+      6,
+      5,
+      -1,
+      -1
+     ],
+     "SEA LION": [
+      0,
+      11,
+      0,
+      -1
+     ],
+     "TUSKS": [
+      6,
+      2,
+      -1,
+      1
+     ],
+     "FLIPPERS": [
+      0,
+      14,
+      1,
+      -1
+     ],
+     "BLUBBER": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "MOLT": [
+      1,
+      10,
+      0,
+      -1
+     ],
+     "BARK": [
+      2,
+      13,
+      1,
+      0
+     ],
+     "ICEBERG": [
+      1,
+      6,
+      1,
+      1
+     ],
+     "CLAMS": [
+      8,
+      9,
+      1,
+      -1
+     ],
+     "DIVING": [
+      7,
+      14,
+      -1,
+      0
+     ],
+     "FUR SEAL": [
+      13,
+      7,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Narwhals",
+    "question": "A narwhal's long tusk is really a... what?",
+    "answer": "TOOTH",
+    "fact": "The tusk is a tooth that grows in a spiral right through the lip.",
+    "words": [
+     "SPIRAL",
+     "UNICORN",
+     "ARCTIC",
+     "TUSK",
+     "WHALE",
+     "POD",
+     "DEEP DIVE",
+     "ICE",
+     "COD",
+     "HALIBUT",
+     "SQUID",
+     "CLICKS",
+     "GREENLAND",
+     "MOTTLED"
+    ],
+    "n": 74,
+    "grid": [
+     "PODTOGOTDHLRADM",
+     "UIMEAEREIAKSOON",
+     "NIDCKEEERSKCILC",
+     "ILVIKPFIEYDKHIL",
+     "CERKDDPTTNEHRUD",
+     "OTPINSAZHALIBUT",
+     "RAVERLNYPVTAPRS",
+     "NENLAITUBLTBNQL",
+     "YQHASCTOABOIUDS",
+     "CIMLVWRNBCMIUHR",
+     "GIGSCXWOEBDTELL",
+     "FOTREUGHTQAUSTC",
+     "XUECCWTIAYNSSBL",
+     "DRDIRSZWDLJKCMW",
+     "VTYTZASIAOEIBNI"
+    ],
+    "secret": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      9
+     ]
+    ],
+    "pos": {
+     "SPIRAL": [
+      5,
+      5,
+      -1,
+      1
+     ],
+     "UNICORN": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "ARCTIC": [
+      14,
+      5,
+      -1,
+      -1
+     ],
+     "TUSK": [
+      10,
+      11,
+      1,
+      0
+     ],
+     "WHALE": [
+      10,
+      6,
+      1,
+      1
+     ],
+     "POD": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "DEEP DIVE": [
+      0,
+      8,
+      1,
+      -1
+     ],
+     "ICE": [
+      3,
+      3,
+      -1,
+      0
+     ],
+     "COD": [
+      2,
+      11,
+      -1,
+      1
+     ],
+     "HALIBUT": [
+      5,
+      8,
+      0,
+      1
+     ],
+     "SQUID": [
+      6,
+      14,
+      1,
+      -1
+     ],
+     "CLICKS": [
+      2,
+      14,
+      0,
+      -1
+     ],
+     "GREENLAND": [
+      0,
+      5,
+      1,
+      1
+     ],
+     "MOTTLED": [
+      9,
+      10,
+      -1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Hidden in the Snow",
+    "question": "What color is an arctic fox's coat in summer?",
+    "answer": "BROWN",
+    "fact": "Most arctic foxes turn brown or gray in summer, to match the rocks and plants.",
+    "words": [
+     "ARCTIC FOX",
+     "SNOWSHOE HARE",
+     "PTARMIGAN",
+     "ERMINE",
+     "SNOWY OWL",
+     "CAMOUFLAGE",
+     "HIDDEN",
+     "WINTER",
+     "MOLT",
+     "WHITE",
+     "FROST",
+     "DISGUISE",
+     "TUNDRA",
+     "BLEND"
+    ],
+    "n": 75,
+    "grid": [
+     "EEEBSRXOWNNCRTY",
+     "SRATCNOOEOALUGT",
+     "IMCMICODFMINSKL",
+     "UIRFRHDWOCDQNRO",
+     "GNGOJIWUYRIRLLM",
+     "SETYHXFRAOYTOWA",
+     "IQJMLLAUBBWACBR",
+     "DIRLALYHIRLLHRM",
+     "MLDGRNXJKIBEMNA",
+     "AZEPTARMIGANNTE",
+     "MAIBDYDTGIRZLDI",
+     "NAMERAHEOHSWONS",
+     "NPISFROSTMGLSZO",
+     "WVHGRETNIWBHWDC",
+     "QMEYZNTOESEFLAN"
+    ],
+    "secret": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "pos": {
+     "ARCTIC FOX": [
+      8,
+      14,
+      -1,
+      -1
+     ],
+     "SNOWSHOE HARE": [
+      11,
+      14,
+      0,
+      -1
+     ],
+     "PTARMIGAN": [
+      9,
+      3,
+      0,
+      1
+     ],
+     "ERMINE": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "SNOWY OWL": [
+      0,
+      4,
+      1,
+      1
+     ],
+     "CAMOUFLAGE": [
+      0,
+      11,
+      1,
+      -1
+     ],
+     "HIDDEN": [
+      5,
+      4,
+      -1,
+      1
+     ],
+     "WINTER": [
+      13,
+      9,
+      0,
+      -1
+     ],
+     "MOLT": [
+      4,
+      14,
+      -1,
+      0
+     ],
+     "WHITE": [
+      4,
+      6,
+      -1,
+      -1
+     ],
+     "FROST": [
+      12,
+      4,
+      0,
+      1
+     ],
+     "DISGUISE": [
+      7,
+      0,
+      -1,
+      0
+     ],
+     "TUNDRA": [
+      0,
+      13,
+      1,
+      -1
+     ],
+     "BLEND": [
+      6,
+      9,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Reindeer Trail",
+    "question": "What color do the backs of a reindeer's eyes turn in winter?",
+    "answer": "BLUE",
+    "fact": "A shiny layer inside the eye changes from gold to blue. It helps reindeer see in dark winters.",
+    "words": [
+     "REINDEER",
+     "MUSK OX",
+     "CARIBOU",
+     "HERD",
+     "ANTLERS",
+     "LICHEN",
+     "HOOVES",
+     "SLEIGH",
+     "LAPLAND",
+     "MIGRATE",
+     "SHAGGY",
+     "CALF",
+     "SNOW",
+     "TUNDRA"
+    ],
+    "n": 76,
+    "grid": [
+     "BDDLULICHENESHD",
+     "XNREZWMMGIBNGPP",
+     "ZAECWASUEFTIKFI",
+     "SLHTHHISSRELTNA",
+     "GPTOALQKPLFHOWS",
+     "FAIGORROSEIIRAN",
+     "CLGGNVGXOIIECLO",
+     "ZYADELEIMREADOW",
+     "NMRCLIRSMDREUPW",
+     "RLVYWHAHNIUWOYP",
+     "SJIWEBTIBMRPSOB",
+     "YFOUKDEOBLCCADN",
+     "VIPXPRUCUSHIEJP",
+     "ABIDNCEFZVAGWAC",
+     "RBEUEDJARDNUTHR"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      11
+     ]
+    ],
+    "pos": {
+     "REINDEER": [
+      12,
+      5,
+      -1,
+      1
+     ],
+     "MUSK OX": [
+      1,
+      7,
+      1,
+      0
+     ],
+     "CARIBOU": [
+      6,
+      12,
+      1,
+      -1
+     ],
+     "HERD": [
+      3,
+      2,
+      -1,
+      0
+     ],
+     "ANTLERS": [
+      3,
+      14,
+      0,
+      -1
+     ],
+     "LICHEN": [
+      0,
+      5,
+      0,
+      1
+     ],
+     "HOOVES": [
+      3,
+      2,
+      1,
+      1
+     ],
+     "SLEIGH": [
+      5,
+      8,
+      -1,
+      1
+     ],
+     "LAPLAND": [
+      6,
+      1,
+      -1,
+      0
+     ],
+     "MIGRATE": [
+      8,
+      8,
+      -1,
+      -1
+     ],
+     "SHAGGY": [
+      2,
+      6,
+      1,
+      -1
+     ],
+     "CALF": [
+      8,
+      3,
+      -1,
+      -1
+     ],
+     "SNOW": [
+      4,
+      14,
+      1,
+      0
+     ],
+     "TUNDRA": [
+      14,
+      12,
+      0,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Sled Dogs",
+    "question": "Which famous sled dog led the last team carrying medicine to Nome in 1925?",
+    "answer": "BALTO",
+    "fact": "Another brave dog, Togo, led his team over the longest and hardest part of the trip.",
+    "words": [
+     "HUSKY",
+     "MALAMUTE",
+     "SAMOYED",
+     "SLED",
+     "HARNESS",
+     "MUSHER",
+     "TEAM",
+     "TRAIL",
+     "BOOTIES",
+     "RACE",
+     "ALASKA",
+     "PAWS",
+     "LEADER",
+     "HOWL"
+    ],
+    "n": 77,
+    "grid": [
+     "BAYLSTOETUMALAM",
+     "AEKOAPMASLIARTH",
+     "LSSEMRBUMMUAEAG",
+     "TLUZOMNLSSUARLM",
+     "JEHNYMEDOHMNWFB",
+     "PDTNEARACEEOXFF",
+     "NASHDHPJFSHRQAZ",
+     "WWWCASTQSRYOKAG",
+     "RKASRRROBMLSINI",
+     "HILGHRETORAENUD",
+     "DEMYXRUDPLKVNEP",
+     "AATUTABAATYNMSD",
+     "LFTVOHPRHERCXNE",
+     "NJBOOTIESNLDWIL",
+     "INZMUIVNATBCTEC"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      6
+     ]
+    ],
+    "pos": {
+     "HUSKY": [
+      4,
+      2,
+      -1,
+      0
+     ],
+     "MALAMUTE": [
+      0,
+      14,
+      0,
+      -1
+     ],
+     "SAMOYED": [
+      0,
+      4,
+      1,
+      0
+     ],
+     "SLED": [
+      2,
+      1,
+      1,
+      0
+     ],
+     "HARNESS": [
+      1,
+      14,
+      1,
+      -1
+     ],
+     "MUSHER": [
+      1,
+      6,
+      1,
+      1
+     ],
+     "TEAM": [
+      1,
+      13,
+      1,
+      -1
+     ],
+     "TRAIL": [
+      1,
+      13,
+      0,
+      -1
+     ],
+     "BOOTIES": [
+      13,
+      2,
+      0,
+      1
+     ],
+     "RACE": [
+      5,
+      6,
+      0,
+      1
+     ],
+     "ALASKA": [
+      11,
+      8,
+      -1,
+      1
+     ],
+     "PAWS": [
+      5,
+      0,
+      1,
+      1
+     ],
+     "LEADER": [
+      13,
+      10,
+      -1,
+      -1
+     ],
+     "HOWL": [
+      6,
+      10,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Antarctic Ocean",
+    "question": "What does the blood of many Antarctic fish have in it, like a car in winter?",
+    "answer": "ANTIFREEZE",
+    "fact": "Special proteins stop ice crystals from growing inside the fish.",
+    "words": [
+     "KRILL",
+     "ICEFISH",
+     "ORCA",
+     "PETREL",
+     "ALBATROSS",
+     "SKUA",
+     "SQUID",
+     "PLANKTON",
+     "GLACIER",
+     "ICE SHELF",
+     "PENGUIN",
+     "SEAL",
+     "BLUE WHALE",
+     "TERN"
+    ],
+    "n": 78,
+    "grid": [
+     "NICESHELFAPEDOA",
+     "NRTRISFRLELLIRE",
+     "IZEEEKEBGRAAUCY",
+     "ECYTRIAAXANHQAS",
+     "LVEIBTCGLRKWSON",
+     "SWLFRBEAJNTEXUU",
+     "ILDOIRIOLWOUMRJ",
+     "UNSYLSIAOGNLATL",
+     "OSKUAAHNSDLBUIE",
+     "TRPCYAIRLNTEGRY",
+     "QLYDGUUOSVPCANO",
+     "KDOJGIERLAGCCYJ",
+     "WOINOFOHIMADBET",
+     "SVELERTEPPUOPON",
+     "TPGTOTQXCOCSWVS"
+    ],
+    "secret": [
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "pos": {
+     "KRILL": [
+      2,
+      5,
+      1,
+      -1
+     ],
+     "ICEFISH": [
+      2,
+      0,
+      1,
+      1
+     ],
+     "ORCA": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "PETREL": [
+      13,
+      8,
+      0,
+      -1
+     ],
+     "ALBATROSS": [
+      0,
+      9,
+      1,
+      -1
+     ],
+     "SKUA": [
+      8,
+      1,
+      0,
+      1
+     ],
+     "SQUID": [
+      4,
+      12,
+      -1,
+      0
+     ],
+     "PLANKTON": [
+      0,
+      10,
+      1,
+      0
+     ],
+     "GLACIER": [
+      7,
+      9,
+      -1,
+      -1
+     ],
+     "ICE SHELF": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "PENGUIN": [
+      14,
+      1,
+      -1,
+      1
+     ],
+     "SEAL": [
+      1,
+      5,
+      1,
+      1
+     ],
+     "BLUE WHALE": [
+      8,
+      11,
+      -1,
+      0
+     ],
+     "TERN": [
+      3,
+      3,
+      -1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Birds of the North",
+    "question": "Which small bird flies from the Arctic to Antarctica and back every year?",
+    "answer": "ARCTIC TERN",
+    "fact": "It makes the longest migration of any animal and sees two summers each year.",
+    "words": [
+     "PUFFIN",
+     "SNOW GOOSE",
+     "GYRFALCON",
+     "AUK",
+     "LOON",
+     "EIDER",
+     "GUILLEMOT",
+     "KITTIWAKE",
+     "CLIFF",
+     "NEST",
+     "RAVEN",
+     "PLOVER",
+     "SWAN",
+     "BUNTING"
+    ],
+    "n": 79,
+    "grid": [
+     "ANRCNREDIEFTLKI",
+     "CENTOEKRNFPOKIE",
+     "WSEECAAUIDOUETL",
+     "VTVKLOOLANPSGTS",
+     "SEATANCISPOUIIP",
+     "HWRIFPQOMOIILWH",
+     "LMAWRHIAGLSTDAH",
+     "WLRNYABWLESECKO",
+     "NBEYGEOEYPOTPEN",
+     "IIUTTNMNXGIPETE",
+     "YGFNSOUENQFOBWV",
+     "NNLFTNWDBPLOVER",
+     "TSFLUIXJNHSOLHF",
+     "TRTTEPNWSKQOYIH",
+     "ASFAMGUGCWBDPOP"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    "pos": {
+     "PUFFIN": [
+      13,
+      5,
+      -1,
+      -1
+     ],
+     "SNOW GOOSE": [
+      10,
+      4,
+      -1,
+      1
+     ],
+     "GYRFALCON": [
+      8,
+      4,
+      -1,
+      0
+     ],
+     "AUK": [
+      3,
+      8,
+      -1,
+      -1
+     ],
+     "LOON": [
+      0,
+      12,
+      1,
+      -1
+     ],
+     "EIDER": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "GUILLEMOT": [
+      3,
+      12,
+      1,
+      -1
+     ],
+     "KITTIWAKE": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "CLIFF": [
+      4,
+      6,
+      -1,
+      1
+     ],
+     "NEST": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "RAVEN": [
+      5,
+      2,
+      -1,
+      0
+     ],
+     "PLOVER": [
+      11,
+      9,
+      0,
+      1
+     ],
+     "SWAN": [
+      4,
+      0,
+      1,
+      1
+     ],
+     "BUNTING": [
+      8,
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Winter Sleepers",
+    "question": "What is a long winter rest that saves energy called?",
+    "answer": "HIBERNATION",
+    "fact": "The heartbeat and breathing slow down, and the animal lives on its body fat.",
+    "words": [
+     "WOODCHUCK",
+     "DORMOUSE",
+     "HEDGEHOG",
+     "BAT",
+     "BEAR",
+     "DEN",
+     "HEARTBEAT",
+     "FAT",
+     "SPRING",
+     "SNUG",
+     "LEAVES",
+     "WAKE",
+     "CAVE",
+     "BURROW"
+    ],
+    "n": 80,
+    "grid": [
+     "HSNUGWOODCHUCKI",
+     "BEDTAEBTRAEHRNS",
+     "AERTBSIEOSTNTUE",
+     "NQNAPUVZUNARBUV",
+     "MQSREARODTFYBTA",
+     "AWIZCBMRGQPYAIE",
+     "YNRYXRSOOIFCTHL",
+     "GUMEOOQRLWEDSEG",
+     "EANDOENELILNRDI",
+     "OOVGLFAETBZEJGX",
+     "PXEAHRMWEMVLNEA",
+     "TESOYEKAWNNOCHP",
+     "YIOLOSLQROAJMOI",
+     "EOWLBLTWJNKNHGL",
+     "RGGDEMIOFBMRDYY"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      13
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      11
+     ]
+    ],
+    "pos": {
+     "WOODCHUCK": [
+      0,
+      5,
+      0,
+      1
+     ],
+     "DORMOUSE": [
+      8,
+      3,
+      -1,
+      1
+     ],
+     "HEDGEHOG": [
+      6,
+      13,
+      1,
+      0
+     ],
+     "BAT": [
+      4,
+      12,
+      1,
+      0
+     ],
+     "BEAR": [
+      5,
+      5,
+      -1,
+      -1
+     ],
+     "DEN": [
+      1,
+      2,
+      1,
+      -1
+     ],
+     "HEARTBEAT": [
+      1,
+      11,
+      0,
+      -1
+     ],
+     "FAT": [
+      4,
+      10,
+      -1,
+      0
+     ],
+     "SPRING": [
+      2,
+      5,
+      1,
+      -1
+     ],
+     "SNUG": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "LEAVES": [
+      6,
+      14,
+      -1,
+      0
+     ],
+     "WAKE": [
+      11,
+      8,
+      0,
+      -1
+     ],
+     "CAVE": [
+      5,
+      4,
+      -1,
+      1
+     ],
+     "BURROW": [
+      2,
+      4,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "hard"
+ },
+ {
+  "name": "Rivers and Wetlands",
+  "puzzles": [
+   {
+    "title": "Crocs and Gators",
+    "question": "What do crocodiles sometimes swallow that may help grind up food?",
+    "answer": "STONES",
+    "fact": "Scientists think the stones may help with digestion, with diving, or with both.",
+    "words": [
+     "CROCODILE",
+     "ALLIGATOR",
+     "CAIMAN",
+     "GHARIAL",
+     "SNOUT",
+     "JAWS",
+     "SCALES",
+     "SWAMP",
+     "TEETH",
+     "BASK",
+     "REPTILE",
+     "EGGS",
+     "AMBUSH",
+     "TAIL"
+    ],
+    "n": 81,
+    "grid": [
+     "HSSTOALLIGATORN",
+     "ESSCDNNAMIACKJS",
+     "YBUTATEETHBBAPY",
+     "UGQBALQENIAWRLE",
+     "GYNOMIENYRSOALP",
+     "ASGGEALSTGKEIRI",
+     "CMFNQKTOHGSDGDG",
+     "GNYAKCLAOTOEPET",
+     "BTZFFERHPCURWSW",
+     "TIPHEINMOFMEEMZ",
+     "VDDUARARMTYPGIT",
+     "NMILLWCFRAPTGGU",
+     "FFFMSERTEROIUAO",
+     "EEGWELAITOGLOWN",
+     "DODAESOYDPXEOWS"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "pos": {
+     "CROCODILE": [
+      11,
+      6,
+      -1,
+      1
+     ],
+     "ALLIGATOR": [
+      0,
+      5,
+      0,
+      1
+     ],
+     "CAIMAN": [
+      1,
+      11,
+      0,
+      -1
+     ],
+     "GHARIAL": [
+      5,
+      9,
+      1,
+      -1
+     ],
+     "SNOUT": [
+      14,
+      14,
+      -1,
+      0
+     ],
+     "JAWS": [
+      1,
+      13,
+      1,
+      -1
+     ],
+     "SCALES": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "SWAMP": [
+      12,
+      4,
+      -1,
+      1
+     ],
+     "TEETH": [
+      2,
+      5,
+      0,
+      1
+     ],
+     "BASK": [
+      2,
+      10,
+      1,
+      0
+     ],
+     "REPTILE": [
+      8,
+      11,
+      1,
+      0
+     ],
+     "EGGS": [
+      5,
+      4,
+      0,
+      -1
+     ],
+     "AMBUSH": [
+      5,
+      5,
+      -1,
+      -1
+     ],
+     "TAIL": [
+      2,
+      3,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Playful Otters",
+    "question": "What do sea otters sometimes hold while they rest so they do not drift apart?",
+    "answer": "PAWS",
+    "fact": "They also wrap themselves in kelp, which works like an anchor.",
+    "words": [
+     "RIVER OTTER",
+     "PLAYFUL",
+     "SLIDE",
+     "DENSE FUR",
+     "WEBBED FEET",
+     "HOLT",
+     "CRAYFISH",
+     "WHISKERS",
+     "CLEVER",
+     "STREAM",
+     "RAFT",
+     "KELP",
+     "SWIM",
+     "DIVE"
+    ],
+    "n": 82,
+    "grid": [
+     "DPRCRAYFISHKELP",
+     "EAEWTSXSREKSIHW",
+     "NTTOMENCVELUCLO",
+     "SCTXFJEILUYMIWS",
+     "EMOCTTDFFEALVRT",
+     "FRRLRKXYDMVIAKS",
+     "USECTOANPESEDLU",
+     "RCVNVLTATYBARFL",
+     "LFIBPKFWTGOBIRF",
+     "DHRFFAISSUAEESG",
+     "EIAGDNTSEASDRWO",
+     "UCFZHRKIOOTIAJI",
+     "ONTCESEAQZSLFLK",
+     "UUHABSCNWVVSOOH",
+     "CEMTQLFLASFOWHF"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ]
+    ],
+    "pos": {
+     "RIVER OTTER": [
+      9,
+      2,
+      -1,
+      0
+     ],
+     "PLAYFUL": [
+      8,
+      4,
+      -1,
+      1
+     ],
+     "SLIDE": [
+      13,
+      11,
+      -1,
+      0
+     ],
+     "DENSE FUR": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "WEBBED FEET": [
+      10,
+      13,
+      -1,
+      -1
+     ],
+     "HOLT": [
+      14,
+      13,
+      -1,
+      -1
+     ],
+     "CRAYFISH": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "WHISKERS": [
+      1,
+      14,
+      0,
+      -1
+     ],
+     "CLEVER": [
+      2,
+      7,
+      1,
+      1
+     ],
+     "STREAM": [
+      9,
+      7,
+      1,
+      -1
+     ],
+     "RAFT": [
+      9,
+      2,
+      1,
+      0
+     ],
+     "KELP": [
+      0,
+      11,
+      0,
+      1
+     ],
+     "SWIM": [
+      3,
+      14,
+      0,
+      -1
+     ],
+     "DIVE": [
+      4,
+      6,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "River Fish",
+    "question": "An electric eel is not a true eel. What kind of fish is it?",
+    "answer": "KNIFEFISH",
+    "fact": "It can make a shock of hundreds of volts to hunt and to protect itself.",
+    "words": [
+     "SALMON",
+     "TROUT",
+     "CATFISH",
+     "PIRANHA",
+     "PIKE",
+     "PERCH",
+     "CARP",
+     "BASS",
+     "STURGEON",
+     "GUPPY",
+     "MINNOW",
+     "TILAPIA",
+     "ARAPAIMA",
+     "ELECTRIC EEL"
+    ],
+    "n": 83,
+    "grid": [
+     "KHHAHNARIPNITFE",
+     "ESTCFIOSHGDRRLL",
+     "HIIQRCEERIOCEAT",
+     "NFLRKELCGUJCFMB",
+     "PTAGLCPPTRTPRAC",
+     "EAPSALMONRUYHEC",
+     "KCIIROEBIIITEYB",
+     "IIAGMIXCEACRSRB",
+     "PPICLIESMRWAULS",
+     "JCKMRENIWMEJIKQ",
+     "RMUGLAANJOSTYFN",
+     "GBOGWPXJOUAPLOP",
+     "CAEHATDNIWPNMSA",
+     "GSNRLDMQAUTPILE",
+     "NSAQTOSLGNDNGPR"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      8
+     ]
+    ],
+    "pos": {
+     "SALMON": [
+      5,
+      3,
+      0,
+      1
+     ],
+     "TROUT": [
+      0,
+      12,
+      1,
+      -1
+     ],
+     "CATFISH": [
+      6,
+      1,
+      -1,
+      0
+     ],
+     "PIRANHA": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "PIKE": [
+      8,
+      0,
+      -1,
+      0
+     ],
+     "PERCH": [
+      4,
+      6,
+      -1,
+      -1
+     ],
+     "CARP": [
+      4,
+      14,
+      0,
+      -1
+     ],
+     "BASS": [
+      11,
+      1,
+      1,
+      0
+     ],
+     "STURGEON": [
+      7,
+      12,
+      -1,
+      -1
+     ],
+     "GUPPY": [
+      14,
+      8,
+      -1,
+      1
+     ],
+     "MINNOW": [
+      7,
+      4,
+      1,
+      1
+     ],
+     "TILAPIA": [
+      1,
+      2,
+      1,
+      0
+     ],
+     "ARAPAIMA": [
+      14,
+      2,
+      -1,
+      1
+     ],
+     "ELECTRIC EEL": [
+      0,
+      14,
+      1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Flamingo Lake",
+    "question": "Baby flamingos are gray. Where does the pink color come from?",
+    "answer": "THEIR FOOD",
+    "fact": "Algae and shrimp contain colors that slowly turn the feathers pink.",
+    "words": [
+     "PINK",
+     "LAGOON",
+     "FLAMBOYANCE",
+     "ONE LEG",
+     "WADE",
+     "FILTER",
+     "SHRIMP",
+     "ALGAE",
+     "BEAK",
+     "CHICK",
+     "MUD NEST",
+     "COLONY",
+     "LAKE",
+     "FEATHERS"
+    ],
+    "n": 84,
+    "grid": [
+     "TFAHEKCIHCKIGFR",
+     "LFLLPINKEAOEOID",
+     "APQAGAVZEDLIRLR",
+     "KMNTMADBAEAYITT",
+     "EIEAEBECNCYWMEB",
+     "PRTWAHOONMABURI",
+     "FHPYRLIYTOREFLD",
+     "NSHCOCTUAEOMSPD",
+     "MUDNESTTDNEGYVH",
+     "STYYOZSRJUCOAAV",
+     "LMYNTRYESMOEALB",
+     "LPWRCCCLYKFHETL",
+     "VLQLZRMYWTELNNM",
+     "RITVNYROJIUIUSW",
+     "WIQBZZSREHTAEFN"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      10
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      14
+     ]
+    ],
+    "pos": {
+     "PINK": [
+      1,
+      4,
+      0,
+      1
+     ],
+     "LAGOON": [
+      10,
+      13,
+      -1,
+      -1
+     ],
+     "FLAMBOYANCE": [
+      0,
+      1,
+      1,
+      1
+     ],
+     "ONE LEG": [
+      5,
+      7,
+      -1,
+      1
+     ],
+     "WADE": [
+      4,
+      11,
+      -1,
+      -1
+     ],
+     "FILTER": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "SHRIMP": [
+      7,
+      1,
+      -1,
+      0
+     ],
+     "ALGAE": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "BEAK": [
+      3,
+      7,
+      -1,
+      1
+     ],
+     "CHICK": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "MUD NEST": [
+      8,
+      0,
+      0,
+      1
+     ],
+     "COLONY": [
+      4,
+      7,
+      1,
+      -1
+     ],
+     "LAKE": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "FEATHERS": [
+      14,
+      13,
+      0,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Water Birds",
+    "question": "What does a pelican use to scoop up fish?",
+    "answer": "THROAT POUCH",
+    "fact": "The stretchy pouch works like a net. The pelican drains the water, then swallows the fish.",
+    "words": [
+     "HERON",
+     "EGRET",
+     "PELICAN",
+     "STORK",
+     "CRANE",
+     "SWAN",
+     "KINGFISHER",
+     "IBIS",
+     "SPOONBILL",
+     "CORMORANT",
+     "LOON",
+     "DUCK",
+     "GREBE",
+     "BITTERN"
+    ],
+    "n": 85,
+    "grid": [
+     "TSHRBITTERNOAGT",
+     "PPTNAROMROCOURC",
+     "HOSRNCPLOONTYEA",
+     "TOISGONAWSBEHBR",
+     "ENDBETRONDEHREL",
+     "RBFOIWPECCCEDOE",
+     "GIGEASCEHEHEAPF",
+     "ELSGHKWRLSOIAWM",
+     "SLRGKEREIISEMPM",
+     "NRDUGSNFHLCHFRM",
+     "BALUTAGFDKMANNT",
+     "RYYORNKUJECENKI",
+     "DARCIWCPGGNUOSD",
+     "EKTKZIVHSKPKDTE",
+     "CMUTTTLCHZTRHGA"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "pos": {
+     "HERON": [
+      6,
+      8,
+      -1,
+      -1
+     ],
+     "EGRET": [
+      7,
+      0,
+      -1,
+      0
+     ],
+     "PELICAN": [
+      5,
+      6,
+      1,
+      1
+     ],
+     "STORK": [
+      9,
+      5,
+      1,
+      -1
+     ],
+     "CRANE": [
+      12,
+      3,
+      -1,
+      1
+     ],
+     "SWAN": [
+      3,
+      9,
+      0,
+      -1
+     ],
+     "KINGFISHER": [
+      13,
+      3,
+      -1,
+      1
+     ],
+     "IBIS": [
+      3,
+      2,
+      1,
+      1
+     ],
+     "SPOONBILL": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "CORMORANT": [
+      1,
+      10,
+      0,
+      -1
+     ],
+     "LOON": [
+      2,
+      7,
+      0,
+      1
+     ],
+     "DUCK": [
+      13,
+      12,
+      -1,
+      -1
+     ],
+     "GREBE": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "BITTERN": [
+      0,
+      4,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Puzzling Platypus",
+    "question": "What can a platypus sense with its bill to find food underwater?",
+    "answer": "ELECTRICITY",
+    "fact": "It dives with its eyes, ears and nose shut, and senses tiny electric signals from its prey.",
+    "words": [
+     "DUCKBILL",
+     "EGG LAYING",
+     "MAMMAL",
+     "BURROW",
+     "WEBBED FEET",
+     "AUSTRALIA",
+     "CREEK",
+     "FLAT TAIL",
+     "MONOTREME",
+     "SPUR",
+     "VENOM",
+     "DIVER",
+     "WORMS",
+     "SHY"
+    ],
+    "n": 86,
+    "grid": [
+     "ETEEFDEBBEWLFEG",
+     "CBLTRRAIMCRLINT",
+     "YULAUMFIRAAEITX",
+     "LRIGPHSJLTMYVMS",
+     "ORBOSHDWTAAMOIB",
+     "FOKEERCARLRNADD",
+     "NWCLRWITGKETOLS",
+     "WEURTLGGGVJSSZV",
+     "SSDLYEEEOVSLFUN",
+     "BMONOTREMEPOQFA",
+     "ESWORMSIHNNUUDP",
+     "EVCWSHMOLOUOFAT",
+     "RNBSYSGBYUXNITE",
+     "AEXKILSUPBSLQHV",
+     "ELLIBDQXSNHTFGL"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    "pos": {
+     "DUCKBILL": [
+      8,
+      2,
+      -1,
+      0
+     ],
+     "EGG LAYING": [
+      8,
+      6,
+      -1,
+      1
+     ],
+     "MAMMAL": [
+      1,
+      8,
+      1,
+      1
+     ],
+     "BURROW": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "WEBBED FEET": [
+      0,
+      10,
+      0,
+      -1
+     ],
+     "AUSTRALIA": [
+      9,
+      14,
+      -1,
+      -1
+     ],
+     "CREEK": [
+      5,
+      6,
+      0,
+      -1
+     ],
+     "FLAT TAIL": [
+      0,
+      12,
+      1,
+      -1
+     ],
+     "MONOTREME": [
+      9,
+      1,
+      0,
+      1
+     ],
+     "SPUR": [
+      4,
+      4,
+      -1,
+      0
+     ],
+     "VENOM": [
+      7,
+      9,
+      -1,
+      1
+     ],
+     "DIVER": [
+      5,
+      14,
+      -1,
+      -1
+     ],
+     "WORMS": [
+      10,
+      2,
+      0,
+      1
+     ],
+     "SHY": [
+      10,
+      6,
+      1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Pond Life",
+    "question": "Which insect can walk on top of the water?",
+    "answer": "WATER STRIDER",
+    "fact": "Its long legs have tiny hairs that push water away, so it does not sink.",
+    "words": [
+     "DRAGONFLY",
+     "DAMSELFLY",
+     "NEWT",
+     "TADPOLE",
+     "SNAIL",
+     "LILY PAD",
+     "CATTAIL",
+     "MINNOW",
+     "LEECH",
+     "BEETLE",
+     "DUCKWEED",
+     "REEDS",
+     "FROG",
+     "MAYFLY"
+    ],
+    "n": 87,
+    "grid": [
+     "LWALYDTEMINNOWR",
+     "INYISLASHCEELTR",
+     "AEILDNFMERRGEEY",
+     "TWLYFCANSMXOVHB",
+     "TTFPSYTIOETROYM",
+     "AHJAJAATLGLFYUR",
+     "CMEDDRAMSXAFWBO",
+     "TMKPELTAYOWRLNI",
+     "ADOELEFIXQFIDYE",
+     "HLDJLAUNSRIUENH",
+     "ESTTUJDEEWKCUDC",
+     "EREFBLTCTWZOQGP",
+     "GENREEOROELEIHI",
+     "BVVOLAGYFILPDDP",
+     "RTLAHTADEAQGLDM"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      13
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "pos": {
+     "DRAGONFLY": [
+      8,
+      12,
+      -1,
+      -1
+     ],
+     "DAMSELFLY": [
+      0,
+      5,
+      1,
+      1
+     ],
+     "NEWT": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "TADPOLE": [
+      4,
+      6,
+      1,
+      -1
+     ],
+     "SNAIL": [
+      1,
+      4,
+      1,
+      1
+     ],
+     "LILY PAD": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "CATTAIL": [
+      6,
+      0,
+      -1,
+      0
+     ],
+     "MINNOW": [
+      0,
+      8,
+      0,
+      1
+     ],
+     "LEECH": [
+      1,
+      12,
+      0,
+      -1
+     ],
+     "BEETLE": [
+      13,
+      0,
+      -1,
+      1
+     ],
+     "DUCKWEED": [
+      10,
+      13,
+      0,
+      -1
+     ],
+     "REEDS": [
+      6,
+      5,
+      1,
+      -1
+     ],
+     "FROG": [
+      5,
+      11,
+      -1,
+      0
+     ],
+     "MAYFLY": [
+      6,
+      7,
+      -1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Turtle Time",
+    "question": "A turtle's shell is joined to its ribs and its... what?",
+    "answer": "BACKBONE",
+    "fact": "The shell is part of the skeleton, so a turtle can never crawl out of it.",
+    "words": [
+     "SNAPPING",
+     "PAINTED",
+     "BOX TURTLE",
+     "SOFTSHELL",
+     "TERRAPIN",
+     "TORTOISE",
+     "SCUTES",
+     "CARAPACE",
+     "BASKING",
+     "LOG",
+     "CLAWS",
+     "POND",
+     "SLOW",
+     "HATCH"
+    ],
+    "n": 88,
+    "grid": [
+     "BAEDETNIAPECCKB",
+     "ONLEOLOGRSNELMS",
+     "KETSSNWDITEAAVE",
+     "FURLNOGOYYGIWGK",
+     "OZUILATNFGHZSSE",
+     "NSTSWRPDIBIIWOH",
+     "URXTOMOPFKAFFFB",
+     "HTOTQATTICSEBTJ",
+     "NIBORFESHNTANSP",
+     "CAUAARDERAGZBHG",
+     "QLOPREITGETHCEK",
+     "CSOAWTUUSFFCLLL",
+     "NNPETMQCDOTGHLS",
+     "DIYHHARSFSRCHIE",
+     "NTHGCARAPACETEY"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "pos": {
+     "SNAPPING": [
+      2,
+      3,
+      1,
+      1
+     ],
+     "PAINTED": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "BOX TURTLE": [
+      8,
+      2,
+      -1,
+      0
+     ],
+     "SOFTSHELL": [
+      4,
+      13,
+      1,
+      0
+     ],
+     "TERRAPIN": [
+      7,
+      7,
+      1,
+      -1
+     ],
+     "TORTOISE": [
+      7,
+      3,
+      -1,
+      1
+     ],
+     "SCUTES": [
+      13,
+      7,
+      -1,
+      0
+     ],
+     "CARAPACE": [
+      14,
+      4,
+      0,
+      1
+     ],
+     "BASKING": [
+      9,
+      12,
+      -1,
+      -1
+     ],
+     "LOG": [
+      1,
+      5,
+      0,
+      1
+     ],
+     "CLAWS": [
+      0,
+      12,
+      1,
+      0
+     ],
+     "POND": [
+      10,
+      3,
+      1,
+      -1
+     ],
+     "SLOW": [
+      5,
+      3,
+      -1,
+      1
+     ],
+     "HATCH": [
+      8,
+      8,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Dragonflies",
+    "question": "Which biting insects do dragonflies love to eat?",
+    "answer": "MOSQUITOES",
+    "fact": "Dragonflies are great hunters. They catch most of the insects they chase.",
+    "words": [
+     "WINGS",
+     "HOVER",
+     "NYMPH",
+     "SKIMMER",
+     "DARNER",
+     "ZOOM",
+     "HUGE EYES",
+     "DART",
+     "REEDS",
+     "GLIDE",
+     "HUNTER",
+     "ANCIENT",
+     "MARSH",
+     "POND"
+    ],
+    "n": 89,
+    "grid": [
+     "GTMHOVEROSSQSUI",
+     "LNSGNIWTDOZEESL",
+     "IEYCWOREROYRUDH",
+     "DIYMLREROEYOANS",
+     "ECNOPRDMEUHRAIR",
+     "KNOTAHFGITNDBUA",
+     "IAOILLUPWENGSTM",
+     "EDNOPHFWRDOUIQU",
+     "ERSNGWTNSCWRHFU",
+     "VQKAMLHWKTTPDEN",
+     "FDRPEIPBIQREBDS",
+     "PAIONSYPMHKAANS",
+     "TPTVTULIMHLGDOL",
+     "ZMRQXOATEUYMYIF",
+     "RZVQTPRGRCKEWSB"
+    ],
+    "secret": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    "pos": {
+     "WINGS": [
+      1,
+      6,
+      0,
+      -1
+     ],
+     "HOVER": [
+      0,
+      3,
+      0,
+      1
+     ],
+     "NYMPH": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "SKIMMER": [
+      8,
+      8,
+      1,
+      0
+     ],
+     "DARNER": [
+      2,
+      13,
+      1,
+      -1
+     ],
+     "ZOOM": [
+      1,
+      10,
+      1,
+      -1
+     ],
+     "HUGE EYES": [
+      7,
+      5,
+      -1,
+      1
+     ],
+     "DART": [
+      12,
+      12,
+      -1,
+      -1
+     ],
+     "REEDS": [
+      4,
+      5,
+      -1,
+      1
+     ],
+     "GLIDE": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "HUNTER": [
+      8,
+      12,
+      -1,
+      -1
+     ],
+     "ANCIENT": [
+      6,
+      1,
+      -1,
+      0
+     ],
+     "MARSH": [
+      6,
+      14,
+      -1,
+      0
+     ],
+     "POND": [
+      7,
+      4,
+      0,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Swamp Secrets",
+    "question": "Which odd fish can walk and skip on the mud?",
+    "answer": "MUDSKIPPER",
+    "fact": "Mudskippers use their front fins like little arms, and they can breathe through wet skin.",
+    "words": [
+     "MANGROVE",
+     "ROOTS",
+     "MANATEE",
+     "CRAB",
+     "BAYOU",
+     "EVERGLADES",
+     "CYPRESS",
+     "MOSS",
+     "PANTHER",
+     "HERON",
+     "SNAPPER",
+     "HUMID",
+     "TIDE",
+     "MIST"
+    ],
+    "n": 90,
+    "grid": [
+     "SMUEDSSKSIEPPBE",
+     "SRPRVKITSVFAAIW",
+     "EGYUMEROOSMYIOH",
+     "RAHCRARRMOOVYFL",
+     "PXORIPGGWURTIDE",
+     "YNMANNDALMAIGVI",
+     "CXABAEWHDACAFGS",
+     "MONMBQWKEEDHTER",
+     "TPANTHERLRPEYNR",
+     "AMTMOONGTEOOSJZ",
+     "FLEBTDREPPANSUZ",
+     "RNEOICRRCMEURGS",
+     "SZTMLZDAARJIOUU",
+     "NEULIXETSIMSWFI",
+     "VHLLZNOUTYSPRPT"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "pos": {
+     "MANGROVE": [
+      7,
+      3,
+      -1,
+      1
+     ],
+     "ROOTS": [
+      4,
+      10,
+      -1,
+      -1
+     ],
+     "MANATEE": [
+      5,
+      2,
+      1,
+      0
+     ],
+     "CRAB": [
+      3,
+      3,
+      1,
+      0
+     ],
+     "BAYOU": [
+      0,
+      13,
+      1,
+      -1
+     ],
+     "EVERGLADES": [
+      0,
+      3,
+      1,
+      1
+     ],
+     "CYPRESS": [
+      6,
+      0,
+      -1,
+      0
+     ],
+     "MOSS": [
+      3,
+      8,
+      -1,
+      0
+     ],
+     "PANTHER": [
+      8,
+      1,
+      0,
+      1
+     ],
+     "HERON": [
+      6,
+      7,
+      1,
+      1
+     ],
+     "SNAPPER": [
+      10,
+      12,
+      0,
+      -1
+     ],
+     "HUMID": [
+      14,
+      1,
+      -1,
+      1
+     ],
+     "TIDE": [
+      4,
+      11,
+      0,
+      1
+     ],
+     "MIST": [
+      13,
+      10,
+      0,
+      -1
+     ]
+    }
+   }
+  ],
+  "level": "hard"
+ },
+ {
+  "name": "Animal Superpowers",
+  "puzzles": [
+   {
+    "title": "Super Speed",
+    "question": "Which animal is the fastest in the world when it dives?",
+    "answer": "PEREGRINE FALCON",
+    "fact": "It can dive at more than 200 miles per hour.",
+    "words": [
+     "CHEETAH",
+     "SAILFISH",
+     "PRONGHORN",
+     "SWIFT",
+     "OSTRICH",
+     "GREYHOUND",
+     "HARE",
+     "MARLIN",
+     "RACER",
+     "GALLOP",
+     "SPRINT",
+     "DIVE",
+     "ZOOM",
+     "QUICK"
+    ],
+    "n": 91,
+    "grid": [
+     "TGPEPOLLAGRPEGM",
+     "NRCHEETAHRRINOE",
+     "IEHAREFNOOALORC",
+     "RYOHNDIONSFZFAC",
+     "PHSXSLIGNETUYCS",
+     "SOUARIHVQHUREEU",
+     "CUCACOFFEALRIRO",
+     "WNMSRNILFEDALCT",
+     "RDWNESTCINTWTDH",
+     "DOXRWETJKACHEUD",
+     "UGLIMEISACSQLTW",
+     "QFFISTQUTHIOGTE",
+     "PTBICIITUCEUTSM",
+     "IDSRRZTRBFUIQTD",
+     "NELICZCAPOINCNR"
+    ],
+    "secret": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      2,
+      10
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      2,
+      14
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "pos": {
+     "CHEETAH": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "SAILFISH": [
+      10,
+      10,
+      -1,
+      -1
+     ],
+     "PRONGHORN": [
+      0,
+      11,
+      1,
+      -1
+     ],
+     "SWIFT": [
+      8,
+      5,
+      1,
+      -1
+     ],
+     "OSTRICH": [
+      2,
+      8,
+      1,
+      1
+     ],
+     "GREYHOUND": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "HARE": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "MARLIN": [
+      7,
+      2,
+      -1,
+      1
+     ],
+     "RACER": [
+      2,
+      13,
+      1,
+      0
+     ],
+     "GALLOP": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "SPRINT": [
+      5,
+      0,
+      -1,
+      0
+     ],
+     "DIVE": [
+      3,
+      5,
+      1,
+      1
+     ],
+     "ZOOM": [
+      3,
+      11,
+      -1,
+      1
+     ],
+     "QUICK": [
+      13,
+      12,
+      -1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Super Strength",
+    "question": "Which insect can pull more than 1,000 times its own weight?",
+    "answer": "DUNG BEETLE",
+    "fact": "One kind of horned dung beetle holds the record. That is like a person pulling six buses!",
+    "words": [
+     "ELEPHANT",
+     "GORILLA",
+     "GRIZZLY",
+     "TIGER",
+     "RHINO",
+     "MUSCLE",
+     "LIFT",
+     "CARRY",
+     "HEAVY",
+     "POWER",
+     "EAGLE",
+     "ANACONDA",
+     "CROCODILE",
+     "MIGHTY"
+    ],
+    "n": 92,
+    "grid": [
+     "RDYUNECGMIGHTYB",
+     "HELETLRLYRRACEN",
+     "IWZRIGOACVCXTRG",
+     "NAZEEACPDJAFEKC",
+     "OLINLEOIKNIEGCG",
+     "DYRRYWDCSLORHOH",
+     "HEGIETILYWRCRSS",
+     "OLNRSELRSCNIARZ",
+     "RSISDEEEFNLCNNA",
+     "HTNALHHSQLVMDUA",
+     "GNSCMLMHACTTNEB",
+     "ILSTNAHPELEIHNI",
+     "BUSHFSSSENPFGXN",
+     "MXDGMGIHDFIOFES",
+     "WLLHLNPBRKTEUIR"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      1,
+      13
+     ]
+    ],
+    "pos": {
+     "ELEPHANT": [
+      11,
+      10,
+      0,
+      -1
+     ],
+     "GORILLA": [
+      4,
+      14,
+      1,
+      -1
+     ],
+     "GRIZZLY": [
+      6,
+      2,
+      -1,
+      0
+     ],
+     "TIGER": [
+      10,
+      10,
+      1,
+      1
+     ],
+     "RHINO": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "MUSCLE": [
+      13,
+      0,
+      -1,
+      1
+     ],
+     "LIFT": [
+      5,
+      9,
+      -1,
+      1
+     ],
+     "CARRY": [
+      1,
+      12,
+      0,
+      -1
+     ],
+     "HEAVY": [
+      5,
+      12,
+      -1,
+      -1
+     ],
+     "POWER": [
+      3,
+      7,
+      1,
+      -1
+     ],
+     "EAGLE": [
+      4,
+      5,
+      -1,
+      0
+     ],
+     "ANACONDA": [
+      9,
+      14,
+      -1,
+      -1
+     ],
+     "CROCODILE": [
+      0,
+      6,
+      1,
+      0
+     ],
+     "MIGHTY": [
+      0,
+      8,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Masters of Disguise",
+    "question": "What can a cuttlefish change in less than a second?",
+    "answer": "ITS COLOR",
+    "fact": "Tiny bags of color in its skin open and close to make new patterns.",
+    "words": [
+     "CHAMELEON",
+     "STICK INSECT",
+     "LEAF MANTIS",
+     "CUTTLEFISH",
+     "FLOUNDER",
+     "MIMIC",
+     "PATTERN",
+     "TEXTURE",
+     "BLEND",
+     "STONEFISH",
+     "DECOY",
+     "HIDE",
+     "TRICK",
+     "SHADOW"
+    ],
+    "n": 93,
+    "grid": [
+     "LHSIFENOTSITCTN",
+     "SETEXTURECCOUBR",
+     "LOARMEYZYESFTLE",
+     "AMEFTIDOSQLZTET",
+     "UDNEMWMNCOHALNT",
+     "SPPOOAIIUEUTEDA",
+     "KGLDEKNNCEDBFRP",
+     "CTASCLDTCIKCIRT",
+     "FHMICEEMILIZSNN",
+     "SATCRFMMISYIHFE",
+     "PSBYPPLAAARHNOR",
+     "SRORHLNRNHICFFS",
+     "EGNCOLETIDCFTYI",
+     "DNYLSMRLESQQRSY",
+     "RLQSQDEEHLTDFTO"
+    ],
+    "secret": [
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      9
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "pos": {
+     "CHAMELEON": [
+      12,
+      10,
+      -1,
+      -1
+     ],
+     "STICK INSECT": [
+      10,
+      1,
+      -1,
+      1
+     ],
+     "LEAF MANTIS": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "CUTTLEFISH": [
+      0,
+      12,
+      1,
+      0
+     ],
+     "FLOUNDER": [
+      2,
+      11,
+      1,
+      -1
+     ],
+     "MIMIC": [
+      2,
+      4,
+      1,
+      1
+     ],
+     "PATTERN": [
+      6,
+      14,
+      -1,
+      0
+     ],
+     "TEXTURE": [
+      1,
+      2,
+      0,
+      1
+     ],
+     "BLEND": [
+      1,
+      13,
+      1,
+      0
+     ],
+     "STONEFISH": [
+      0,
+      9,
+      0,
+      -1
+     ],
+     "DECOY": [
+      6,
+      10,
+      -1,
+      -1
+     ],
+     "HIDE": [
+      10,
+      11,
+      1,
+      -1
+     ],
+     "TRICK": [
+      7,
+      14,
+      0,
+      -1
+     ],
+     "SHADOW": [
+      9,
+      0,
+      -1,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Animal Builders",
+    "question": "Which bird sews leaves together to make its nest?",
+    "answer": "TAILORBIRD",
+    "fact": "It pokes holes in the leaves with its beak and sews with plant fibers or spider silk.",
+    "words": [
+     "TERMITE",
+     "MOUND",
+     "BEAVER",
+     "DAM",
+     "BOWER",
+     "NEST",
+     "HIVE",
+     "WEB",
+     "WEAVER",
+     "LODGE",
+     "COCOON",
+     "TUNNEL",
+     "TWIGS",
+     "SILK"
+    ],
+    "n": 94,
+    "grid": [
+     "REVAEBTTBAIDLOT",
+     "RRBKIRWLODGEAED",
+     "ZETNLISGWNSGRMR",
+     "AVWUGIROENXMZAO",
+     "SAISNNSGRCIPIZK",
+     "GEOJXNWRFTCFMUY",
+     "CWTSJUEAEVDNLDO",
+     "TPAWYJHLCBEBNEB",
+     "FSDOEEBNLMMUUEN",
+     "NUAFCTSANBOLWFO",
+     "LOUWCVRPEMMDTRH",
+     "FQOREGSEVTEFQTH",
+     "ITLCEYTFIXMRAWN",
+     "KFRLOEDYHVSEFEO",
+     "IWGMNCSGEWCTSEN"
+    ],
+    "secret": [
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      1,
+      14
+     ]
+    ],
+    "pos": {
+     "TERMITE": [
+      0,
+      14,
+      1,
+      -1
+     ],
+     "MOUND": [
+      10,
+      9,
+      -1,
+      1
+     ],
+     "BEAVER": [
+      0,
+      5,
+      0,
+      -1
+     ],
+     "DAM": [
+      0,
+      11,
+      1,
+      1
+     ],
+     "BOWER": [
+      0,
+      8,
+      1,
+      0
+     ],
+     "NEST": [
+      14,
+      14,
+      0,
+      -1
+     ],
+     "HIVE": [
+      13,
+      8,
+      -1,
+      0
+     ],
+     "WEB": [
+      9,
+      12,
+      -1,
+      1
+     ],
+     "WEAVER": [
+      6,
+      1,
+      -1,
+      0
+     ],
+     "LODGE": [
+      1,
+      7,
+      0,
+      1
+     ],
+     "COCOON": [
+      14,
+      5,
+      -1,
+      -1
+     ],
+     "TUNNEL": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "TWIGS": [
+      0,
+      7,
+      1,
+      -1
+     ],
+     "SILK": [
+      4,
+      6,
+      -1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Seeing with Sound",
+    "question": "A bat calls out in the dark. What bounces back to help it find a bug?",
+    "answer": "AN ECHO",
+    "fact": "Using echoes to find things is called echolocation. Dolphins do it too.",
+    "words": [
+     "BAT",
+     "DOLPHIN",
+     "SONAR",
+     "CLICK",
+     "SQUEAK",
+     "NIGHT",
+     "HEARING",
+     "MOTH",
+     "CAVE",
+     "ROOST",
+     "FLYING FOX",
+     "VAMPIRE",
+     "SWOOP",
+     "ULTRASOUND"
+    ],
+    "n": 95,
+    "grid": [
+     "ANDNUOSARTLUKEC",
+     "HFORSIELVNWCGMG",
+     "KALCOROACSIDNID",
+     "DAAYOOMEHLWOIOF",
+     "EVEAIPSKCSULRUC",
+     "EWAUINYTZWTPAFK",
+     "PYHRQXGEMOEHEOS",
+     "KAECASFFPOIIHBR",
+     "HTTHGINTOPANEEY",
+     "TESTGTRUEXWMVWO",
+     "OGCHASGPMNHLEEA",
+     "MTTTHBMEAUNRBQT",
+     "RIEXSONARRWRTCV",
+     "IQMWERTAISGOULR",
+     "RETWTEKGDVIETZA"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "pos": {
+     "BAT": [
+      11,
+      5,
+      -1,
+      -1
+     ],
+     "DOLPHIN": [
+      2,
+      11,
+      1,
+      0
+     ],
+     "SONAR": [
+      12,
+      4,
+      0,
+      1
+     ],
+     "CLICK": [
+      4,
+      8,
+      -1,
+      1
+     ],
+     "SQUEAK": [
+      7,
+      5,
+      -1,
+      -1
+     ],
+     "NIGHT": [
+      8,
+      6,
+      0,
+      -1
+     ],
+     "HEARING": [
+      7,
+      12,
+      -1,
+      0
+     ],
+     "MOTH": [
+      11,
+      0,
+      -1,
+      0
+     ],
+     "CAVE": [
+      2,
+      3,
+      1,
+      -1
+     ],
+     "ROOST": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "FLYING FOX": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "VAMPIRE": [
+      1,
+      8,
+      1,
+      -1
+     ],
+     "SWOOP": [
+      4,
+      9,
+      1,
+      0
+     ],
+     "ULTRASOUND": [
+      0,
+      11,
+      0,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Growing Back",
+    "question": "Which Mexican salamander can regrow a lost leg?",
+    "answer": "AXOLOTL",
+    "fact": "It can also regrow its tail and even parts of its heart.",
+    "words": [
+     "STARFISH",
+     "LIZARD",
+     "TAIL",
+     "SALAMANDER",
+     "GECKO",
+     "REGROW",
+     "HEAL",
+     "CRAB",
+     "SEA CUCUMBER",
+     "FLATWORM",
+     "LIMBS",
+     "NEWT",
+     "SPONGE",
+     "HYDRA"
+    ],
+    "n": 96,
+    "grid": [
+     "DASXRNOKCEGOLRF",
+     "RTOTEETLSCJYEIL",
+     "ALAWAEDBBRDBMEA",
+     "ZRTIYRMNTFMNEBT",
+     "ILDWLIFFAUKASAW",
+     "LBBYLGDICMDPFRO",
+     "CIRUHYUUSPAYDCR",
+     "SOJSUECOMHZLTLM",
+     "CLFPEAOOBINAAER",
+     "SBSMEIQRIOTWGSN",
+     "LXYSOTEDTIORHCV",
+     "KWEISGGUETAUESF",
+     "WIUURLIYNFLUARA",
+     "TOFOTJPSEMDNLLC",
+     "KEWSPONGEIYLDCE"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      1,
+      7
+     ]
+    ],
+    "pos": {
+     "STARFISH": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "LIZARD": [
+      5,
+      0,
+      -1,
+      0
+     ],
+     "TAIL": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "SALAMANDER": [
+      9,
+      13,
+      -1,
+      -1
+     ],
+     "GECKO": [
+      0,
+      10,
+      0,
+      -1
+     ],
+     "REGROW": [
+      9,
+      7,
+      1,
+      -1
+     ],
+     "HEAL": [
+      10,
+      12,
+      1,
+      0
+     ],
+     "CRAB": [
+      6,
+      13,
+      -1,
+      0
+     ],
+     "SEA CUCUMBER": [
+      10,
+      3,
+      -1,
+      1
+     ],
+     "FLATWORM": [
+      0,
+      14,
+      1,
+      0
+     ],
+     "LIMBS": [
+      5,
+      4,
+      -1,
+      1
+     ],
+     "NEWT": [
+      0,
+      5,
+      1,
+      -1
+     ],
+     "SPONGE": [
+      14,
+      3,
+      0,
+      1
+     ],
+     "HYDRA": [
+      6,
+      4,
+      -1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Tiny and Tough",
+    "question": "Which microscopic animal, called a water bear, has survived a trip to space?",
+    "answer": "TARDIGRADE",
+    "fact": "In 2007, tardigrades lived through ten days in open space.",
+    "words": [
+     "MICROSCOPE",
+     "MOSS",
+     "TINY",
+     "TOUGH",
+     "SPACE",
+     "FREEZE",
+     "BOIL",
+     "DRIED",
+     "CLAWS",
+     "EXTREME",
+     "SURVIVE",
+     "DEEP SEA",
+     "CURL",
+     "ASTRONAUT"
+    ],
+    "n": 97,
+    "grid": [
+     "TADTREMERTXEDIS",
+     "BGEURFREEZEADUD",
+     "OEEASMCURLNEREV",
+     "ITPNSSOMTQIVPDA",
+     "LBSOSCXIFRIOLMD",
+     "NSERLPNTDVCNRSN",
+     "BTATHYAWESDPLWO",
+     "BMISOAMCOGAXPAT",
+     "YEGAINCRETGNYLQ",
+     "HESMRNCUAYKISCL",
+     "FGKLIIMNOWDSELJ",
+     "NPUMMHSWNBBLSDZ",
+     "EVLOOBAWLCHBDRO",
+     "WAIFTLSHFYWRQDE",
+     "FIZZNPMTFQSTNJS"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      11
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "pos": {
+     "MICROSCOPE": [
+      11,
+      4,
+      -1,
+      1
+     ],
+     "MOSS": [
+      3,
+      7,
+      0,
+      -1
+     ],
+     "TINY": [
+      3,
+      8,
+      1,
+      -1
+     ],
+     "TOUGH": [
+      13,
+      4,
+      -1,
+      -1
+     ],
+     "SPACE": [
+      4,
+      4,
+      1,
+      1
+     ],
+     "FREEZE": [
+      1,
+      5,
+      0,
+      1
+     ],
+     "BOIL": [
+      1,
+      0,
+      1,
+      0
+     ],
+     "DRIED": [
+      5,
+      8,
+      -1,
+      1
+     ],
+     "CLAWS": [
+      9,
+      13,
+      -1,
+      0
+     ],
+     "EXTREME": [
+      0,
+      11,
+      0,
+      -1
+     ],
+     "SURVIVE": [
+      0,
+      14,
+      1,
+      -1
+     ],
+     "DEEP SEA": [
+      0,
+      2,
+      1,
+      0
+     ],
+     "CURL": [
+      2,
+      6,
+      0,
+      1
+     ],
+     "ASTRONAUT": [
+      8,
+      3,
+      -1,
+      0
+     ]
+    }
+   },
+   {
+    "title": "Super Senses",
+    "question": "An eagle spots a rabbit from very far away. Which sense is it using?",
+    "answer": "EYESIGHT",
+    "fact": "An eagle can see fine details from much farther away than a person can.",
+    "words": [
+     "SMELL",
+     "TASTE",
+     "TOUCH",
+     "HEARING",
+     "WHISKERS",
+     "ANTENNAE",
+     "NOSE",
+     "EARS",
+     "TONGUE",
+     "SONAR",
+     "SHARK",
+     "ELECTRIC",
+     "VIBRATION",
+     "MAGNETIC"
+    ],
+    "n": 98,
+    "grid": [
+     "EEYNEWSISTGHAEH",
+     "TTAOLBHOPEONTAE",
+     "ESYIHLNIUYTUERA",
+     "BAITWAEGSEUSCSR",
+     "CTNARVNMNKCWZHI",
+     "MRKRBOCNSDECNON",
+     "RENBTCASNCSRRFG",
+     "JTLIPEXKRAHSSNM",
+     "ADCVACIRTCELERO",
+     "CANDMAGNETICRAT",
+     "UUUOHDTPBOJEKBK",
+     "ONOSESENMXAPINN",
+     "ZTVNOLQLRLDAOAG",
+     "LASRXTYVSOSMEPP",
+     "ERMKAABONEHGESE"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      7
+     ],
+     [
+      0,
+      10
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pos": {
+     "SMELL": [
+      5,
+      8,
+      -1,
+      -1
+     ],
+     "TASTE": [
+      4,
+      1,
+      -1,
+      0
+     ],
+     "TOUCH": [
+      0,
+      9,
+      1,
+      1
+     ],
+     "HEARING": [
+      0,
+      14,
+      1,
+      0
+     ],
+     "WHISKERS": [
+      0,
+      5,
+      1,
+      1
+     ],
+     "ANTENNAE": [
+      0,
+      12,
+      1,
+      -1
+     ],
+     "NOSE": [
+      11,
+      1,
+      0,
+      1
+     ],
+     "EARS": [
+      0,
+      13,
+      1,
+      0
+     ],
+     "TONGUE": [
+      6,
+      4,
+      -1,
+      1
+     ],
+     "SONAR": [
+      0,
+      8,
+      1,
+      -1
+     ],
+     "SHARK": [
+      7,
+      11,
+      0,
+      -1
+     ],
+     "ELECTRIC": [
+      8,
+      12,
+      0,
+      -1
+     ],
+     "VIBRATION": [
+      8,
+      3,
+      -1,
+      0
+     ],
+     "MAGNETIC": [
+      9,
+      4,
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "title": "Animal Geniuses",
+    "question": "What can crows remember about people, even years later?",
+    "answer": "THEIR FACES",
+    "fact": "In one study, crows scolded people wearing the mask of someone who had caught them before.",
+    "words": [
+     "CROW",
+     "RAVEN",
+     "PARROT",
+     "CHIMPANZEE",
+     "OCTOPUS",
+     "DOLPHIN",
+     "PIG",
+     "ELEPHANT",
+     "TOOLS",
+     "PUZZLE",
+     "MEMORY",
+     "MIRROR",
+     "SOLVE",
+     "LEARN"
+    ],
+    "n": 99,
+    "grid": [
+     "CTHNEIELEPHANTR",
+     "FHRNISUPOTCOATC",
+     "EMIARHTOOLSSLOT",
+     "UEBMVAPIERTRBRR",
+     "EMYUPEELDOPHPRP",
+     "COIQOANLOUWSNAH",
+     "WRWWUKNGZDWZWPM",
+     "TYPUGSEZDEVLOSL",
+     "VEJNLRLREMNZWNR",
+     "TNACOEPSXEAROWA",
+     "FHARNIOACURSRNG",
+     "EORPGCFTXAALCVY",
+     "NISNAHAKUJKOJXO",
+     "MGPPERSDGHBIOPC",
+     "PQDHEFEOZTSEERY"
+    ],
+    "secret": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      1,
+      14
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      11
+     ]
+    ],
+    "pos": {
+     "CROW": [
+      11,
+      12,
+      -1,
+      0
+     ],
+     "RAVEN": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "PARROT": [
+      6,
+      13,
+      -1,
+      0
+     ],
+     "CHIMPANZEE": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "OCTOPUS": [
+      1,
+      11,
+      0,
+      -1
+     ],
+     "DOLPHIN": [
+      6,
+      9,
+      -1,
+      -1
+     ],
+     "PIG": [
+      9,
+      6,
+      1,
+      -1
+     ],
+     "ELEPHANT": [
+      0,
+      6,
+      0,
+      1
+     ],
+     "TOOLS": [
+      2,
+      6,
+      0,
+      1
+     ],
+     "PUZZLE": [
+      4,
+      10,
+      1,
+      -1
+     ],
+     "MEMORY": [
+      2,
+      1,
+      1,
+      0
+     ],
+     "MIRROR": [
+      13,
+      0,
+      -1,
+      1
+     ],
+     "SOLVE": [
+      7,
+      13,
+      0,
+      -1
+     ],
+     "LEARN": [
+      5,
+      7,
+      -1,
+      -1
+     ]
+    }
+   },
+   {
+    "title": "Great Travelers",
+    "question": "Which butterfly can fly thousands of miles to spend winter in Mexico?",
+    "answer": "MONARCH",
+    "fact": "The monarchs that fly south have never made the trip before, but they still find the way.",
+    "words": [
+     "WILDEBEEST",
+     "CARIBOU",
+     "GEESE",
+     "SALMON",
+     "WHALES",
+     "STORK",
+     "TURTLES",
+     "MIGRATION",
+     "JOURNEY",
+     "COMPASS",
+     "STARS",
+     "SOUTH",
+     "SEASON",
+     "FLYWAY"
+    ],
+    "n": 100,
+    "grid": [
+     "MONSELAHWNWASRC",
+     "HROTIEAQEILRRTM",
+     "ILMOXUSSLSANLTT",
+     "IQLRCEODOTEIOUN",
+     "ZDAKAHEBSUYEWRQ",
+     "QSSSLBNOIETEGTW",
+     "ACOVECVVNRRHNLD",
+     "ONOEAAERNAAUEEK",
+     "TMSMDNUUEFRCVSE",
+     "FTQEPOFLYWAYRTS",
+     "VFFTJASDPYPRUEL",
+     "NEODANSXWESAHKG",
+     "OUYQGCRSTMKBWEC",
+     "OHMIGRATIONIAEO",
+     "IVWADREAOGTVOIF"
+    ],
+    "secret": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      9
+     ],
+     [
+      0,
+      11
+     ],
+     [
+      0,
+      13
+     ],
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "pos": {
+     "WILDEBEEST": [
+      0,
+      10,
+      1,
+      -1
+     ],
+     "CARIBOU": [
+      8,
+      11,
+      -1,
+      -1
+     ],
+     "GEESE": [
+      5,
+      12,
+      -1,
+      -1
+     ],
+     "SALMON": [
+      5,
+      2,
+      -1,
+      0
+     ],
+     "WHALES": [
+      0,
+      8,
+      0,
+      -1
+     ],
+     "STORK": [
+      0,
+      3,
+      1,
+      0
+     ],
+     "TURTLES": [
+      2,
+      13,
+      1,
+      0
+     ],
+     "MIGRATION": [
+      13,
+      2,
+      0,
+      1
+     ],
+     "JOURNEY": [
+      10,
+      4,
+      -1,
+      1
+     ],
+     "COMPASS": [
+      6,
+      1,
+      1,
+      1
+     ],
+     "STARS": [
+      4,
+      8,
+      -1,
+      1
+     ],
+     "SOUTH": [
+      2,
+      7,
+      1,
+      1
+     ],
+     "SEASON": [
+      2,
+      6,
+      1,
+      -1
+     ],
+     "FLYWAY": [
+      9,
+      6,
+      0,
+      1
+     ]
+    }
+   }
+  ],
+  "level": "hard"
+ }
+]
