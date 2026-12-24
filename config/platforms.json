@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "description": "Specs de impressao por plataforma usadas por tools/pipeline.py. Regras mudam: conferir a fonte antes de publicar. Se verified_at tiver mais de 90 dias, reconferir.",
+  "common": {
+    "interior_bleed": false,
+    "interior_note": "Miolo sem sangria (arte dentro da margem de 0,5 pol), o mesmo PDF serve nas tres plataformas.",
+    "cover_bleed_in": 0.125,
+    "dpi": 300
+  },
+  "platforms": {
+    "kdp": {
+      "name": "Amazon KDP (paperback)",
+      "verified_at": "2026-12-13",
+      "sources": [
+        "https://kdp.amazon.com/en_US/help/topic/G201834180",
+        "https://kdp.amazon.com/en_US/help/topic/G201953020"
+      ],
+      "min_pages": 24,
+      "even_pages": true,
+      "spine_in_per_page": 0.002252,
+      "spine_add_in": 0.0,
+      "spine_formula_note": "papel branco, interior P&B: paginas x 0,002252 pol (FATO, ajuda KDP)",
+      "spine_text_min_pages": 79,
+      "barcode_box_in": [2.0, 1.2],
+      "barcode_note": "KDP imprime o codigo de barras no canto inferior direito do verso se o arquivo nao tiver um; a area fica livre.",
+      "cover_color": "RGB",
+      "not_sold_on": ["amazon.com.br", "amazon.com.mx", "amazon.in"]
+    },
+    "ingramspark": {
+      "name": "IngramSpark (paperback)",
+      "verified_at": "2026-12-13",
+      "sources": [
+        "https://www.ingramspark.com/blog/file-requirements-for-print-books"
+      ],
+      "min_pages": 24,
+      "min_pages_note": "ESTIMATIVA: minimo nao confirmado na fonte lida; conferir no calculador da IngramSpark.",
+      "even_pages": true,
+      "spine_in_per_page": 0.002252,
+      "spine_add_in": 0.0,
+      "spine_formula_note": "ESTIMATIVA: a IngramSpark nao publica a formula; usar o gerador de template da conta (envia por e-mail) e ajustar spine_in_per_page.",
+      "spine_text_min_pages": 48,
+      "barcode_box_in": [1.75, 1.0],
+      "barcode_note": "Codigo de barras obrigatorio; se nao for fornecido, a IngramSpark coloca. Area de 1,75 x 1 pol livre. Uma pagina de codigo de barras e acrescentada no fim do miolo.",
+      "cover_color": "CMYK",
+      "isbn_note": "Exige ISBN proprio (o ISBN gratuito do KDP nao vale aqui)."
+    },
+    "lulu": {
+      "name": "Lulu (paperback perfect bound)",
+      "verified_at": "2026-12-13",
+      "sources": [
+        "https://assets.lulu.com/media/guides/en/lulu-book-creation-guide.pdf"
+      ],
+      "min_pages": 32,
+      "min_pages_note": "Paperback na Lulu exige 32 paginas: o pipeline completa com paginas 'Desenhe aqui' so na edicao Lulu.",
+      "even_pages": true,
+      "spine_in_per_page": 0.0022523,
+      "spine_add_in": 0.06,
+      "spine_formula_note": "FATO: (paginas / 444) + 0,06 pol (guia de criacao da Lulu)",
+      "spine_text_min_pages": 81,
+      "barcode_box_in": [2.0, 1.2],
+      "barcode_note": "Area reservada por seguranca no verso.",
+      "cover_color": "RGB"
+    }
+  }
+}

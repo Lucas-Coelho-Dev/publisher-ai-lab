@@ -1,0 +1,95 @@
+{
+  "jobs": [
+    {
+      "id": "cover-front",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nFull-color cover art, portrait, warm and bright, bold outlines, readable as a small thumbnail. Do NOT draw any words, letters or numbers. Keep faces and important details at least 0.6 in from the edges.\n\nEdit IMAGE 1: keep exactly the same scene, characters, faces, clothes, colors and style, but zoom out so the whole stable and all characters become smaller and sit in the lower 62% of the picture, with straw floor below them and the night landscape at both sides. The top 36% of the picture is ONLY plain deep blue night sky with tiny faint stars, completely empty for a title: no big star there. The big shining star is small, just above the roof, below that empty area. No words.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/1-capa/cover-front.png"
+      ]
+    },
+    {
+      "id": "p12",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: the same THREE SHEPHERDS from IMAGE 1 (old man with long beard and crook, man with short beard and checked head cloth, curly-haired boy with shoulder bag) running happily down a hill path from left to right, the boy in front, two fluffy sheep running along; the small town of Bethlehem with one big star far away. No donkey, no angel.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p10.png"
+      ]
+    },
+    {
+      "id": "p13",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: inside the stable of IMAGE 1: baby Jesus in the manger in the center, Mary and Joseph kneeling behind it, exactly as in IMAGE 1; in front, seen from the side, the THREE SHEPHERDS of IMAGE 2 kneeling: the old man with the crook and the man with the checked head cloth on the left, the curly-haired boy holding a small lamb on the right; the donkey of IMAGE 1 looks on from behind at the right. EXACTLY 5 people plus the baby. No angel, no kings, no wise men, no turbans.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p09.png",
+        "saida/2-paginas/p10.png"
+      ]
+    },
+    {
+      "id": "p19",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: ONE very big thick Christmas candle filling most of the page, with a large simple flame and wide empty light rays around it, standing in a round holder with a ring of pine branches, round berries and a big ribbon bow. ONLY the candle: no people, no animals, no stable.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p18.png"
+      ]
+    },
+    {
+      "id": "p20",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: one very big wrapped gift box in the center with a wide ribbon and a huge bow, wrapping paper with large hearts and stars; two smaller gifts beside it; TOBY the little donkey exactly as in IMAGE 1 (big round head, long upright ears, striped blanket with fringe, small heart on his hip) sitting at the right side with a small bow around his neck. White background with a few outlined stars. No people, no stable.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p02.png"
+      ]
+    },
+    {
+      "id": "p21",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: TWO very big Christmas bells side by side filling most of the page, tied together with a huge ribbon bow, holly leaves with round berries above them, a few simple curved sound lines on each side, simple star decorations on the bells. ONLY the bells: no people, no animals, no stable.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p18.png"
+      ]
+    },
+    {
+      "id": "p23",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: EXACTLY 6 happy modern children about 6 to 9 years old, of different backgrounds and hairstyles (short curls, two braids, straight bob, afro puffs, short straight hair, long ponytail), in simple choir robes with a wide collar, standing in two rows and singing, each holding a closed songbook with a blank cover; a big arched church window with plain panes behind them. No hats, no head coverings, no beards, no adults. Same drawing style as IMAGE 1, not its people.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p22.png"
+      ]
+    },
+    {
+      "id": "p25",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: the old wise man of IMAGE 1 riding his camel (a real camel with a camel head, small ears and one hump) at the lower left; the small town of Bethlehem under one big star at the upper right; between them ONE single wide line of big round dots that starts right in front of the camel, curves gently over the smooth empty dunes and ends at the town. Only one person and one camel. No donkey, no maze, no other lines.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p15.png"
+      ]
+    },
+    {
+      "id": "p27",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: the stable of IMAGE 1 seen from the front with its two posts and roof: baby Jesus asleep in the manger at the far left, the donkey of IMAGE 1 lying at the far right, and between them a very large completely EMPTY white space in the middle and in front, half of the page, for a child to draw in. No other people, no other animals, plain floor without hay lines.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p09.png"
+      ]
+    },
+    {
+      "id": "p30",
+      "model": "gpt-image-2",
+      "prompt": "Children's Christian Christmas coloring book 'The First Christmas with Toby the Little Donkey', ages 4-8.\n\nDraw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number.\n\nTHIS PAGE: TOBY the little donkey exactly as in IMAGE 1 (big round head, long upright ears, striped blanket with fringe, small heart on his hip) jumping with joy in the center, very big, with a small wreath of leaves around his neck; one big star above him; simple round hills and three tiny flat-roof houses behind. No people, no stable, no manger.\n\nILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for young kids, rounded shapes, thick bold outlines, every shape closed, few large open areas that are easy to color with crayons, simple backgrounds with at most 3 depth layers. Night sky stays WHITE with a few outlined stars. No grey, no shading, no hatching, no textures, no large black areas.",
+      "aspectRatio": "3:4",
+      "imageUrls": [
+        "saida/2-paginas/p02.png"
+      ]
+    }
+  ]
+}

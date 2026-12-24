@@ -4,7 +4,15 @@ Pequena editora operada por IA: pesquisa nichos na Amazon, cria livros infantis 
 produz prompts, ilustrações, diagramação e arquivos KDP, e acompanha resultados. Foco inicial: conteúdo cristão infantil,
 hipótese que os dados podem derrubar. Idioma de trabalho: **português**.
 
-## 1. Fluxo principal (regra principal, vale para toda ideia nova)
+## 0. Rota automática (padrão desde 2026-12-13, pedido do operador)
+**O operador dá a ideia → o Claude pesquisa, escreve em en/pt/es, gera as ilustrações na Picsart e monta miolo e capas
+para KDP, IngramSpark e Lulu → o operador revisa e publica.** Comando `/livro-auto`; detalhes em
+`docs/pipeline-automatico.md`; fonte única do livro: `books/<id>/book.json`; script: `tools/pipeline.py`.
+Ilustrações pela API da Picsart (`PICSART_API_KEY` como segredo do ambiente, nunca no repo ou no chat) ou, sem ela,
+pela CLI no PC do operador (um comando: `picsart/gerar.ps1`). Nesta rota, as proibições da seção 1 sobre gerar imagens
+e prompts por ilustração não se aplicam. O fluxo da seção 1 (Color Koala) continua disponível como alternativa.
+
+## 1. Fluxo Color Koala (alternativa)
 **O operador dá a ideia → o Claude pesquisa e cria tudo → o Claude entrega UM prompt → o Color Koala produz o livro.**
 
 Uma frase como "Crie uma história bíblica de Noé." basta para começar. O Claude, sem formulários e sem perguntas:
@@ -68,7 +76,8 @@ P1 a P3 acontecem na mesma resposta à ideia. Pesquisas longas de nicho (R1–R4
 ## 7. Ferramentas e scripts
 | Uso | Ferramenta |
 |---|---|
-| Livro completo: ilustrações, páginas, capa, PDFs de interior e capa, listing | Color Koala, Publishing Mode (`books/<id>/prompts/color-koala.md`) |
+| **Livro completo automático em vários idiomas (padrão)** | `tools/pipeline.py` + Picsart (API ou CLI) + `config/platforms.json` |
+| Livro completo pelo Color Koala (alternativa) | Color Koala, Publishing Mode (`books/<id>/prompts/color-koala.md`) |
 | Correções de páginas | Na mesma conversa do Color Koala (`prompts/review-fix.md`) |
 | Páginas em lote no Picsart (assinatura do operador) | CLI oficial `gen-ai` com manifesto (`books/<id>/picsart/`), GPT Image 2, uma imagem por página, sem texto; o operador roda no PC dele com login próprio. Texto e PDF pelo `tools/build_interior.py` |
 | Atividades exatas, se o Color Koala falhar nelas (labirinto, caça-palavras, ligue os pontos) | `tools/make_activities.py` (reserva) |
@@ -110,7 +119,7 @@ para pesquisas longas, `localization-kdp-specialist` em P7. Uma ideia nova é tr
 - Commit a cada entrega: `[<id>] <etapa>: <resumo>`. Push para o GitHub (`Lucas-Coelho-Dev/publisher-ai-lab`) autorizado pelo operador.
 
 ## 11. Formato das respostas
-Para uma ideia nova: as 3 partes da seção 1. Nas demais entregas, direto e orientado à execução, informando só:
+Para uma ideia nova na rota automática: o que ficou pronto, o pacote e a ação do operador; na rota Color Koala: as 3 partes da seção 1. Nas demais entregas, direto e orientado à execução, informando só:
 1. O que foi efetivamente concluído.
 2. Arquivos criados ou modificados.
 3. Próxima ação prática.
@@ -118,4 +127,4 @@ Para uma ideia nova: as 3 partes da seção 1. Nas demais entregas, direto e ori
 Evitar planos enormes, repetir o que já está nos arquivos, listas de possibilidades e perguntas que o Claude pode decidir.
 
 ## 12. Comandos
-`/status` · `/nova-pesquisa <tema>` · `/novo-livro <título> [pesquisa]` · `/continuar <id>` · `/importar <id> <arquivo>` · `/aprovar <id> <etapa>` (só o operador). Uma ideia em texto livre ("Crie uma história...") equivale a `/novo-livro`.
+`/livro-auto <ideia>` (padrão) · `/status` · `/nova-pesquisa <tema>` · `/novo-livro <título> [pesquisa]` · `/continuar <id>` · `/importar <id> <arquivo>` · `/aprovar <id> <etapa>` (só o operador). Uma ideia em texto livre ("Crie uma história...") equivale a `/livro-auto`; `/novo-livro` é a rota Color Koala.

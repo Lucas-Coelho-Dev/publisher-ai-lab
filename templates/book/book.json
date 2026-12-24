@@ -1,0 +1,141 @@
+{
+ "_doc": "Esqueleto do book.json do pipeline automatico (docs/pipeline-automatico.md). Substitua todos os textos; exemplo completo em books/B0001-arca-de-noe/book.json.",
+ "id": "__ID__",
+ "languages": [
+  "en",
+  "pt",
+  "es"
+ ],
+ "master_language": "en",
+ "platforms": [
+  "kdp",
+  "ingramspark",
+  "lulu"
+ ],
+ "age_range": "6-8",
+ "author": "",
+ "trim_in": [
+  8.5,
+  11
+ ],
+ "safety_margin_in": 0.5,
+ "min_dpi": 300,
+ "generation": {
+  "model": "gpt-image-2",
+  "aspectRatio": "3:4",
+  "upscale_model": "topaz-upscale-image",
+  "threshold": 170
+ },
+ "title": {
+  "en": "__TITLE__",
+  "pt": "",
+  "es": ""
+ },
+ "subtitle": {
+  "en": "",
+  "pt": "",
+  "es": ""
+ },
+ "prompt_header": "Children's coloring book '__TITLE__', ages 6-8.",
+ "interior_rules": "Draw ONE single full-page interior illustration, portrait 8.5x11 page. IMAGE 1 shows the character designs: copy every character exactly from it, but as black line art. Do NOT draw any words, letters, numbers or captions: the top 20% of the page must stay completely empty white because the text is added later. One page only, no frame, no page number.",
+ "cover_rules": "Full-color front/back cover art, portrait 8.5x11, bright and warm, readable as a small thumbnail. Do NOT draw any words, letters or numbers. Leave the top 30% as simple open sky for the title. Keep faces at least 0.5 in from the edges.",
+ "style": "ILLUSTRATION STYLE: clean black line art on pure white, friendly cartoon for kids, thick bold outlines, closed shapes, large open areas to color, simple backgrounds. No grey, no shading, no large black areas.",
+ "characters": "CHARACTERS - identical on every page: <descricao visual completa de cada personagem>",
+ "illustrations": [
+  {
+   "id": "cover-front",
+   "kind": "cover",
+   "prompt": "<cena da frente da capa>"
+  },
+  {
+   "id": "cover-back",
+   "kind": "cover",
+   "prompt": "<cena simples do verso, metade de cima livre para o texto>"
+  },
+  {
+   "id": "p01",
+   "prompt": "<cena da pagina 1>"
+  }
+ ],
+ "images": {},
+ "cover": {
+  "front": "cover-front",
+  "back": "cover-back",
+  "colors": {
+   "title": [
+    22,
+    42,
+    100
+   ],
+   "title_stroke": "white",
+   "ribbon": [
+    255,
+    212,
+    70
+   ],
+   "ribbon_text": [
+    22,
+    42,
+    100
+   ]
+  },
+  "back_text": {
+   "en": "",
+   "pt": "",
+   "es": ""
+  }
+ },
+ "filler_page": {
+  "type": "draw",
+  "heading": {
+   "en": "Draw your own scene!",
+   "pt": "Desenhe a sua cena!",
+   "es": "¡Dibuja tu propia escena!"
+  }
+ },
+ "pages": [
+  {
+   "type": "title",
+   "title": {
+    "en": "__TITLE__",
+    "pt": "",
+    "es": ""
+   },
+   "subtitle": {
+    "en": "",
+    "pt": "",
+    "es": ""
+   },
+   "image": "P01"
+  }
+ ],
+ "listing": {
+  "en": {
+   "marketplaces": [
+    "amazon.com"
+   ],
+   "categories": [],
+   "keywords": [],
+   "description": ""
+  },
+  "pt": {
+   "marketplaces": [
+    "amazon.com",
+    "amazon.es"
+   ],
+   "categories": [],
+   "keywords": [],
+   "description": "",
+   "notes": "Paperback KDP nao e vendido na Amazon.com.br."
+  },
+  "es": {
+   "marketplaces": [
+    "amazon.com",
+    "amazon.es"
+   ],
+   "categories": [],
+   "keywords": [],
+   "description": ""
+  }
+ }
+}

@@ -1,0 +1,643 @@
+{
+ "_doc": "Fonte unica do livro. Ingles (pedido do operador). Ilustracoes por tools/gerar_local.py: char_refs sao personagens isolados em assets/refs.",
+ "id": "B0003-carnaval-do-rio",
+ "languages": [
+  "en"
+ ],
+ "master_language": "en",
+ "platforms": [
+  "kdp"
+ ],
+ "age_range": "4-8",
+ "author": "",
+ "trim_in": [
+  8.5,
+  11
+ ],
+ "safety_margin_in": 0.5,
+ "min_dpi": 300,
+ "generation": {
+  "model": "FLUX.2-klein-4B (local)",
+  "upscale": "local",
+  "threshold": 170,
+  "thicken": true
+ },
+ "title": {
+  "en": "Rio Carnival with Beto the Little Toucan"
+ },
+ "subtitle": {
+  "en": "A Brazil Coloring Book for Kids Ages 4-8"
+ },
+ "illustrations": [
+  {
+   "id": "cover-front",
+   "kind": "cover",
+   "color": true,
+   "prompt": "A big festive carnival night. In the lower 60 percent of the picture, large in the foreground: the little toucan from image 1, colored: deep navy blue body and wings, sunny yellow chest and cheeks, big bright orange beak with a red tip band, red neckerchief, orange feet, playing a red and yellow drum that hangs from a strap; beside him the girl from image 2 with light brown skin and dark brown curly hair in two round puffs, dancing with open arms, wearing her sun costume in color: golden sun rays headband, long sleeve turquoise tunic with a golden sun, yellow trousers with ruffles. Behind them a turquoise bay, green hills, the smooth rounded Sugarloaf Mountain, paper streamers and confetti in pink, yellow and turquoise. The upper 40 percent of the picture is ONLY plain empty deep violet blue sky with a few confetti dots near the edges. Bright cheerful children's book cover illustration, flat vivid colors, thick dark outlines, clean cartoon style, no text, no letters, no border.",
+   "char_refs": [
+    "beto",
+    "bia-sol"
+   ]
+  },
+  {
+   "id": "cover-back",
+   "kind": "cover",
+   "color": true,
+   "prompt": "Wide quiet evening view of a turquoise bay with the smooth rounded Sugarloaf Mountain and green hills, the little toucan from image 1, colored: deep navy blue body and wings, sunny yellow chest and cheeks, big bright orange beak with a red tip band, red neckerchief, orange feet, small, sitting on a green hill at the lower left, looking up. The upper half is ONLY plain empty deep violet blue evening sky with a few tiny confetti dots. The lower right corner is plain green grass with nothing on it. Bright cheerful children's book cover illustration, flat vivid colors, thick dark outlines, clean cartoon style, no text, no letters, no border.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p01",
+   "prompt": "a parade scene: the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) standing on top of a big round drum in the middle of the page, one wing up, wearing a small crown with three feathers; a garland of triangle bunting flags hangs across the top, two palm trees at the sides, big confetti circles. Only one toucan. No letters. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p02",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) popping out of the top of a very large round drum decorated with big triangles, only his head and his two open wings are visible above the drum, the rest of his body is hidden inside the drum. Only one toucan, plain white background. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p03",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) sitting on a thick tree branch with very large tropical leaves and two big hibiscus flowers around him; far behind, simple rounded mountains by the sea and a small sailboat. Only one toucan. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p04",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) standing on a branch with his beak wide open, croaking loudly, eyes squeezed shut; on a second branch at the right three tiny round songbirds cover their ears with their wings. Large leaves. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p05",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) flying in the air with both wings spread wide, seen from the side, above rounded hills covered with big round treetops, two fluffy clouds, a simple sun without a face. Only one toucan. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p06",
+   "prompt": "one big round cable car cabin hanging from a thick cable, the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) looking out of its large open window and waving; behind it the tall smooth rounded Sugarloaf Mountain of Rio de Janeiro rising from the sea, simple waves and one small boat. Only one toucan. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p07",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) standing on a sandy beach under a big striped beach umbrella, drinking from a large green coconut with a straw; calm sea waves and two palm trees behind. Only one toucan. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p08",
+   "prompt": "side view of one small old-fashioned open-sided tram on rails: long rounded roof held by thin posts, no walls, no doors, rows of wooden benches, small metal train wheels; the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) sits on the front bench inside the tram. The tram rides on the top of a tall white stone bridge with big round arches. Only one toucan, no other passengers, no letters, no numbers. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p09",
+   "prompt": "the girl from image 1 (curly hair in two round puffs, star t-shirt, ruffled skirt, sneakers) playing one big round drum that stands on the floor in front of her, holding one padded drumstick, laughing. Only one girl. Simple music swirls around, no letters. No border, no frame.",
+   "char_refs": [
+    "bia"
+   ]
+  },
+  {
+   "id": "p10",
+   "prompt": "the girl from image 2 (curly hair in two round puffs, star t-shirt, ruffled skirt) kneeling and holding out a round crown with large feathers; the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) stands in front of her looking at the crown with surprise. One girl and one toucan only. Plain background with a few stars. No border, no frame.",
+   "char_refs": [
+    "beto",
+    "bia"
+   ]
+  },
+  {
+   "id": "p11",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) on a small step ladder, seen from behind and from the side, painting a very large plain star with a wide paintbrush, the star has only a few big dots and wide stripes; one open paint bucket on the floor. Only one toucan. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p12",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) wearing a gigantic carnival hat with a wide brim, tall feathers and a big round jewel, the hat is much too large and tips over one of his eyes; he laughs, wings up. Only one toucan, plain background with a few confetti circles. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p13",
+   "prompt": "desenho vetorial: assets/vector/p13.svg",
+   "char_refs": []
+  },
+  {
+   "id": "p14",
+   "prompt": "desenho vetorial: assets/vector/p14.svg",
+   "char_refs": []
+  },
+  {
+   "id": "p15",
+   "prompt": "desenho vetorial: assets/vector/p15.svg",
+   "char_refs": []
+  },
+  {
+   "id": "p16",
+   "prompt": "one happy little boy about six years old with short curly hair, full body, wearing a butterfly costume: very large butterfly wings with big simple spots, a headband with two round antennae, plain long sleeve shirt and long trousers, arms open. Only one boy, big confetti circles. No border, no frame.",
+   "char_refs": []
+  },
+  {
+   "id": "p17",
+   "prompt": "one elegant smiling Brazilian woman, full body, seen from the front, long curly hair, sparkling tiara, long sleeve ball gown with a huge round skirt down to the floor decorated with a few big stars and hearts. Her right hand is closed tightly around a tall flag pole that stands beside her on the left side of the picture, away from her face; a large waving flag flies from the top of the pole and shows only one big plain sun. Her other hand holds out her skirt. Only one woman, two arms. No border, no frame.",
+   "char_refs": []
+  },
+  {
+   "id": "p18",
+   "prompt": "one elegant smiling Brazilian man dancing, full body, wearing a long embroidered coat with big buttons and wide cuffs, knee breeches, long stockings, buckled shoes, a curly white wig and a hat with feathers, holding an open hand fan, one leg forward in a bow. Only one man. No border, no frame.",
+   "char_refs": []
+  },
+  {
+   "id": "p19",
+   "prompt": "one smiling Brazilian grandmother dancing, full body, wearing a head wrap turban, a wide lace blouse covering her shoulders, big round bead necklaces and an enormous round bell-shaped skirt decorated with large flowers, arms open. Only one woman. No border, no frame.",
+   "char_refs": []
+  },
+  {
+   "id": "p20",
+   "prompt": "ONE giant carnival parade float seen from the side: a long low flat stage platform with a wide curtain skirt that hides the wheels, on top of the platform one enormous smiling fish sculpture with a few very large round scales and big fins, three giant simple flowers and two seashells beside it. Few details, big open areas. No people, no letters. No border, no frame.",
+   "char_refs": []
+  },
+  {
+   "id": "p21",
+   "prompt": "the girl from image 1 in the same sun costume, standing on both feet, exactly two legs, both arms raised high in joy, a big garland of triangle bunting flags across the top, two tall street lamps and confetti circles. Only one girl. No border, no frame.",
+   "char_refs": [
+    "bia-sol"
+   ]
+  },
+  {
+   "id": "p22",
+   "prompt": "the girl from image 2 in her sun costume kneeling and talking to the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) who stands in front of her and looks up at her; a round drum on the ground beside them. One girl and one toucan only, plain background. No border, no frame.",
+   "char_refs": [
+    "beto",
+    "bia-sol"
+   ]
+  },
+  {
+   "id": "p23",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) leaning forward and tapping the tip of his huge beak on the top of a big round drum, eyes closed happily, short impact lines around the beak tip, stars and swirls flying up. Only one toucan and one drum. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p24",
+   "prompt": "the girl from image 2 in her sun costume dancing with arms up, side by side with the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) who jumps with both wings up; confetti circles and streamers. One girl and one toucan only. No border, no frame.",
+   "char_refs": [
+    "beto",
+    "bia-sol"
+   ]
+  },
+  {
+   "id": "p25",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) sleeping peacefully with closed eyes, curled up on a big hammock tied between two palm trees; above him in the sky three very large simple flower-shaped fireworks with few wide petals and a crescent moon; the smooth rounded Sugarloaf Mountain and the sea behind. White sky. Only one toucan. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  },
+  {
+   "id": "p26",
+   "prompt": "desenho vetorial: assets/vector/p26.svg",
+   "char_refs": []
+  },
+  {
+   "id": "p27",
+   "prompt": "desenho vetorial (mastro e bandeira) com o Beto gerado: assets/vector/p27.svg",
+   "char_refs": []
+  },
+  {
+   "id": "p30",
+   "prompt": "the little toucan from image 1 (big round head, huge curved beak, small feather tuft, neckerchief, chubby white body) jumping high in the air with joy, both wings spread up, two feet with three toes each clearly visible below his body, big smile; a garland of confetti circles and curled paper streamers around him, his small round shadow on the ground below. Only one toucan, two legs, plain background. No border, no frame.",
+   "char_refs": [
+    "beto"
+   ]
+  }
+ ],
+ "images": {},
+ "cover": {
+  "front": "cover-front",
+  "back": "cover-back",
+  "title_lines": {
+   "en": "Rio Carnival\nwith Beto the Little Toucan"
+  },
+  "title_fit": [
+   0.8,
+   0.78,
+   0.7
+  ],
+  "back_box_left": 0,
+  "colors": {
+   "title": [
+    255,
+    221,
+    64
+   ],
+   "title_stroke": [
+    38,
+    20,
+    92
+   ],
+   "ribbon": [
+    255,
+    120,
+    60
+   ],
+   "ribbon_text": [
+    38,
+    20,
+    92
+   ],
+   "back_text": [
+    38,
+    20,
+    92
+   ]
+  },
+  "back_text": {
+   "en": "Boom, boom, boom! Where is that music coming from? Follow Beto, a little toucan who cannot sing, across Rio de Janeiro to the biggest party of the year! Color the beach, the drums, the costumes and the parade, learn a few words in Portuguese and find your own beat. For ages 4-8."
+  }
+ },
+ "filler_page": {
+  "type": "draw",
+  "heading": {
+   "en": "Draw your own Carnival!"
+  }
+ },
+ "pages": [
+  {
+   "type": "title",
+   "title": {
+    "en": "Rio Carnival"
+   },
+   "subtitle": {
+    "en": "with Beto the Little Toucan\nA Brazil Coloring Book"
+   },
+   "image": "P01"
+  },
+  {
+   "type": "owner",
+   "heading": {
+    "en": "This book belongs to:"
+   },
+   "intro": {
+    "en": "Olá! (oh-LAH) That means hello! I'm Beto, a little toucan. Come with me to Carnival in Rio de Janeiro, Brazil!"
+   },
+   "image": "P02",
+   "credits": {
+    "en": "Text and illustrations created with the help of AI tools and reviewed by the publisher. © 2026. All rights reserved."
+   }
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Beto lived in a green forest above Rio de Janeiro, a big city by the sea in Brazil."
+   },
+   "image": "P03"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "All the other birds could sing. But when Beto tried... CROAK! \"I can't make music,\" he said."
+   },
+   "image": "P04"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Then he heard a sound from far away. Boom, boom, boom! Beto flew off to find it."
+   },
+   "image": "P05"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "He rode the cable car at Sugarloaf Mountain. What a view! But the music was not there."
+   },
+   "image": "P06"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "He stopped at the beach for cold coconut water. Yum! But the music was not there."
+   },
+   "image": "P07"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "He rode a little streetcar up the hill. Ding, ding! Now the music was very close."
+   },
+   "image": "P08"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "There it was! A girl named Bia was playing a big drum. \"Carnival is coming!\" she said."
+   },
+   "image": "P09"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "\"Carnival is a giant party with music, dancing and costumes,\" said Bia. \"Do you want to help us?\""
+   },
+   "image": "P10"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "They cut and glued and painted. It takes many months to get ready for the big parade!"
+   },
+   "image": "P11"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Beto tried on a carnival hat. Oops! Too big!"
+   },
+   "image": "P12"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Surdo"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "This big drum goes BOOM! It is the heartbeat of samba."
+   },
+   "image": "P13"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Pandeiro"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "Tap it and shake it! The little metal discs jingle."
+   },
+   "image": "P14"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Whistle"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "TWEET! The drum leader uses it to guide all the drummers."
+   },
+   "image": "P15"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Costumes"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "At Carnival you can be anything. Even a butterfly!"
+   },
+   "image": "P16"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Flag Bearer"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "She spins and spins to show the flag of her samba school."
+   },
+   "image": "P17"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Flag Bearer's Partner"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "He bows and dances around her to honor the flag."
+   },
+   "image": "P18"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Baianas"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "Their wide skirts twirl like giant flowers."
+   },
+   "image": "P19"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "The Floats"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "A float is a huge stage on wheels. This one is a giant fish!"
+   },
+   "image": "P20"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "The big night was here! Bia dressed up as the sun, with rays all around her head."
+   },
+   "image": "P21"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "But something was missing. \"Our song needs one more sound,\" said Bia. \"Can you help, Beto?\""
+   },
+   "image": "P22"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Beto had an idea. He tapped his big beak. Tap, tap-tap! Tap, tap-tap! It was perfect!"
+   },
+   "image": "P23"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Everybody danced! Beto did not need to sing. He had his own music all along."
+   },
+   "image": "P24"
+  },
+  {
+   "type": "story",
+   "size": 22,
+   "text": {
+    "en": "Fireworks opened like flowers over Rio. Beto was already dreaming of the next Carnival."
+   },
+   "image": "P25"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "Make your own mask!"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "Draw shapes, dots and sparkles. What colors will you choose?"
+   },
+   "image": "P26"
+  },
+  {
+   "type": "story",
+   "size": 26,
+   "font": "Andika-Bold",
+   "text": {
+    "en": "Design a flag!"
+   },
+   "subsize": 18,
+   "subtext": {
+    "en": "Beto's samba school needs a flag. Draw a sun, a star or your favorite animal."
+   },
+   "image": "P27"
+  },
+  {
+   "type": "text",
+   "heading": {
+    "en": "Say it in Portuguese!"
+   },
+   "size": 18,
+   "paragraphs": [
+    {
+     "en": "Hello = Olá (oh-LAH)"
+    },
+    {
+     "en": "Carnival = Carnaval (kar-nah-VOW)"
+    },
+    {
+     "en": "Drum = Tambor (tahm-BOR)"
+    },
+    {
+     "en": "Costume = Fantasia (fahn-tah-ZEE-ah)"
+    },
+    {
+     "en": "Friend = Amigo (ah-MEE-goo)"
+    },
+    {
+     "en": "Bye-bye = Tchau (CHOW)"
+    }
+   ],
+   "image": "P14"
+  },
+  {
+   "type": "text",
+   "heading": {
+    "en": "For parents and teachers"
+   },
+   "size": 15,
+   "paragraphs": [
+    {
+     "en": "Carnival is celebrated in Brazil every year, in the days before Lent. In Rio de Janeiro, samba schools spend months preparing music, costumes and floats for a famous parade. A samba school is a community group, not a school with classrooms."
+    },
+    {
+     "en": "Samba grew out of Afro-Brazilian music and culture. The wing of the Baianas honors the women from Bahia who helped samba grow in Rio."
+    },
+    {
+     "en": "Beto and Bia are original characters. The samba school in this story is imaginary. Real toucans do not sing sweet songs: they make deep, grunting calls, and they also clap and tap their bills."
+    },
+    {
+     "en": "Talk about it: What sound can you make with your hands? What costume would you wear? What are you good at that is all your own?"
+    },
+    {
+     "en": "Tip: crayons and colored pencils work best. Markers may bleed through, so place a sheet of paper behind the page."
+    }
+   ],
+   "image": "P15"
+  },
+  {
+   "type": "story",
+   "font": "Andika-Bold",
+   "size": 30,
+   "text": {
+    "en": "Tchau! Bye-bye!\nKeep your own beat!"
+   },
+   "image": "P30"
+  }
+ ],
+ "listing": {
+  "en": {
+   "marketplaces": [
+    "amazon.com",
+    "amazon.co.uk",
+    "amazon.ca",
+    "amazon.com.au"
+   ],
+   "categories": [
+    "Infantil / Atividades, artesanato e jogos / Livros de colorir",
+    "Infantil / Geografia e culturas / Explorar o mundo (America do Sul)",
+    "Infantil / Feriados e celebracoes"
+   ],
+   "keywords": [
+    "brazilian culture activities for children",
+    "samba music and dance picture pages",
+    "south america around the world homeschool",
+    "tropical bird gift for preschool kindergarten",
+    "brazilian family gift portuguese words for kids",
+    "multicultural classroom festival crafts",
+    "rio de janeiro travel souvenir for boys and girls"
+   ],
+   "description": "Boom, boom, boom! Follow Beto, a little toucan who cannot sing, on a colorful adventure through Rio de Janeiro to the biggest party of the year: Carnival!\n\nThis 30-page coloring book tells a sweet story in short, simple sentences for children ages 4 to 8. Each picture page has one large drawing with bold, clear lines, ready for crayons and colored pencils.\n\nInside you will find:\n- The story of Beto and his friend Bia, from the rainforest to the big parade\n- 8 pages about Carnival: the drums, the whistle, the costumes, the flag bearer and her partner, the Baianas and the floats\n- 2 drawing activities: decorate a mask and design a flag\n- 6 words to say in Portuguese\n- A page for parents and teachers about Carnival and samba\n\nA fun way to discover Brazil at home, in the classroom or before a trip. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
+  }
+ }
+}
