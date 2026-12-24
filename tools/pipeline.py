@@ -496,20 +496,40 @@ def draw_title(img, title, subtitle, colors, top, max_h):
             yy += lh
 
 
-def back_text(img, text, colors, safe_px):
+def draw_title_fit(img, title, subtitle, colors, widths, top):
+    """Cada linha do titulo ocupa a fracao da largura pedida em `widths` (a ultima fracao e a do subtitulo na faixa)."""
+    W, _ = img.size
+    d = ImageDraw.Draw(img)
+    y = top
+    for ln, frac in zip(title.split("\n"), widths):
+        f = fit_font(d, ln, W * frac, int(W * 0.2))
+        box = d.textbbox((W / 2, 0), ln, font=f, anchor="ma")
+        st = max(6, f.size // 11)
+        d.text((W / 2, y - box[1] + st), ln, font=f, fill=colors.get("title", "white"), anchor="ma", stroke_width=st, stroke_fill=colors.get("title_stroke", "white"))
+        y += box[3] - box[1] + 2 * st + int(W * 0.012)
+    f = fit_font(d, subtitle, W * widths[-1], int(W * 0.06))
+    h = int(f.size * 1.7)
+    w = d.textlength(subtitle, font=f) + f.size * 1.6
+    y += int(W * 0.008)
+    d.rounded_rectangle(((W - w) / 2, y, (W + w) / 2, y + h), radius=h // 2, fill=colors.get("ribbon", (255, 214, 70)))
+    d.text((W / 2, y + h / 2), subtitle, font=f, fill=colors.get("ribbon_text", (20, 40, 100)), anchor="mm")
+
+
+def back_text(img, text, colors, safe_px, left=0):
     if not text:
         return
     W, H = img.size
+    x0 = max(safe_px, int(W * left))
     d = ImageDraw.Draw(img)
     f = ImageFont.truetype(str(FONT_BOLD), int(W * 0.036))
-    box_w = W - 2 * safe_px
+    box_w = W - safe_px - x0
     lines = wrap_px(d, text, f, box_w - int(W * 0.08))
     lh = int(f.size * 1.3)
     top = safe_px + int(H * 0.02)
-    d.rounded_rectangle((safe_px, top, safe_px + box_w, top + lh * len(lines) + int(f.size * 1.2)), radius=int(f.size), fill="white")
+    d.rounded_rectangle((x0, top, x0 + box_w, top + lh * len(lines) + int(f.size * 1.2)), radius=int(f.size), fill="white")
     y = top + int(f.size * 0.6)
     for ln in lines:
-        d.text((W / 2, y), ln, font=f, fill=colors.get("back_text", colors.get("title", (20, 40, 100))), anchor="ma")
+        d.text((x0 + box_w / 2, y), ln, font=f, fill=colors.get("back_text", colors.get("title", (20, 40, 100))), anchor="ma")
         y += lh
 
 
@@ -547,10 +567,12 @@ def build_cover(cfg, lang, pages, plat_name, spec, out):
         pass
     elif cov.get("title_band"):
         title_panel(front, cover_title, subtitle, cov["title_band"], colors)
+    elif cov.get("title_fit"):
+        draw_title_fit(front, cover_title, subtitle, colors, cov["title_fit"], top=round((bleed + 0.4) * DPI))
     else:
-        draw_title(front, cover_title, subtitle, colors, top=round((bleed + 0.45) * DPI), max_h=int(H * 0.3))
+        draw_title(front, cover_title, subtitle, colors, top=round((bleed + 0.45) * DPI), max_h=int(H * cov.get("title_max_h", 0.3)))
     back = fill(b_img, panel, H)
-    back_text(back, localize(cov.get("back_text", ""), lang, langs), colors, round((bleed + 0.5) * DPI))
+    back_text(back, localize(cov.get("back_text", ""), lang, langs), colors, round((bleed + 0.5) * DPI), cov.get("back_box_left", 0))
     bw, bh = spec["barcode_box_in"]
     bx1 = panel - round((0.25 + 0.125 + 0.25) * DPI)
     by1 = H - round((0.25 + 0.125 + 0.25) * DPI)

@@ -224,7 +224,13 @@
   },
   "back_text": {
    "en": "Walk to Bethlehem with Toby, a little donkey, and color the story of the very first Christmas! 15 Bible story scenes, 7 pages about what Christmas reminds us of, simple activities and questions to talk about together. For ages 4-8."
-  }
+  },
+  "title_fit": [
+   0.86,
+   0.72,
+   0.62
+  ],
+  "back_box_left": 0.36
  },
  "filler_page": {
   "type": "draw",
@@ -503,7 +509,7 @@
    "font": "Andika-Bold",
    "subsize": 17,
    "subtext": {
-    "en": "Draw yourself in the stable with Toby."
+    "en": "Draw yourself next to Toby, on the way to Bethlehem."
    }
   },
   {
@@ -590,7 +596,7 @@
     "church christmas party favors children",
     "christian homeschool december crafts"
    ],
-   "description": "Color the story of the very first Christmas with Toby, a friendly little donkey!\n\nThis 30-page coloring book tells the story of the birth of Jesus in short, simple sentences for children ages 4 to 8. Every page has a large picture with bold lines and big spaces, just right for crayons.\n\nInside you will find:\n- 15 Bible story scenes, from the angel's visit to Mary to Jesus welcoming the children\n- 7 pages about what Christmas reminds us of: the star, the candle, gifts, bells, the nativity scene, singing and sharing\n- 3 simple activities to trace and draw\n- Questions to talk about at home, in Sunday school or homeschool\n- A page for parents and teachers with the Bible passages\n\nToby is an original guide character; the story follows the Gospels of Matthew and Luke. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
+   "description": "Color the story of the very first Christmas with Toby, a friendly little donkey!\n\nThis 30-page coloring book tells the story of the birth of Jesus in short, simple sentences for children ages 4 to 8. Each story page has one large picture with clear black lines, ready for crayons and colored pencils.\n\nInside you will find:\n- 15 Bible story scenes, from the angel's visit to Mary to Jesus welcoming the children\n- 7 pages about what Christmas reminds us of: the star, the candle, gifts, bells, the nativity scene, singing and sharing\n- 3 simple activities to trace and draw\n- Questions to talk about at home, in Sunday school or homeschool\n- A page for parents and teachers with the Bible passages\n\nToby is an original guide character; the story follows the Gospels of Matthew and Luke. Large 8.5 x 11 in pages. Crayons and colored pencils recommended."
   }
  },
  "interior_rules_refs": "Draw ONE single full-page coloring illustration, portrait page, as black line art. The attached images show the character designs and the drawing style: keep them, but make a completely NEW composition; do not copy the scene. Draw ONLY what THIS PAGE describes. Whole heads and bodies inside the picture. Do NOT draw any words, letters, numbers or captions; the top 12% of the page stays empty white. No frame, no page number."

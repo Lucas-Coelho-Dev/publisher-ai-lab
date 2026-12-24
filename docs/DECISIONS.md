@@ -46,3 +46,4 @@ Decisões globais e de cada livro, com motivo. Nunca apagar entradas; corrigir c
 | 2026-12-23 | B0002 | Jesus adulto aparece so na p. 17, com criancas; Deus so como luz; burro, estabulo e numero de magos declarados como tradicao na p. 29; atividades sem contagem nem encontre-e-circule | Fidelidade; o gerador errou contagens no B0001 | Claude |
 | 2026-12-23 | Picsart | `generation.upscale: local` pula o Topaz; capa ampliada aqui com Real-ESRGAN | Economiza creditos | Claude |
 | 2026-12-23 | B0002 | 10 das 31 imagens refeitas: usar a capa cheia de personagens como referencia fez o modelo repetir o presepio em paginas de objeto. Refacao com `refs` proprias por ilustracao, sem a lista de personagens; capa sem ceu livre para o titulo | Conferencia visual do lote v1 | Claude |
+| 2026-12-24 | B0002 | As 10 imagens reprovadas foram corrigidas ou redesenhadas localmente (recorte e vetor); `refazer.ps1` nao e mais necessario | Creditos do Picsart acabaram | Claude |

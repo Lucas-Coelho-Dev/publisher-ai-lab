@@ -40,7 +40,7 @@
     }
   ],
   "created_at": "2026-12-23",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "current_stage": "P4-tool-production",
   "stages": {
     "P1-research": {
@@ -62,16 +62,16 @@
       "notes": "picsart/manifest-*.json"
     },
     "P4-tool-production": {
+      "status": "in_review",
+      "approved_by": null,
+      "approved_at": null,
+      "notes": "Lote v1: 20 aceitas; 10 corrigidas ou redesenhadas localmente, sem creditos; spot descartada"
+    },
+    "P5-quality": {
       "status": "in_progress",
       "approved_by": null,
       "approved_at": null,
-      "notes": "Lote v1 recebido (31): 20 aceitas; 10 a refazer (cover-front,p12,p13,p19,p20,p21,p23,p25,p27,p30); spot descartada"
-    },
-    "P5-quality": {
-      "status": "not_started",
-      "approved_by": null,
-      "approved_at": null,
-      "notes": ""
+      "notes": "30 paginas e capa conferidas visualmente pelo Claude; build sem pendencias. Falta a avaliacao do operador e a previa do KDP"
     },
     "P6-publication": {
       "status": "not_started",
@@ -94,20 +94,29 @@
   },
   "pending_operator_actions": [
     {
-      "id": "T-01",
-      "created_at": "2026-12-23",
-      "stage": "P4-tool-production",
-      "tool": "Picsart CLI (gen-ai)",
-      "description": "Rodar picsart/refazer.ps1 (10 imagens); resultado em saida/3-refazer/results.json",
-      "prompt_file": "picsart/manifest-refazer.json",
-      "expected_import": "picsart/resultados.json"
-    },
-    {
       "id": "T-00",
       "created_at": "2026-12-23",
       "stage": "P6-publication",
       "tool": "Amazon (manual)",
       "description": "Buscar titulos iguais ou muito parecidos",
+      "prompt_file": null,
+      "expected_import": null
+    },
+    {
+      "id": "T-02",
+      "created_at": "2026-12-24",
+      "stage": "P6-publication",
+      "tool": "PDF",
+      "description": "Avaliar miolo e capa",
+      "prompt_file": null,
+      "expected_import": null
+    },
+    {
+      "id": "T-03",
+      "created_at": "2026-12-24",
+      "stage": "P6-publication",
+      "tool": "KDP (manual)",
+      "description": "Definir nome do autor, preco e publicar, declarando conteudo de IA",
       "prompt_file": null,
       "expected_import": null
     }
@@ -117,6 +126,11 @@
     {
       "date": "2026-12-23",
       "event": "Livro aberto",
+      "by": "coordinator"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Miolo e capa KDP montados e entregues para avaliacao",
       "by": "coordinator"
     }
   ]
